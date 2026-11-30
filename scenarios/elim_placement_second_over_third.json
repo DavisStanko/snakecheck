@@ -41,7 +41,12 @@
             "x": 1,
             "y": 1
           },
-          "length": 3
+          "length": 3,
+          "customizations": {
+            "color": "#AA66CC",
+            "head": "trans-rights-scarf",
+            "tail": "swirl"
+          }
         },
         {
           "id": "opp_0",
@@ -61,7 +66,12 @@
             "x": 3,
             "y": 1
           },
-          "length": 2
+          "length": 2,
+          "customizations": {
+            "color": "#e74c3c",
+            "head": "dragon",
+            "tail": "dragon"
+          }
         },
         {
           "id": "opp_1",
@@ -133,7 +143,12 @@
             "x": 5,
             "y": 4
           },
-          "length": 15
+          "length": 15,
+          "customizations": {
+            "color": "#ff9f0a",
+            "head": "scarf",
+            "tail": "wave"
+          }
         }
       ],
       "food": [
@@ -166,7 +181,12 @@
         "x": 1,
         "y": 1
       },
-      "length": 3
+      "length": 3,
+      "customizations": {
+        "color": "#AA66CC",
+        "head": "trans-rights-scarf",
+        "tail": "swirl"
+      }
     }
   }
 }
