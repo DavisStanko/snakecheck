@@ -1,0 +1,436 @@
+{
+  "name": "test_royale_hazard_and_stale_lock_escape_6",
+  "mode": "royale",
+  "note": "Royale near-death hazard penalty ordering and severe stale-lock override.",
+  "expect": {
+    "type": "exact",
+    "move": "down"
+  },
+  "payload": {
+    "game": {
+      "id": "test_royale_hazard_and_stale_lock_escape__8a00a043-05af-4fcf-9d7c-c28a976c2149",
+      "ruleset": {
+        "name": "standard",
+        "version": "v1.0.0",
+        "settings": {
+          "foodSpawnChance": 15,
+          "minimumFood": 1,
+          "hazardDamagePerTurn": 14,
+          "hazardMap": "",
+          "hazardMapAuthor": "",
+          "royale": {
+            "shrinkEveryNTurns": 25
+          },
+          "squad": {
+            "allowBodyCollisions": false,
+            "sharedElimination": false,
+            "sharedHealth": false,
+            "sharedLength": false
+          }
+        }
+      },
+      "timeout": 500,
+      "map": "royale",
+      "source": "arena"
+    },
+    "turn": 94,
+    "board": {
+      "height": 11,
+      "width": 11,
+      "food": [
+        {
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "snakes": [
+        {
+          "id": "24b44438-f93a-4bfc-9d63-0aceebac5352",
+          "name": "Python Python",
+          "health": 68,
+          "body": [
+            {
+              "x": 0,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 9
+            },
+            {
+              "x": 1,
+              "y": 9
+            },
+            {
+              "x": 2,
+              "y": 9
+            },
+            {
+              "x": 2,
+              "y": 10
+            },
+            {
+              "x": 3,
+              "y": 10
+            },
+            {
+              "x": 3,
+              "y": 9
+            }
+          ],
+          "head": {
+            "x": 0,
+            "y": 8
+          },
+          "length": 7,
+          "latency": "36",
+          "shout": "",
+          "squad": "",
+          "customizations": {
+            "color": "#e74c3c",
+            "head": "dragon",
+            "tail": "dragon"
+          }
+        },
+        {
+          "id": "679d64b0-cac6-413a-9ca5-5494571310d8",
+          "name": "Dusk Leviathan",
+          "health": 59,
+          "body": [
+            {
+              "x": 1,
+              "y": 3
+            },
+            {
+              "x": 1,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 4,
+              "y": 3
+            },
+            {
+              "x": 5,
+              "y": 3
+            },
+            {
+              "x": 6,
+              "y": 3
+            },
+            {
+              "x": 7,
+              "y": 3
+            }
+          ],
+          "head": {
+            "x": 1,
+            "y": 3
+          },
+          "length": 9,
+          "latency": "178",
+          "shout": "",
+          "squad": "",
+          "customizations": {
+            "color": "#176e72",
+            "head": "default",
+            "tail": "default"
+          }
+        },
+        {
+          "id": "798057c5-0ef1-4ae8-8ceb-6038538b981f",
+          "name": "elizabeth3",
+          "health": 65,
+          "body": [
+            {
+              "x": 3,
+              "y": 7
+            },
+            {
+              "x": 2,
+              "y": 7
+            },
+            {
+              "x": 1,
+              "y": 7
+            },
+            {
+              "x": 1,
+              "y": 6
+            },
+            {
+              "x": 1,
+              "y": 5
+            },
+            {
+              "x": 2,
+              "y": 5
+            },
+            {
+              "x": 2,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 6
+            },
+            {
+              "x": 4,
+              "y": 6
+            }
+          ],
+          "head": {
+            "x": 3,
+            "y": 7
+          },
+          "length": 9,
+          "latency": "42",
+          "shout": "elizabeth3",
+          "squad": "",
+          "customizations": {
+            "color": "#ff9a63",
+            "head": "default",
+            "tail": "default"
+          }
+        },
+        {
+          "id": "9af4d72e-ee10-4c03-a9ca-fd90df6aa23e",
+          "name": "Slytherin",
+          "health": 29,
+          "body": [
+            {
+              "x": 7,
+              "y": 7
+            },
+            {
+              "x": 7,
+              "y": 8
+            },
+            {
+              "x": 7,
+              "y": 9
+            },
+            {
+              "x": 6,
+              "y": 9
+            },
+            {
+              "x": 5,
+              "y": 9
+            },
+            {
+              "x": 4,
+              "y": 9
+            },
+            {
+              "x": 4,
+              "y": 8
+            },
+            {
+              "x": 5,
+              "y": 8
+            }
+          ],
+          "head": {
+            "x": 7,
+            "y": 7
+          },
+          "length": 8,
+          "latency": "377",
+          "shout": "",
+          "squad": "",
+          "customizations": {
+            "color": "#186414",
+            "head": "scarf",
+            "tail": "rbc-necktie"
+          }
+        }
+      ],
+      "hazards": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 2
+        },
+        {
+          "x": 0,
+          "y": 3
+        },
+        {
+          "x": 0,
+          "y": 4
+        },
+        {
+          "x": 0,
+          "y": 5
+        },
+        {
+          "x": 0,
+          "y": 6
+        },
+        {
+          "x": 0,
+          "y": 7
+        },
+        {
+          "x": 0,
+          "y": 8
+        },
+        {
+          "x": 0,
+          "y": 9
+        },
+        {
+          "x": 0,
+          "y": 10
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 0
+        },
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 4,
+          "y": 0
+        },
+        {
+          "x": 4,
+          "y": 1
+        },
+        {
+          "x": 5,
+          "y": 0
+        },
+        {
+          "x": 5,
+          "y": 1
+        },
+        {
+          "x": 6,
+          "y": 0
+        },
+        {
+          "x": 6,
+          "y": 1
+        },
+        {
+          "x": 7,
+          "y": 0
+        },
+        {
+          "x": 7,
+          "y": 1
+        },
+        {
+          "x": 8,
+          "y": 0
+        },
+        {
+          "x": 8,
+          "y": 1
+        },
+        {
+          "x": 9,
+          "y": 0
+        },
+        {
+          "x": 9,
+          "y": 1
+        },
+        {
+          "x": 10,
+          "y": 0
+        },
+        {
+          "x": 10,
+          "y": 1
+        }
+      ]
+    },
+    "you": {
+      "id": "24b44438-f93a-4bfc-9d63-0aceebac5352",
+      "name": "Python Python",
+      "health": 68,
+      "body": [
+        {
+          "x": 0,
+          "y": 8
+        },
+        {
+          "x": 0,
+          "y": 9
+        },
+        {
+          "x": 1,
+          "y": 9
+        },
+        {
+          "x": 2,
+          "y": 9
+        },
+        {
+          "x": 2,
+          "y": 10
+        },
+        {
+          "x": 3,
+          "y": 10
+        },
+        {
+          "x": 3,
+          "y": 9
+        }
+      ],
+      "head": {
+        "x": 0,
+        "y": 8
+      },
+      "length": 7,
+      "latency": "36",
+      "shout": "",
+      "squad": "",
+      "customizations": {
+        "color": "#e74c3c",
+        "head": "dragon",
+        "tail": "dragon"
+      }
+    }
+  }
+}
