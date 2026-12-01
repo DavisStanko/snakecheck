@@ -262,15 +262,16 @@ def _print_result_block(result, color):
     payload = result["payload"]
     mode = result.get("mode", "standard")
     turn = payload.get("turn", 0)
+    turn_suffix = f", turn {turn}" if turn else ""
     status = result["status"]
     print(status.upper())
     print(name)
     if status == "timeout":
-        print(f"{mode}, turn {turn}, reply {result['elapsed_ms']:.0f} ms (limit {TIMEOUT_MS:.0f} ms)")
+        print(f"{mode}{turn_suffix}, reply {result['elapsed_ms']:.0f} ms (limit {TIMEOUT_MS:.0f} ms)")
     elif status == "contract":
-        print(f"{mode}, turn {turn}, invalid reply: {result['reason']} ({result['elapsed_ms']:.0f} ms)")
+        print(f"{mode}{turn_suffix}, invalid reply: {result['reason']} ({result['elapsed_ms']:.0f} ms)")
     else:
-        print(f"{mode}, turn {turn}, reply {result['elapsed_ms']:.0f} ms")
+        print(f"{mode}{turn_suffix}, reply {result['elapsed_ms']:.0f} ms")
     note = (result.get("note") or "").strip()
     if note:
         print("note: " + " ".join(note.split()))
