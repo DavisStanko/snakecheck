@@ -1,7 +1,7 @@
 {
   "name": "test_standard_avoid_3cell_alley_trap",
   "mode": "standard",
-  "note": "Turn 41. Avoid fatal 3-cell alley pocket trap down into (3, 9), choose open board escape right.",
+  "note": "Avoid fatal 3-cell alley pocket trap down into (3, 9), choose open board escape right.",
   "expect": {
     "type": "exact",
     "move": "right"

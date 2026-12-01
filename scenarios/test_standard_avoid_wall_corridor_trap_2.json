@@ -1,7 +1,7 @@
 {
   "name": "test_standard_avoid_wall_corridor_trap_2",
   "mode": "standard",
-  "note": "Turn 16. Avoid fatal 1-wide wall corridor trapped by own body.",
+  "note": "Avoid fatal 1-wide wall corridor trapped by own body.",
   "expect": {
     "type": "exact",
     "move": "down"

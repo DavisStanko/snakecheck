@@ -1,7 +1,7 @@
 {
   "name": "test_standard_avoid_open_wall_corridor_self",
   "mode": "standard",
-  "note": "Turn 278. Snake (len 32) at (1, 1) must move up into open territory (62 cells) instead of down into a 13-cell pocket due to an open wall corridor false penalty along the left edge.",
+  "note": "Snake (len 32) at (1, 1) must move up into open territory (62 cells) instead of down into a 13-cell pocket due to an open wall corridor false penalty along the left edge.",
   "expect": {
     "type": "exact",
     "move": "up"

@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_suicidal_head_threat_override",
   "mode": "standard",
-  "note": "Turn 106. Post-search safety must not override into head threat of larger opponent.",
+  "note": "Post-search safety must not override into head threat of larger opponent.",
   "expect": {
     "type": "exact",
     "move": "left"

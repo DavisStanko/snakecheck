@@ -1,7 +1,7 @@
 {
   "name": "test_duel_must_keep_opponent_cornered",
   "mode": "duel",
-  "note": "Turn 78: move up to preserve the forced corner line.",
+  "note": "Move up to preserve the forced corner line.",
   "expect": {
     "type": "exact",
     "move": "up"

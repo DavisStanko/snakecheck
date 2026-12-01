@@ -1,7 +1,7 @@
 {
   "name": "test_standard_avoid_head_collision",
   "mode": "standard",
-  "note": "Turn 118. Fatal right enters the head-to-head zone of a larger opponent; up follows the opening tail and survives.",
+  "note": "Fatal right enters the head-to-head zone of a larger opponent; up follows the opening tail and survives.",
   "expect": {
     "type": "exact",
     "move": "up"
