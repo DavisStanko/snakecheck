@@ -1,43 +1,34 @@
 # snakecheck
 
-**Check your Battlesnake for common bugs in under a minute.**
+Test runner that posts deterministic tactical positions to your Battlesnake's HTTP API and grades the moves. Uses only the Python standard library.
 
-`snakecheck` posts a set of deterministic tactical positions to your snake's
-standard Battlesnake HTTP API and grades the reply. No dependencies, no
-configuration, one command.
+## Usage
 
-Clone the repo and run it against your snake:
+Start your snake locally (the example below assumes port `8000`), then run:
 
 ```bash
-git clone https://github.com/DavisStanko/snakecheck.git
+git clone [https://github.com/DavisStanko/snakecheck.git](https://github.com/DavisStanko/snakecheck.git)
 cd snakecheck
 python3 snakecheck.py http://localhost:8000
 ```
 
-Your snake must already be running and answer `GET /`. The checker verifies
-that first, then sends every bundled scenario to `POST /move`.
+The runner checks `GET /` first to verify your server is up, then sends each scenario to `POST /move`.
 
 ## What it checks
 
-The scenarios are real tactical blunders and the correct replies that avoid
-them: walls, self and opponent bodies, non-receding constrictor tails, dead-end
-pockets, head-to-head threats, wrap arithmetic, Royale hazards, and starvation.
-Each scenario is graded on one of three expectation shapes:
+The bundled scenarios test common tactical mistakes across walls, self/opponent bodies, constrictor tails, dead-end pockets, head-to-head threats, wrap arithmetic, Royale hazards, and starvation.
 
-- **exact** — one specific move is correct.
-- **one_of** — any of a set of moves is accepted.
-- **not** — any move except the listed one(s) is accepted.
+Each scenario grades your snake's move using one of three rules:
 
-A reply is a **timeout** failure if it takes longer than 500 ms, and a
-**contract** failure if the reply is not valid JSON or does not contain one of
-`up`, `down`, `left`, `right`. Timeouts and contract failures are reported
-separately from wrong moves.
+- `exact`: one specific move is valid.
+- `one_of`: any move in a given list is valid.
+- `not`: any move except the listed ones is valid.
 
-The process exits non-zero when anything fails, so it works as a gate.
+Replies taking longer than 500 ms are marked as timeouts. Invalid JSON or replies missing a valid direction (`up`, `down`, `left`, `right`) are marked as invalid responses.
 
 ## Output
 
-By default, every failure prints a board block:
+Failed scenarios print an ASCII board:
 
 ```
 FAIL test_duel_turn_78_must_keep_opponent_cornered — duel, turn 78, reply 187 ms
@@ -62,23 +53,20 @@ note: move up to preserve the forced corner line
   accepted: up        played: left
 ```
 
-Passes are only counted, never listed. With `-v`, **every** scenario prints a
-board block, including passes:
+Pass `-v` to print the board block for passing scenarios as well.
 
-```
-PASS test_duel_turn_78_must_keep_opponent_cornered — duel, turn 78, reply 12 ms
-...
-  accepted: up        played: up
-```
+**Legend:**
+- `Y` / `y`: your head and body
+- `A`, `B`, `C` / `a`, `b`, `c`: opponent heads and bodies
+- `●`: food
+- `▒`: hazard (shaded on empty tiles)
+- `·`: empty tile
 
-Uppercase letters are heads, lowercase are bodies. `Y` is you; `A`, `B`, `C`
-are opponents. Food is `●`, empty is `·`, and hazards are shaded (`▒` when
-empty). Colour is used on a terminal and disabled automatically when output is
-piped; the letters still carry snake identity either way.
+ANSI colors are enabled in TTY terminals and disabled when piped.
 
-## Adding a scenario
+## Adding scenarios
 
-Add one JSON file to `scenarios/`:
+Drop a JSON file into `scenarios/`:
 
 ```json
 {
@@ -95,11 +83,8 @@ Add one JSON file to `scenarios/`:
 }
 ```
 
-`payload` is a complete standard Battlesnake `/move` payload. `game.ruleset.name`
-selects the ruleset (`standard`, `duel`, `royale`, `constrictor`, `wrapped`).
-Use a unique `game.id` per scenario so servers that cache per game cannot carry
-state between checks.
+`payload` is a standard Battlesnake `/move` request body. Supported values for `game.ruleset.name` are `standard`, `duel`, `royale`, `constrictor`, and `wrapped`. Give each scenario a unique `game.id` so stateful servers don't leak cached game state between checks.
 
 ## License
 
-This project uses the GPL-3.0 license. See the [LICENSE.md](LICENSE.md) file for details.
+GPL-3.0. See [LICENSE.md](LICENSE.md).
