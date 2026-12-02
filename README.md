@@ -1,5 +1,181 @@
 # snakecheck
 
+Sends pre-made board states to your Battlesnake and checks the moves it returns. Uses only the Python standard library.
+
+## Usage
+
+Start your snake locally on port `8000`, then run:
+
+```bash
+git clone [https://github.com/DavisStanko/snakecheck.git](https://github.com/DavisStanko/snakecheck.git)
+cd snakecheck
+python3 snakecheck.py http://localhost:8000
+```
+
+It hits `GET /` first to make sure your server is up, then sends each board to `POST /move`.
+
+## What it checks
+
+The tests cover common mistakes: walls, bodies, constrictor tails, dead-end pockets, head-to-heads, wrap math, Royale hazards, and starvation.
+
+Each test grades your move using one of three rules:
+
+- `exact`: must return one specific move.
+- `one_of`: must return one of the listed moves.
+- `not`: must return any move except the listed ones.
+
+Moves that take longer than 500 ms count as timeouts. Invalid JSON or replies missing `up`, `down`, `left`, or `right` count as invalid responses.
+
+## Output
+
+Failed tests print the board:
+
+```
+FAIL test_duel_turn_78_must_keep_opponent_cornered — duel, turn 78, reply 187 ms
+note: move up to preserve the forced corner line
+
+      0  1  2  3  4  5  6  7  8  9  10
+  10  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+   9  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+   8  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+   7  ·  ·  ·  ·  ·  ·  ·  ·  ·  Y  ·
+   6  ·  ·  ·  ·  ·  ·  ·  ·  y  y  A
+   5  ·  ●  ●  ·  y  y  y  y  y  ·  a
+   4  ·  ·  ·  ·  y  ·  ·  ·  ·  a  a
+   3  ·  ·  ·  ·  ·  ·  ·  ·  ·  a  ·
+   2  ·  ·  ·  ·  ·  ·  ·  ·  ·  a  ·
+   1  ·  ·  ·  ·  ·  ·  ·  ·  ·  a  ·
+   0  ·  ·  ·  ·  ·  ·  a  a  a  a  ·
+
+  Y (you)  len  9 · hp 99
+  A        len 11 · hp 89
+
+  accepted: up        played: left
+```
+
+Run with `-v` to print the board for passing tests too.
+
+- `Y` / `y`: your head and body
+- `A`, `B`, `C` / `a`, `b`, `c`: opponent heads and bodies
+- `●`: food
+- `▒`: hazard
+- `·`: empty tile
+
+Colors show up in a terminal and turn off automatically if you pipe the output.
+
+## Adding scenarios
+
+Put a JSON file in `scenarios/`:
+
+```json
+{
+  "name": "my_scenario",
+  "mode": "standard",
+  "note": "why this position matters",
+  "expect": {"type": "exact", "move": "up"},
+  "payload": {
+    "game": {"id": "my_scenario", "ruleset": {"name": "standard", "settings": {}}},
+    "turn": 0,
+    "board": {"width": 11, "height": 11, "food": [], "hazards": [], "snakes": []},
+    "you": {}
+  }
+}
+```
+
+`payload` is a normal Battlesnake `/move` request. `game.ruleset.name` can be `standard`, `duel`, `royale`, `constrictor`, or `wrapped`. Give each scenario a unique `game.id` so your snake doesn't mix up cached game state between tests.
+
+## License
+
+GPL-3.0. See [LICENSE.md](LICENSE.md).# snakecheck
+
+Sends pre-made board states to your Battlesnake and checks the moves it returns. Uses only the Python standard library.
+
+## Usage
+
+Start your snake locally on port `8000`, then run:
+
+```bash
+git clone [https://github.com/DavisStanko/snakecheck.git](https://github.com/DavisStanko/snakecheck.git)
+cd snakecheck
+python3 snakecheck.py http://localhost:8000
+```
+
+It hits `GET /` first to make sure your server is up, then sends each board to `POST /move`.
+
+## What it checks
+
+The tests cover common mistakes: walls, bodies, constrictor tails, dead-end pockets, head-to-heads, wrap math, Royale hazards, and starvation.
+
+Each test grades your move using one of three rules:
+
+- `exact`: must return one specific move.
+- `one_of`: must return one of the listed moves.
+- `not`: must return any move except the listed ones.
+
+Moves that take longer than 500 ms count as timeouts. Invalid JSON or replies missing `up`, `down`, `left`, or `right` count as invalid responses.
+
+## Output
+
+Failed tests print the board:
+
+```
+FAIL test_duel_turn_78_must_keep_opponent_cornered — duel, turn 78, reply 187 ms
+note: move up to preserve the forced corner line
+
+      0  1  2  3  4  5  6  7  8  9  10
+  10  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+   9  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+   8  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+   7  ·  ·  ·  ·  ·  ·  ·  ·  ·  Y  ·
+   6  ·  ·  ·  ·  ·  ·  ·  ·  y  y  A
+   5  ·  ●  ●  ·  y  y  y  y  y  ·  a
+   4  ·  ·  ·  ·  y  ·  ·  ·  ·  a  a
+   3  ·  ·  ·  ·  ·  ·  ·  ·  ·  a  ·
+   2  ·  ·  ·  ·  ·  ·  ·  ·  ·  a  ·
+   1  ·  ·  ·  ·  ·  ·  ·  ·  ·  a  ·
+   0  ·  ·  ·  ·  ·  ·  a  a  a  a  ·
+
+  Y (you)  len  9 · hp 99
+  A        len 11 · hp 89
+
+  accepted: up        played: left
+```
+
+Run with `-v` to print the board for passing tests too.
+
+- `Y` / `y`: your head and body
+- `A`, `B`, `C` / `a`, `b`, `c`: opponent heads and bodies
+- `●`: food
+- `▒`: hazard
+- `·`: empty tile
+
+Colors show up in a terminal and turn off automatically if you pipe the output.
+
+## Adding scenarios
+
+Put a JSON file in `scenarios/`:
+
+```json
+{
+  "name": "my_scenario",
+  "mode": "standard",
+  "note": "why this position matters",
+  "expect": {"type": "exact", "move": "up"},
+  "payload": {
+    "game": {"id": "my_scenario", "ruleset": {"name": "standard", "settings": {}}},
+    "turn": 0,
+    "board": {"width": 11, "height": 11, "food": [], "hazards": [], "snakes": []},
+    "you": {}
+  }
+}
+```
+
+`payload` is a normal Battlesnake `/move` request. `game.ruleset.name` can be `standard`, `duel`, `royale`, `constrictor`, or `wrapped`. Give each scenario a unique `game.id` so your snake doesn't mix up cached game state between tests.
+
+## License
+
+GPL-3.0. See [LICENSE.md](LICENSE.md).# snakecheck
+
 **Test your Battlesnake for common bugs. It takes less than one minute.**
 
 snakecheck sends test positions to your snake and checks the moves it sends back. Each position has a correct move. If your snake picks a bad move, snakecheck shows you the board and tells you what went wrong.
