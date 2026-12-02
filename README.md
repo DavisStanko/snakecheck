@@ -16,7 +16,7 @@ Your snake must already be running and answer `GET /` and `POST /move`.
 
 ## What it checks
 
-The scenarios cover common mistakes: avoid walls, self and opponent bodies, non-receding constrictor tails, dead-end pockets, head-to-head threats, hazards, and starvation. Each scenario grades your move using one of three rules:
+The scenarios cover common mistakes: avoid walls, self and opponent bodies, non-receding constrictor tails, dead-end pockets, head-to-head threats, hazards, starvation, and placement when a win is unreachable. Each scenario grades your move using one of three rules:
 
 - **exact**: one specific move is correct.
 - **one_of**: any of a set of moves is accepted.
