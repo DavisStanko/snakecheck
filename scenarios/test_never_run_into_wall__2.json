@@ -1,0 +1,85 @@
+{
+  "name": "test_never_run_into_wall__2",
+  "mode": "standard",
+  "note": "1. Corner wall avoidance (Wall = 100% death).",
+  "expect": {
+    "type": "exact",
+    "move": "down"
+  },
+  "payload": {
+    "game": {
+      "id": "test_never_run_into_wall__2",
+      "ruleset": {
+        "name": "standard",
+        "settings": {
+          "hazardDamagePerTurn": 14
+        }
+      }
+    },
+    "board": {
+      "width": 11,
+      "height": 11,
+      "food": [],
+      "hazards": [],
+      "snakes": [
+        {
+          "id": "player_id",
+          "name": "Player Snake",
+          "health": 100,
+          "body": [
+            {
+              "x": 10,
+              "y": 10
+            },
+            {
+              "x": 9,
+              "y": 10
+            },
+            {
+              "x": 9,
+              "y": 9
+            },
+            {
+              "x": 8,
+              "y": 9
+            }
+          ],
+          "head": {
+            "x": 10,
+            "y": 10
+          },
+          "length": 4
+        }
+      ]
+    },
+    "you": {
+      "id": "player_id",
+      "name": "Player Snake",
+      "health": 100,
+      "body": [
+        {
+          "x": 10,
+          "y": 10
+        },
+        {
+          "x": 9,
+          "y": 10
+        },
+        {
+          "x": 9,
+          "y": 9
+        },
+        {
+          "x": 8,
+          "y": 9
+        }
+      ],
+      "head": {
+        "x": 10,
+        "y": 10
+      },
+      "length": 4
+    },
+    "turn": 0
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "name": "test_avoid_running_into_opponent_if_open_space",
+  "mode": "standard",
+  "note": "5. Opponent body avoidance when open space is available.",
+  "expect": {
+    "type": "exact",
+    "move": "down"
+  },
+  "payload": {
+    "game": {
+      "id": "test_avoid_running_into_opponent_if_open_space",
+      "ruleset": {
+        "name": "standard",
+        "settings": {
+          "hazardDamagePerTurn": 14
+        }
+      }
+    },
+    "board": {
+      "width": 11,
+      "height": 11,
+      "food": [],
+      "hazards": [],
+      "snakes": [
+        {
+          "id": "player_id",
+          "name": "Player Snake",
+          "health": 100,
+          "body": [
+            {
+              "x": 5,
+              "y": 5
+            },
+            {
+              "x": 5,
+              "y": 3
+            },
+            {
+              "x": 5,
+              "y": 2
+            }
+          ],
+          "head": {
+            "x": 5,
+            "y": 5
+          },
+          "length": 3
+        },
+        {
+          "id": "opp_0",
+          "name": "Opponent 0",
+          "health": 100,
+          "body": [
+            {
+              "x": 6,
+              "y": 5
+            },
+            {
+              "x": 5,
+              "y": 6
+            },
+            {
+              "x": 4,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 5
+            }
+          ],
+          "head": {
+            "x": 6,
+            "y": 5
+          },
+          "length": 4
+        }
+      ]
+    },
+    "you": {
+      "id": "player_id",
+      "name": "Player Snake",
+      "health": 100,
+      "body": [
+        {
+          "x": 5,
+          "y": 5
+        },
+        {
+          "x": 5,
+          "y": 3
+        },
+        {
+          "x": 5,
+          "y": 2
+        }
+      ],
+      "head": {
+        "x": 5,
+        "y": 5
+      },
+      "length": 3
+    },
+    "turn": 0
+  }
+}

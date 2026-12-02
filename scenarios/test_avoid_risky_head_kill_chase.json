@@ -1,0 +1,194 @@
+{
+  "name": "test_avoid_risky_head_kill_chase",
+  "mode": "standard",
+  "note": "10. Real-world: avoid chasing a risky head-kill when open space is left.\nGame e711e8ac turn 60. Our snake (len 11, HP 100) at (8,4) with opponent\n(len 9) head at (9,3). Going right toward the opponent risks a failed\nhead-kill chase that led to death at turn 79. Going left leads to open\nspace. Up=(8,5) is our body, down=(8,3) is opponent body, so only left\nand right are valid \u2014 left is the only correct answer.",
+  "expect": {
+    "type": "exact",
+    "move": "left"
+  },
+  "payload": {
+    "game": {
+      "id": "test_avoid_risky_head_kill_chase",
+      "ruleset": {
+        "name": "standard",
+        "settings": {
+          "hazardDamagePerTurn": 14
+        }
+      }
+    },
+    "board": {
+      "width": 11,
+      "height": 11,
+      "food": [
+        {
+          "x": 0,
+          "y": 1
+        }
+      ],
+      "hazards": [],
+      "snakes": [
+        {
+          "id": "player_id",
+          "name": "Player Snake",
+          "health": 100,
+          "body": [
+            {
+              "x": 8,
+              "y": 4
+            },
+            {
+              "x": 8,
+              "y": 5
+            },
+            {
+              "x": 8,
+              "y": 6
+            },
+            {
+              "x": 9,
+              "y": 6
+            },
+            {
+              "x": 10,
+              "y": 6
+            },
+            {
+              "x": 10,
+              "y": 7
+            },
+            {
+              "x": 9,
+              "y": 7
+            },
+            {
+              "x": 8,
+              "y": 7
+            },
+            {
+              "x": 7,
+              "y": 7
+            },
+            {
+              "x": 7,
+              "y": 8
+            },
+            {
+              "x": 7,
+              "y": 8
+            }
+          ],
+          "head": {
+            "x": 8,
+            "y": 4
+          },
+          "length": 11
+        },
+        {
+          "id": "opp_0",
+          "name": "Opponent 0",
+          "health": 82,
+          "body": [
+            {
+              "x": 9,
+              "y": 3
+            },
+            {
+              "x": 8,
+              "y": 3
+            },
+            {
+              "x": 7,
+              "y": 3
+            },
+            {
+              "x": 6,
+              "y": 3
+            },
+            {
+              "x": 6,
+              "y": 2
+            },
+            {
+              "x": 6,
+              "y": 1
+            },
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 7,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 0
+            }
+          ],
+          "head": {
+            "x": 9,
+            "y": 3
+          },
+          "length": 9
+        }
+      ]
+    },
+    "you": {
+      "id": "player_id",
+      "name": "Player Snake",
+      "health": 100,
+      "body": [
+        {
+          "x": 8,
+          "y": 4
+        },
+        {
+          "x": 8,
+          "y": 5
+        },
+        {
+          "x": 8,
+          "y": 6
+        },
+        {
+          "x": 9,
+          "y": 6
+        },
+        {
+          "x": 10,
+          "y": 6
+        },
+        {
+          "x": 10,
+          "y": 7
+        },
+        {
+          "x": 9,
+          "y": 7
+        },
+        {
+          "x": 8,
+          "y": 7
+        },
+        {
+          "x": 7,
+          "y": 7
+        },
+        {
+          "x": 7,
+          "y": 8
+        },
+        {
+          "x": 7,
+          "y": 8
+        }
+      ],
+      "head": {
+        "x": 8,
+        "y": 4
+      },
+      "length": 11
+    },
+    "turn": 0
+  }
+}

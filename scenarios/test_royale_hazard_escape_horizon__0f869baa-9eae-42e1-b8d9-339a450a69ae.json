@@ -1,0 +1,492 @@
+{
+  "name": "test_royale_hazard_escape_horizon__0f869baa-9eae-42e1-b8d9-339a450a69ae",
+  "mode": "royale",
+  "note": "Regression: avoid multi-turn guaranteed hazard starvation when a survivable exit or food exists.",
+  "expect": {
+    "type": "exact",
+    "move": "left"
+  },
+  "payload": {
+    "game": {
+      "id": "test_royale_hazard_escape_horizon__0f869baa-9eae-42e1-b8d9-339a450a69ae",
+      "ruleset": {
+        "name": "standard",
+        "version": "v1.0.0",
+        "settings": {
+          "foodSpawnChance": 15,
+          "minimumFood": 1,
+          "hazardDamagePerTurn": 14,
+          "hazardMap": "",
+          "hazardMapAuthor": "",
+          "royale": {
+            "shrinkEveryNTurns": 25
+          },
+          "squad": {
+            "allowBodyCollisions": false,
+            "sharedElimination": false,
+            "sharedHealth": false,
+            "sharedLength": false
+          }
+        }
+      },
+      "timeout": 500,
+      "map": "royale",
+      "source": "arena"
+    },
+    "turn": 123,
+    "board": {
+      "height": 11,
+      "width": 11,
+      "food": [
+        {
+          "x": 4,
+          "y": 0
+        }
+      ],
+      "snakes": [
+        {
+          "id": "54ba69eb-db80-4b63-9317-8c1456b4d3d8",
+          "name": "Cache Me Outside",
+          "health": 99,
+          "body": [
+            {
+              "x": 2,
+              "y": 3
+            },
+            {
+              "x": 2,
+              "y": 4
+            },
+            {
+              "x": 3,
+              "y": 4
+            },
+            {
+              "x": 4,
+              "y": 4
+            },
+            {
+              "x": 5,
+              "y": 4
+            },
+            {
+              "x": 6,
+              "y": 4
+            },
+            {
+              "x": 6,
+              "y": 3
+            },
+            {
+              "x": 5,
+              "y": 3
+            },
+            {
+              "x": 5,
+              "y": 2
+            },
+            {
+              "x": 6,
+              "y": 2
+            }
+          ],
+          "head": {
+            "x": 2,
+            "y": 3
+          },
+          "length": 10,
+          "latency": "394",
+          "shout": "",
+          "squad": "",
+          "customizations": {
+            "color": "#e8590c",
+            "head": "default",
+            "tail": "default"
+          }
+        },
+        {
+          "id": "6858324d-688e-4a3b-a5e5-c2cb79d3b50d",
+          "name": "Slytherin",
+          "health": 61,
+          "body": [
+            {
+              "x": 2,
+              "y": 9
+            },
+            {
+              "x": 2,
+              "y": 8
+            },
+            {
+              "x": 1,
+              "y": 8
+            },
+            {
+              "x": 1,
+              "y": 7
+            },
+            {
+              "x": 2,
+              "y": 7
+            },
+            {
+              "x": 2,
+              "y": 6
+            },
+            {
+              "x": 1,
+              "y": 6
+            },
+            {
+              "x": 1,
+              "y": 5
+            }
+          ],
+          "head": {
+            "x": 2,
+            "y": 9
+          },
+          "length": 8,
+          "latency": "358",
+          "shout": "",
+          "squad": "",
+          "customizations": {
+            "color": "#186414",
+            "head": "scarf",
+            "tail": "rbc-necktie"
+          }
+        },
+        {
+          "id": "d9bc076c-f4ee-4e20-88aa-9dfb41bcf01f",
+          "name": "Ouroboros",
+          "health": 74,
+          "body": [
+            {
+              "x": 8,
+              "y": 7
+            },
+            {
+              "x": 7,
+              "y": 7
+            },
+            {
+              "x": 7,
+              "y": 6
+            },
+            {
+              "x": 7,
+              "y": 5
+            },
+            {
+              "x": 6,
+              "y": 5
+            },
+            {
+              "x": 6,
+              "y": 6
+            },
+            {
+              "x": 5,
+              "y": 6
+            },
+            {
+              "x": 4,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 7
+            },
+            {
+              "x": 3,
+              "y": 8
+            }
+          ],
+          "head": {
+            "x": 8,
+            "y": 7
+          },
+          "length": 11,
+          "latency": "255",
+          "shout": "",
+          "squad": "",
+          "customizations": {
+            "color": "#16b8a6",
+            "head": "default",
+            "tail": "default"
+          }
+        },
+        {
+          "id": "f368579e-d7ab-4039-8d48-5b66ab283eca",
+          "name": "Python Python",
+          "health": 22,
+          "body": [
+            {
+              "x": 2,
+              "y": 1
+            },
+            {
+              "x": 2,
+              "y": 2
+            },
+            {
+              "x": 3,
+              "y": 2
+            },
+            {
+              "x": 4,
+              "y": 2
+            },
+            {
+              "x": 4,
+              "y": 1
+            },
+            {
+              "x": 3,
+              "y": 1
+            },
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 2,
+              "y": 0
+            }
+          ],
+          "head": {
+            "x": 2,
+            "y": 1
+          },
+          "length": 8,
+          "latency": "38",
+          "shout": "",
+          "squad": "",
+          "customizations": {
+            "color": "#e74c3c",
+            "head": "dragon",
+            "tail": "dragon"
+          }
+        }
+      ],
+      "hazards": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 2
+        },
+        {
+          "x": 0,
+          "y": 3
+        },
+        {
+          "x": 0,
+          "y": 4
+        },
+        {
+          "x": 0,
+          "y": 5
+        },
+        {
+          "x": 0,
+          "y": 6
+        },
+        {
+          "x": 0,
+          "y": 7
+        },
+        {
+          "x": 0,
+          "y": 8
+        },
+        {
+          "x": 0,
+          "y": 9
+        },
+        {
+          "x": 0,
+          "y": 10
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 0
+        },
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 4,
+          "y": 0
+        },
+        {
+          "x": 4,
+          "y": 1
+        },
+        {
+          "x": 5,
+          "y": 0
+        },
+        {
+          "x": 5,
+          "y": 1
+        },
+        {
+          "x": 6,
+          "y": 0
+        },
+        {
+          "x": 6,
+          "y": 1
+        },
+        {
+          "x": 7,
+          "y": 0
+        },
+        {
+          "x": 7,
+          "y": 1
+        },
+        {
+          "x": 8,
+          "y": 0
+        },
+        {
+          "x": 8,
+          "y": 1
+        },
+        {
+          "x": 9,
+          "y": 0
+        },
+        {
+          "x": 9,
+          "y": 1
+        },
+        {
+          "x": 10,
+          "y": 0
+        },
+        {
+          "x": 10,
+          "y": 1
+        },
+        {
+          "x": 10,
+          "y": 2
+        },
+        {
+          "x": 10,
+          "y": 3
+        },
+        {
+          "x": 10,
+          "y": 4
+        },
+        {
+          "x": 10,
+          "y": 5
+        },
+        {
+          "x": 10,
+          "y": 6
+        },
+        {
+          "x": 10,
+          "y": 7
+        },
+        {
+          "x": 10,
+          "y": 8
+        },
+        {
+          "x": 10,
+          "y": 9
+        },
+        {
+          "x": 10,
+          "y": 10
+        }
+      ]
+    },
+    "you": {
+      "id": "f368579e-d7ab-4039-8d48-5b66ab283eca",
+      "name": "Python Python",
+      "health": 22,
+      "body": [
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 2
+        },
+        {
+          "x": 3,
+          "y": 2
+        },
+        {
+          "x": 4,
+          "y": 2
+        },
+        {
+          "x": 4,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        }
+      ],
+      "head": {
+        "x": 2,
+        "y": 1
+      },
+      "length": 8,
+      "latency": "38",
+      "shout": "",
+      "squad": "",
+      "customizations": {
+        "color": "#e74c3c",
+        "head": "dragon",
+        "tail": "dragon"
+      }
+    }
+  }
+}

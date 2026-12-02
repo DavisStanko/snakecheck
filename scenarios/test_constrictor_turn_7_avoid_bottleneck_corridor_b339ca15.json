@@ -1,0 +1,326 @@
+{
+  "name": "test_constrictor_turn_7_avoid_bottleneck_corridor_b339ca15",
+  "mode": "constrictor",
+  "note": "Regression test: Game b339ca15 Turn 7. Avoid 1-DOF bottleneck detour down into (8, 4), choose open space right into (9, 5).",
+  "expect": {
+    "type": "exact",
+    "move": "right"
+  },
+  "payload": {
+    "game": {
+      "id": "test_constrictor_turn_7_avoid_bottleneck_corridor_b339ca15",
+      "ruleset": {
+        "name": "constrictor",
+        "version": "v1.0.0",
+        "settings": {
+          "foodSpawnChance": 0,
+          "minimumFood": 0,
+          "hazardDamagePerTurn": 15,
+          "hazardMap": "",
+          "hazardMapAuthor": "",
+          "royale": {
+            "shrinkEveryNTurns": 0
+          },
+          "squad": {
+            "allowBodyCollisions": false,
+            "sharedElimination": false,
+            "sharedHealth": false,
+            "sharedLength": false
+          }
+        }
+      },
+      "timeout": 500,
+      "map": "empty",
+      "source": "arena"
+    },
+    "turn": 7,
+    "board": {
+      "height": 11,
+      "width": 11,
+      "food": [],
+      "snakes": [
+        {
+          "id": "0c784a32-f7e9-470e-921f-583f654af8ab",
+          "name": "\ud83d\udc2d Muad'Dib",
+          "health": 100,
+          "body": [
+            {
+              "x": 6,
+              "y": 7
+            },
+            {
+              "x": 7,
+              "y": 7
+            },
+            {
+              "x": 8,
+              "y": 7
+            },
+            {
+              "x": 8,
+              "y": 8
+            },
+            {
+              "x": 8,
+              "y": 9
+            },
+            {
+              "x": 8,
+              "y": 10
+            },
+            {
+              "x": 9,
+              "y": 10
+            },
+            {
+              "x": 9,
+              "y": 9
+            },
+            {
+              "x": 9,
+              "y": 9
+            }
+          ],
+          "head": {
+            "x": 6,
+            "y": 7
+          },
+          "length": 9,
+          "latency": "351",
+          "shout": "",
+          "squad": "",
+          "customizations": {
+            "color": "#61311b",
+            "head": "ferret",
+            "tail": "ferret"
+          }
+        },
+        {
+          "id": "5fa09d38-b754-4b3d-93c7-137c51219e71",
+          "name": "Python Python",
+          "health": 100,
+          "body": [
+            {
+              "x": 8,
+              "y": 5
+            },
+            {
+              "x": 7,
+              "y": 5
+            },
+            {
+              "x": 7,
+              "y": 4
+            },
+            {
+              "x": 7,
+              "y": 3
+            },
+            {
+              "x": 8,
+              "y": 3
+            },
+            {
+              "x": 8,
+              "y": 2
+            },
+            {
+              "x": 9,
+              "y": 2
+            },
+            {
+              "x": 9,
+              "y": 1
+            },
+            {
+              "x": 9,
+              "y": 1
+            }
+          ],
+          "head": {
+            "x": 8,
+            "y": 5
+          },
+          "length": 9,
+          "latency": "197",
+          "shout": "",
+          "squad": "",
+          "customizations": {
+            "color": "#e74c3c",
+            "head": "dragon",
+            "tail": "dragon"
+          }
+        },
+        {
+          "id": "6607e6ab-2362-4759-bd93-5da55e62e164",
+          "name": "BoozleBot",
+          "health": 100,
+          "body": [
+            {
+              "x": 1,
+              "y": 6
+            },
+            {
+              "x": 0,
+              "y": 6
+            },
+            {
+              "x": 0,
+              "y": 7
+            },
+            {
+              "x": 0,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 9
+            },
+            {
+              "x": 0,
+              "y": 10
+            },
+            {
+              "x": 1,
+              "y": 10
+            },
+            {
+              "x": 1,
+              "y": 9
+            },
+            {
+              "x": 1,
+              "y": 9
+            }
+          ],
+          "head": {
+            "x": 1,
+            "y": 6
+          },
+          "length": 9,
+          "latency": "92",
+          "shout": "",
+          "squad": "",
+          "customizations": {
+            "color": "#38b3b3",
+            "head": "caffeine",
+            "tail": "bolt"
+          }
+        },
+        {
+          "id": "9317bfc9-d9cb-456d-9c65-dbea5547fb1b",
+          "name": "Sea Coil",
+          "health": 100,
+          "body": [
+            {
+              "x": 4,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 4
+            },
+            {
+              "x": 4,
+              "y": 3
+            },
+            {
+              "x": 4,
+              "y": 2
+            },
+            {
+              "x": 3,
+              "y": 2
+            },
+            {
+              "x": 2,
+              "y": 2
+            },
+            {
+              "x": 1,
+              "y": 2
+            },
+            {
+              "x": 1,
+              "y": 1
+            },
+            {
+              "x": 1,
+              "y": 1
+            }
+          ],
+          "head": {
+            "x": 4,
+            "y": 5
+          },
+          "length": 9,
+          "latency": "53",
+          "shout": "",
+          "squad": "",
+          "customizations": {
+            "color": "#ff9f0a",
+            "head": "default",
+            "tail": "fat-rattle"
+          }
+        }
+      ],
+      "hazards": []
+    },
+    "you": {
+      "id": "5fa09d38-b754-4b3d-93c7-137c51219e71",
+      "name": "Python Python",
+      "health": 100,
+      "body": [
+        {
+          "x": 8,
+          "y": 5
+        },
+        {
+          "x": 7,
+          "y": 5
+        },
+        {
+          "x": 7,
+          "y": 4
+        },
+        {
+          "x": 7,
+          "y": 3
+        },
+        {
+          "x": 8,
+          "y": 3
+        },
+        {
+          "x": 8,
+          "y": 2
+        },
+        {
+          "x": 9,
+          "y": 2
+        },
+        {
+          "x": 9,
+          "y": 1
+        },
+        {
+          "x": 9,
+          "y": 1
+        }
+      ],
+      "head": {
+        "x": 8,
+        "y": 5
+      },
+      "length": 9,
+      "latency": "197",
+      "shout": "",
+      "squad": "",
+      "customizations": {
+        "color": "#e74c3c",
+        "head": "dragon",
+        "tail": "dragon"
+      }
+    }
+  }
+}

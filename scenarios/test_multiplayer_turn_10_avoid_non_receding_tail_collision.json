@@ -1,0 +1,185 @@
+{
+  "name": "test_multiplayer_turn_10_avoid_non_receding_tail_collision",
+  "mode": "standard",
+  "note": "24. Multiplayer Turn 10 (Game 391ddc0a): Head at (2, 4), Rusty at (5, 5) with health=100 has stacked non-receding tail at (2, 5), up is fatal, must choose right or left.",
+  "expect": {
+    "type": "one_of",
+    "moves": [
+      "right",
+      "left"
+    ]
+  },
+  "payload": {
+    "game": {
+      "id": "test_multiplayer_turn_10_avoid_non_receding_tail_collision",
+      "ruleset": {
+        "name": "standard",
+        "settings": {
+          "hazardDamagePerTurn": 14
+        }
+      }
+    },
+    "board": {
+      "width": 11,
+      "height": 11,
+      "food": [
+        {
+          "x": 5,
+          "y": 10
+        }
+      ],
+      "hazards": [],
+      "snakes": [
+        {
+          "id": "player_id",
+          "name": "Player Snake",
+          "health": 92,
+          "body": [
+            {
+              "x": 2,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 2
+            }
+          ],
+          "head": {
+            "x": 2,
+            "y": 4
+          },
+          "length": 4
+        },
+        {
+          "id": "opp_0",
+          "name": "Opponent 0",
+          "health": 98,
+          "body": [
+            {
+              "x": 9,
+              "y": 1
+            },
+            {
+              "x": 10,
+              "y": 1
+            },
+            {
+              "x": 10,
+              "y": 2
+            },
+            {
+              "x": 10,
+              "y": 3
+            },
+            {
+              "x": 10,
+              "y": 4
+            }
+          ],
+          "head": {
+            "x": 9,
+            "y": 1
+          },
+          "length": 5
+        },
+        {
+          "id": "opp_1",
+          "name": "Opponent 1",
+          "health": 100,
+          "body": [
+            {
+              "x": 5,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 5
+            },
+            {
+              "x": 2,
+              "y": 5
+            },
+            {
+              "x": 2,
+              "y": 5
+            }
+          ],
+          "head": {
+            "x": 5,
+            "y": 5
+          },
+          "length": 5
+        },
+        {
+          "id": "opp_2",
+          "name": "Opponent 2",
+          "health": 92,
+          "body": [
+            {
+              "x": 6,
+              "y": 6
+            },
+            {
+              "x": 7,
+              "y": 6
+            },
+            {
+              "x": 7,
+              "y": 7
+            },
+            {
+              "x": 8,
+              "y": 7
+            }
+          ],
+          "head": {
+            "x": 6,
+            "y": 6
+          },
+          "length": 4
+        }
+      ]
+    },
+    "you": {
+      "id": "player_id",
+      "name": "Player Snake",
+      "health": 92,
+      "body": [
+        {
+          "x": 2,
+          "y": 4
+        },
+        {
+          "x": 2,
+          "y": 3
+        },
+        {
+          "x": 3,
+          "y": 3
+        },
+        {
+          "x": 3,
+          "y": 2
+        }
+      ],
+      "head": {
+        "x": 2,
+        "y": 4
+      },
+      "length": 4
+    },
+    "turn": 0
+  }
+}

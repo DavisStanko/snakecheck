@@ -1,0 +1,109 @@
+{
+  "name": "test_prefer_opponent_over_wall_or_self",
+  "mode": "standard",
+  "note": "6. Opponent body tile preferred over guaranteed death (wall/self) when cornered.",
+  "expect": {
+    "type": "exact",
+    "move": "up"
+  },
+  "payload": {
+    "game": {
+      "id": "test_prefer_opponent_over_wall_or_self",
+      "ruleset": {
+        "name": "standard",
+        "settings": {
+          "hazardDamagePerTurn": 14
+        }
+      }
+    },
+    "board": {
+      "width": 11,
+      "height": 11,
+      "food": [],
+      "hazards": [],
+      "snakes": [
+        {
+          "id": "player_id",
+          "name": "Player Snake",
+          "health": 100,
+          "body": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1,
+              "y": 0
+            },
+            {
+              "x": 1,
+              "y": 1
+            },
+            {
+              "x": 2,
+              "y": 1
+            }
+          ],
+          "head": {
+            "x": 0,
+            "y": 0
+          },
+          "length": 4
+        },
+        {
+          "id": "opp_0",
+          "name": "Opponent 0",
+          "health": 100,
+          "body": [
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": 0,
+              "y": 2
+            },
+            {
+              "x": 0,
+              "y": 3
+            }
+          ],
+          "head": {
+            "x": 0,
+            "y": 1
+          },
+          "length": 3
+        }
+      ]
+    },
+    "you": {
+      "id": "player_id",
+      "name": "Player Snake",
+      "health": 100,
+      "body": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        }
+      ],
+      "head": {
+        "x": 0,
+        "y": 0
+      },
+      "length": 4
+    },
+    "turn": 0
+  }
+}

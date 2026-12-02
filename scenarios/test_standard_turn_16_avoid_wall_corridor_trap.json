@@ -1,0 +1,251 @@
+{
+  "name": "test_standard_turn_16_avoid_wall_corridor_trap",
+  "mode": "standard",
+  "note": "Regression test: Game 1929e45f Turn 16. Avoid fatal 1-wide wall corridor trapped by own body.",
+  "expect": {
+    "type": "exact",
+    "move": "down"
+  },
+  "payload": {
+    "game": {
+      "id": "test_standard_turn_16_avoid_wall_corridor_trap",
+      "ruleset": {
+        "name": "standard",
+        "version": "v1.0.0",
+        "settings": {
+          "foodSpawnChance": 15,
+          "minimumFood": 1,
+          "hazardDamagePerTurn": 15,
+          "hazardMap": "",
+          "hazardMapAuthor": "",
+          "royale": {
+            "shrinkEveryNTurns": 0
+          },
+          "squad": {
+            "allowBodyCollisions": false,
+            "sharedElimination": false,
+            "sharedHealth": false,
+            "sharedLength": false
+          }
+        }
+      },
+      "timeout": 500,
+      "map": "standard",
+      "source": "arena"
+    },
+    "turn": 16,
+    "board": {
+      "height": 11,
+      "width": 11,
+      "food": [
+        {
+          "x": 8,
+          "y": 3
+        }
+      ],
+      "snakes": [
+        {
+          "id": "db731dfc-cbac-47ca-8bce-804e41d9cd82",
+          "name": "Rusty the Hungry Sneke",
+          "health": 94,
+          "body": [
+            {
+              "x": 6,
+              "y": 2
+            },
+            {
+              "x": 6,
+              "y": 3
+            },
+            {
+              "x": 6,
+              "y": 4
+            },
+            {
+              "x": 6,
+              "y": 5
+            },
+            {
+              "x": 6,
+              "y": 6
+            },
+            {
+              "x": 5,
+              "y": 6
+            }
+          ],
+          "head": {
+            "x": 6,
+            "y": 2
+          },
+          "length": 6,
+          "latency": "28",
+          "shout": "left,down,right",
+          "squad": "",
+          "customizations": {
+            "color": "#00aa33",
+            "head": "default",
+            "tail": "round-bum"
+          }
+        },
+        {
+          "id": "bafb4563-0548-4a50-b270-64cc7bbc2305",
+          "name": "Python Python",
+          "health": 100,
+          "body": [
+            {
+              "x": 9,
+              "y": 1
+            },
+            {
+              "x": 9,
+              "y": 2
+            },
+            {
+              "x": 9,
+              "y": 3
+            },
+            {
+              "x": 9,
+              "y": 4
+            },
+            {
+              "x": 9,
+              "y": 4
+            }
+          ],
+          "head": {
+            "x": 9,
+            "y": 1
+          },
+          "length": 5,
+          "latency": "500",
+          "shout": "",
+          "squad": "",
+          "customizations": {
+            "color": "#e74c3c",
+            "head": "dragon",
+            "tail": "dragon"
+          }
+        },
+        {
+          "id": "efd9e8b3-08c4-4af8-bc71-20cd53399a3e",
+          "name": "Snakes on a Control Plane",
+          "health": 86,
+          "body": [
+            {
+              "x": 7,
+              "y": 5
+            },
+            {
+              "x": 7,
+              "y": 6
+            },
+            {
+              "x": 8,
+              "y": 6
+            },
+            {
+              "x": 8,
+              "y": 7
+            }
+          ],
+          "head": {
+            "x": 7,
+            "y": 5
+          },
+          "length": 4,
+          "latency": "6",
+          "shout": "",
+          "squad": "",
+          "customizations": {
+            "color": "#fff200",
+            "head": "sand-worm",
+            "tail": "replit-notmark"
+          }
+        },
+        {
+          "id": "ec156b30-09d8-427a-bbf4-686c3c5998f8",
+          "name": "Anger Issued",
+          "health": 100,
+          "body": [
+            {
+              "x": 7,
+              "y": 1
+            },
+            {
+              "x": 6,
+              "y": 1
+            },
+            {
+              "x": 5,
+              "y": 1
+            },
+            {
+              "x": 4,
+              "y": 1
+            },
+            {
+              "x": 4,
+              "y": 1
+            }
+          ],
+          "head": {
+            "x": 7,
+            "y": 1
+          },
+          "length": 5,
+          "latency": "70",
+          "shout": "why would you need an A* for a 1D array? To find shortest path from X to Y, just do array.join``.match(/X.*?Y/)",
+          "squad": "",
+          "customizations": {
+            "color": "#393939",
+            "head": "default",
+            "tail": "block-bum"
+          }
+        }
+      ],
+      "hazards": []
+    },
+    "you": {
+      "id": "bafb4563-0548-4a50-b270-64cc7bbc2305",
+      "name": "Python Python",
+      "health": 100,
+      "body": [
+        {
+          "x": 9,
+          "y": 1
+        },
+        {
+          "x": 9,
+          "y": 2
+        },
+        {
+          "x": 9,
+          "y": 3
+        },
+        {
+          "x": 9,
+          "y": 4
+        },
+        {
+          "x": 9,
+          "y": 4
+        }
+      ],
+      "head": {
+        "x": 9,
+        "y": 1
+      },
+      "length": 5,
+      "latency": "500",
+      "shout": "",
+      "squad": "",
+      "customizations": {
+        "color": "#e74c3c",
+        "head": "dragon",
+        "tail": "dragon"
+      }
+    }
+  }
+}

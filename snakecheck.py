@@ -1,0 +1,356 @@
+#!/usr/bin/env python3
+"""Check any Battlesnake for common bugs over the standard HTTP API.
+
+Usage:
+    python3 snakecheck.py [BASE_URL] [-v]
+
+The checker sends every bundled scenario to ``POST /move`` and grades the
+reply against the scenario's expectation.  It uses only the Python standard
+library.
+"""
+
+import argparse
+import glob
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.request
+
+MOVES = ("up", "down", "left", "right")
+MOVE_SET = set(MOVES)
+TIMEOUT_MS = 500.0
+HTTP_TIMEOUT_SEC = 3.0
+HERE = os.path.dirname(os.path.abspath(__file__))
+DEFAULT_SCENARIOS = os.path.join(HERE, "scenarios")
+
+ANSI_RESET = "\033[0m"
+SNAKE_COLORS = ("\033[32m", "\033[31m", "\033[33m", "\033[36m")  # green, red, amber, cyan
+HAZARD_BG = "\033[48;5;94m"
+FOOD_COLOR = "\033[31m"
+
+
+def _supports_color():
+    return sys.stdout.isatty() and os.environ.get("NO_COLOR") is None
+
+
+def _expected_words(expect):
+    kind = expect.get("type")
+    if kind == "exact":
+        return str(expect.get("move"))
+    if kind == "one_of":
+        return ", ".join(expect.get("moves", []))
+    if kind == "not":
+        return "anything but " + ", ".join(expect.get("moves", []))
+    return "unknown expectation"
+
+
+def _satisfies(expect, move):
+    kind = expect.get("type")
+    if kind == "exact":
+        return move == expect.get("move")
+    if kind == "one_of":
+        return move in expect.get("moves", [])
+    if kind == "not":
+        return move not in expect.get("moves", [])
+    return False
+
+
+def _snake_letter(index):
+    if index < 26:
+        return chr(ord("A") + index)
+    return "?"
+
+
+def _render_board(payload, color):
+    board = payload.get("board", {})
+    width = int(board.get("width", 11))
+    height = int(board.get("height", 11))
+    snakes = board.get("snakes", []) or []
+    you = payload.get("you", {}) or {}
+    you_id = you.get("id")
+
+    ordered = []
+    for s in snakes:
+        if s.get("id") == you_id:
+            ordered.append(s)
+    for s in snakes:
+        if s.get("id") != you_id:
+            ordered.append(s)
+
+    letters = {}
+    colors = {}
+    opp_index = 0
+    for s in ordered:
+        sid = s.get("id")
+        if sid == you_id:
+            letters[sid] = "Y"
+            colors[sid] = SNAKE_COLORS[0]
+        else:
+            letters[sid] = _snake_letter(opp_index)
+            colors[sid] = SNAKE_COLORS[1 + (opp_index % (len(SNAKE_COLORS) - 1))]
+            opp_index += 1
+
+    # Most specific glyph per cell: head (uppercase) beats body (lowercase).
+    head_at = {}
+    body_at = {}
+    for s in ordered:
+        sid = s.get("id")
+        body = s.get("body", []) or []
+        for i, seg in enumerate(body):
+            key = (int(seg.get("x", 0)), int(seg.get("y", 0)))
+            if i == 0:
+                head_at[key] = sid
+            else:
+                body_at.setdefault(key, sid)
+
+    food = {(int(f.get("x", 0)), int(f.get("y", 0))) for f in (board.get("food") or [])}
+    hazards = {(int(h.get("x", 0)), int(h.get("y", 0))) for h in (board.get("hazards") or [])}
+
+    def cell(x, y):
+        key = (x, y)
+        hazard = key in hazards
+        glyph = None
+        col = ""
+        if key in head_at:
+            sid = head_at[key]
+            glyph = letters[sid].upper()
+            col = colors[sid] if color else ""
+        elif key in body_at:
+            sid = body_at[key]
+            glyph = letters[sid].lower()
+            col = colors[sid] if color else ""
+        elif key in food:
+            glyph = "\u25cf"  # ●
+            col = FOOD_COLOR if color else ""
+        elif hazard:
+            glyph = "\u2592"  # ▒
+        else:
+            glyph = "\u00b7"  # ·
+
+        if hazard and color:
+            return f"{HAZARD_BG}{col}{glyph}{ANSI_RESET}"
+        if col:
+            return f"{col}{glyph}{ANSI_RESET}"
+        return glyph
+
+    lines = []
+    gutter = 4
+    header = " " * gutter + "  " + "  ".join(str(x) for x in range(width))
+    lines.append(header)
+    for y in range(height - 1, -1, -1):
+        cells = "  ".join(cell(x, y) for x in range(width))
+        lines.append(f"{y:>{gutter}}  {cells}")
+
+    lines.append("")
+    for s in ordered:
+        sid = s.get("id")
+        letter = letters[sid]
+        tag = "(you)" if sid == you_id else "     "
+        col = colors[sid] if color else ""
+        reset = ANSI_RESET if color else ""
+        lines.append(
+            f"  {col}{letter}{reset} {tag}  len {int(s.get('length', len(s.get('body', [])))):>2} "
+            f"\u00b7 hp {int(s.get('health', 0)):>2}"
+        )
+    return "\n".join(lines)
+
+
+def _legend():
+    return (
+        "Legend: Y/y = you (green); A/a, B/b, C/c = opponents (red, amber, cyan); "
+        "uppercase = head, lowercase = body. \u25cf food, \u00b7 empty, "
+        "\u2592 / shaded = hazard. Rows are labelled by y, 10 at the top."
+    )
+
+
+def _post_move(base_url, payload):
+    data = json.dumps(payload).encode("utf-8")
+    req = urllib.request.Request(
+        base_url.rstrip("/") + "/move",
+        data=data,
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
+    start = time.perf_counter()
+    with urllib.request.urlopen(req, timeout=HTTP_TIMEOUT_SEC) as resp:
+        body = resp.read()
+    elapsed_ms = (time.perf_counter() - start) * 1000.0
+    return elapsed_ms, body
+
+
+def _verify_endpoint(base_url):
+    try:
+        req = urllib.request.Request(base_url.rstrip("/") + "/", method="GET")
+        with urllib.request.urlopen(req, timeout=10.0) as resp:
+            resp.read()
+        return True, ""
+    except Exception as exc:  # noqa: BLE001 - report any connection problem
+        return False, str(exc)
+
+
+def _load_scenarios(path):
+    files = sorted(glob.glob(os.path.join(path, "*.json")))
+    scenarios = []
+    for filename in files:
+        with open(filename, encoding="utf-8") as f:
+            scenarios.append(json.load(f))
+    return scenarios
+
+
+def _print_failure(result, color):
+    name = result["name"]
+    expect = result["expect"]
+    payload = result["payload"]
+    mode = result.get("mode", "standard")
+    turn = payload.get("turn", 0)
+    if result["status"] == "timeout":
+        print(f"TIMEOUT {name} reply {result['elapsed_ms']:.0f} ms (limit {TIMEOUT_MS:.0f} ms)")
+        return
+    if result["status"] == "contract":
+        print(f"CONTRACT {name} invalid reply: {result['reason']} ({result['elapsed_ms']:.0f} ms)")
+        return
+    print(
+        f"FAIL {name} played {result['played']} accepted "
+        f"{_expected_words(expect)} {result['elapsed_ms']:.0f} ms"
+    )
+
+
+def _print_failure_verbose(result, color):
+    name = result["name"]
+    expect = result["expect"]
+    payload = result["payload"]
+    mode = result.get("mode", "standard")
+    turn = payload.get("turn", 0)
+    print()
+    print(f"FAIL {name} \u2014 {mode}, turn {turn}, reply {result['elapsed_ms']:.0f} ms")
+    note = (result.get("note") or "").strip()
+    if note:
+        print("note: " + " ".join(note.split()))
+    print()
+    print(_render_board(payload, color))
+    print()
+    played = result.get("played") or "\u2014"
+    print(f"  accepted: {_expected_words(expect)}        played: {played}")
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(
+        description="Check a Battlesnake for common bugs over the standard HTTP API."
+    )
+    parser.add_argument("base_url", nargs="?", default="http://localhost:8000",
+                        help="snake base URL (default: http://localhost:8000)")
+    parser.add_argument("-v", "--verbose", action="store_true",
+                        help="print a board block for every failure")
+    parser.add_argument("--scenarios", default=DEFAULT_SCENARIOS,
+                        help="scenario directory (default: bundled scenarios/)")
+    args = parser.parse_args(argv)
+
+    color = _supports_color()
+    if args.verbose:
+        print(_legend())
+        print()
+
+    ok, err = _verify_endpoint(args.base_url)
+    if not ok:
+        print(f"Error: no Battlesnake answered GET / at {args.base_url}: {err}", file=sys.stderr)
+        return 2
+
+    scenarios = _load_scenarios(args.scenarios)
+    if not scenarios:
+        print(f"Error: no scenario files found in {args.scenarios}", file=sys.stderr)
+        return 2
+
+    passed = failed = timed_out = contract = 0
+    wall_start = time.perf_counter()
+    slowest_ms = -1.0
+    slowest_name = ""
+
+    for scenario in scenarios:
+        name = scenario.get("name", "unnamed")
+        payload = scenario["payload"]
+        expect = scenario["expect"]
+        note = scenario.get("note", "")
+        mode = scenario.get("mode", "standard")
+        result = {
+            "name": name,
+            "payload": payload,
+            "expect": expect,
+            "note": note,
+            "mode": mode,
+            "elapsed_ms": 0.0,
+            "played": None,
+            "status": "fail",
+            "reason": "",
+        }
+        try:
+            elapsed_ms, body = _post_move(args.base_url, payload)
+            result["elapsed_ms"] = elapsed_ms
+            if elapsed_ms > slowest_ms:
+                slowest_ms = elapsed_ms
+                slowest_name = name
+            try:
+                reply = json.loads(body.decode("utf-8"))
+            except Exception:
+                result["status"] = "contract"
+                result["reason"] = "reply is not valid JSON"
+                contract += 1
+                _emit(result, args.verbose, color)
+                continue
+            move = reply.get("move") if isinstance(reply, dict) else None
+            result["played"] = move
+            if not isinstance(move, str) or move not in MOVE_SET:
+                result["status"] = "contract"
+                result["reason"] = f"missing or invalid move {move!r}"
+                contract += 1
+                _emit(result, args.verbose, color)
+                continue
+            if elapsed_ms > TIMEOUT_MS:
+                result["status"] = "timeout"
+                timed_out += 1
+                _emit(result, args.verbose, color)
+                continue
+            if _satisfies(expect, move):
+                passed += 1
+                result["status"] = "pass"
+            else:
+                failed += 1
+                result["status"] = "fail"
+                _emit(result, args.verbose, color)
+        except urllib.error.HTTPError as exc:
+            result["elapsed_ms"] = (time.perf_counter() - wall_start) * 1000.0
+            result["status"] = "contract"
+            result["reason"] = f"HTTP {exc.code}"
+            contract += 1
+            _emit(result, args.verbose, color)
+        except urllib.error.URLError as exc:
+            result["status"] = "contract"
+            result["reason"] = f"connection error: {exc.reason}"
+            contract += 1
+            _emit(result, args.verbose, color)
+        except Exception as exc:  # noqa: BLE001 - a broken snake should not crash the checker
+            result["status"] = "contract"
+            result["reason"] = f"request failed: {exc}"
+            contract += 1
+            _emit(result, args.verbose, color)
+
+    total_sec = time.perf_counter() - wall_start
+    slowest = f"{slowest_ms:.0f} ms ({slowest_name})" if slowest_ms >= 0 else "n/a"
+    print()
+    print(
+        f"{passed} passed, {failed} failed, {timed_out} timeout, {contract} contract "
+        f"in {total_sec:.1f}s; slowest reply {slowest}"
+    )
+    return 0 if (failed == 0 and timed_out == 0 and contract == 0) else 1
+
+
+def _emit(result, verbose, color):
+    if verbose:
+        _print_failure_verbose(result, color)
+    else:
+        _print_failure(result, color)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

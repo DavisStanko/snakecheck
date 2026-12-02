@@ -1,0 +1,82 @@
+{
+  "name": "test_urgent_food_eating_on_critical_health",
+  "mode": "standard",
+  "note": "7. Urgent food seeking on 1 HP to prevent starvation.",
+  "expect": {
+    "type": "exact",
+    "move": "up"
+  },
+  "payload": {
+    "game": {
+      "id": "test_urgent_food_eating_on_critical_health",
+      "ruleset": {
+        "name": "standard",
+        "settings": {
+          "hazardDamagePerTurn": 14
+        }
+      }
+    },
+    "board": {
+      "width": 11,
+      "height": 11,
+      "food": [
+        {
+          "x": 5,
+          "y": 6
+        }
+      ],
+      "hazards": [],
+      "snakes": [
+        {
+          "id": "player_id",
+          "name": "Player Snake",
+          "health": 1,
+          "body": [
+            {
+              "x": 5,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 5
+            }
+          ],
+          "head": {
+            "x": 5,
+            "y": 5
+          },
+          "length": 3
+        }
+      ]
+    },
+    "you": {
+      "id": "player_id",
+      "name": "Player Snake",
+      "health": 1,
+      "body": [
+        {
+          "x": 5,
+          "y": 5
+        },
+        {
+          "x": 4,
+          "y": 5
+        },
+        {
+          "x": 3,
+          "y": 5
+        }
+      ],
+      "head": {
+        "x": 5,
+        "y": 5
+      },
+      "length": 3
+    },
+    "turn": 0
+  }
+}
