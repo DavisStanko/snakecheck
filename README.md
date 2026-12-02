@@ -31,13 +31,9 @@ separately from wrong moves.
 
 The process exits non-zero when anything fails, so it works as a gate.
 
-## Sample failure
+## Output
 
-```
-FAIL test_duel_turn_78_must_keep_opponent_cornered played left accepted up 187 ms
-```
-
-With `-v`, each failure also prints the board:
+By default, every failure prints a board block:
 
 ```
 FAIL test_duel_turn_78_must_keep_opponent_cornered — duel, turn 78, reply 187 ms
@@ -53,6 +49,15 @@ note: move up to preserve the forced corner line
   A        len 11 · hp 89
 
   accepted: up        played: left
+```
+
+Passes are only counted, never listed. With `-v`, **every** scenario prints a
+board block, including passes:
+
+```
+PASS test_duel_turn_78_must_keep_opponent_cornered — duel, turn 78, reply 12 ms
+...
+  accepted: up        played: up
 ```
 
 Uppercase letters are heads, lowercase are bodies. `Y` is you; `A`, `B`, `C`

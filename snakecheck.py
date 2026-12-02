@@ -199,32 +199,28 @@ def _load_scenarios(path):
     return scenarios
 
 
-def _print_failure(result, color):
+def _print_result_block(result, color):
     name = result["name"]
     expect = result["expect"]
     payload = result["payload"]
     mode = result.get("mode", "standard")
     turn = payload.get("turn", 0)
-    if result["status"] == "timeout":
-        print(f"TIMEOUT {name} reply {result['elapsed_ms']:.0f} ms (limit {TIMEOUT_MS:.0f} ms)")
-        return
-    if result["status"] == "contract":
-        print(f"CONTRACT {name} invalid reply: {result['reason']} ({result['elapsed_ms']:.0f} ms)")
-        return
-    print(
-        f"FAIL {name} played {result['played']} accepted "
-        f"{_expected_words(expect)} {result['elapsed_ms']:.0f} ms"
-    )
-
-
-def _print_failure_verbose(result, color):
-    name = result["name"]
-    expect = result["expect"]
-    payload = result["payload"]
-    mode = result.get("mode", "standard")
-    turn = payload.get("turn", 0)
+    status = result["status"]
     print()
-    print(f"FAIL {name} \u2014 {mode}, turn {turn}, reply {result['elapsed_ms']:.0f} ms")
+    if status == "timeout":
+        print(
+            f"TIMEOUT {name} \u2014 {mode}, turn {turn}, reply "
+            f"{result['elapsed_ms']:.0f} ms (limit {TIMEOUT_MS:.0f} ms)"
+        )
+    elif status == "contract":
+        print(
+            f"CONTRACT {name} \u2014 {mode}, turn {turn}, invalid reply: "
+            f"{result['reason']} ({result['elapsed_ms']:.0f} ms)"
+        )
+    elif status == "pass":
+        print(f"PASS {name} \u2014 {mode}, turn {turn}, reply {result['elapsed_ms']:.0f} ms")
+    else:
+        print(f"FAIL {name} \u2014 {mode}, turn {turn}, reply {result['elapsed_ms']:.0f} ms")
     note = (result.get("note") or "").strip()
     if note:
         print("note: " + " ".join(note.split()))
@@ -317,7 +313,7 @@ def main(argv=None):
             else:
                 failed += 1
                 result["status"] = "fail"
-                _emit(result, args.verbose, color)
+            _emit(result, args.verbose, color)
         except urllib.error.HTTPError as exc:
             result["elapsed_ms"] = (time.perf_counter() - wall_start) * 1000.0
             result["status"] = "contract"
@@ -346,10 +342,8 @@ def main(argv=None):
 
 
 def _emit(result, verbose, color):
-    if verbose:
-        _print_failure_verbose(result, color)
-    else:
-        _print_failure(result, color)
+    if verbose or result["status"] != "pass":
+        _print_result_block(result, color)
 
 
 if __name__ == "__main__":
