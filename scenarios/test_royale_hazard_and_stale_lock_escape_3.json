@@ -1,7 +1,7 @@
 {
   "name": "test_royale_hazard_and_stale_lock_escape_3",
   "mode": "royale",
-  "note": "Near-death hazard penalty ordering and severe stale-lock override.",
+  "note": "Up and down are blocked by bodies. Right is a two-cell notch that ends at a longer snake's head. Left pays one hazard step and keeps the border column.",
   "expect": {
     "type": "exact",
     "move": "left"

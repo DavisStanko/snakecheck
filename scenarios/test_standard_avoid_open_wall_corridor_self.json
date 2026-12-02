@@ -1,7 +1,7 @@
 {
   "name": "test_standard_avoid_open_wall_corridor_self",
   "mode": "standard",
-  "note": "Snake (len 32) at (1, 1) must move up into open territory (62 cells) instead of down into a 13-cell pocket due to an open wall corridor false penalty along the left edge.",
+  "note": "Left is your own body and right is the wall. Down follows the one-wide corridor along the wall, a bad place for a snake this long. Up keeps the open top of the board.",
   "expect": {
     "type": "exact",
     "move": "up"

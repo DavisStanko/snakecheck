@@ -1,7 +1,7 @@
 {
   "name": "test_constrictor_7x7_must_take_right_for_tie",
   "mode": "constrictor",
-  "note": "From (2,1), right to (3,1) is the only move that avoids a forced loss (exhaustively verified: right guarantees at least a tie, up/left/down all lose).",
+  "note": "Up is your own body. Left and down squeeze into the bottom strip the opponent is already entering, and lose the race for the last open cells. Right takes the middle room and holds the tie.",
   "expect": {
     "type": "exact",
     "move": "right"

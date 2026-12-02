@@ -1,7 +1,7 @@
 {
   "name": "test_constrictor_pocket_dfs_and_tiebreak_escape_5",
   "mode": "constrictor",
-  "note": "Static DFS pocket survival and tight dead-end tie-break preservation.",
+  "note": "Up is a body and down is the wall. A 50/50 head-on collision risk to the left is better than guaranteed death to the right, where the closing board seals you in.",
   "expect": {
     "type": "exact",
     "move": "left"

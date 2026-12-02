@@ -1,7 +1,7 @@
 {
   "name": "test_royale_hazard_and_stale_lock_escape_2",
   "mode": "royale",
-  "note": "Near-death hazard penalty ordering and severe stale-lock override.",
+  "note": "Up is your own body and left is the hazard border. Down turns out of the corridor along the ring and back into the open board.",
   "expect": {
     "type": "exact",
     "move": "down"

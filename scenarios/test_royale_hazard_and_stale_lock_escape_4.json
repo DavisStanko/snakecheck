@@ -1,7 +1,7 @@
 {
   "name": "test_royale_hazard_and_stale_lock_escape_4",
   "mode": "royale",
-  "note": "Near-death hazard penalty ordering and severe stale-lock override.",
+  "note": "Up is the wall and down is a blocked hazard cell. Both ways out cross the hazard, but left eats on the way, which pays back the damage. Right pays the same damage for nothing.",
   "expect": {
     "type": "exact",
     "move": "left"

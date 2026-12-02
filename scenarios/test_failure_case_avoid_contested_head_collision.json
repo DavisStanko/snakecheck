@@ -1,7 +1,7 @@
 {
   "name": "test_failure_case_avoid_contested_head_collision",
   "mode": "standard",
-  "note": "Our snake at (1, 0) length 6, the opponent at (2, 1) length 8. Must select safe move 'left' to (0, 0), not contested move 'up' to (1, 1).",
+  "note": "You are at (1, 0), length 6; the opponent at (2, 1) is length 8. Take the safe move left to (0, 0), not the contested move up to (1, 1), where the longer snake's head can meet yours.",
   "expect": {
     "type": "exact",
     "move": "left"

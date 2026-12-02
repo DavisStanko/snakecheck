@@ -1,7 +1,7 @@
 {
   "name": "test_royale_hazard_and_stale_lock_escape_1",
   "mode": "royale",
-  "note": "Near-death hazard penalty ordering and severe stale-lock override.",
+  "note": "Down and right are blocked by bodies. At 39 health the hazard costs 15 a turn, and the only food on the board is along the top row. Up climbs the hazard column toward it; left drifts into open board with no food in reach and starves.",
   "expect": {
     "type": "exact",
     "move": "up"

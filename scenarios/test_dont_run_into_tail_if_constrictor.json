@@ -1,7 +1,7 @@
 {
   "name": "test_dont_run_into_tail_if_constrictor",
   "mode": "constrictor",
-  "note": "Non-receding tail obstacle.",
+  "note": "Your tail is the far end of the coil below and to the left, and it never recedes here: lines that plan to follow it through fail. Right is the clean exit from the coil.",
   "expect": {
     "type": "exact",
     "move": "right"

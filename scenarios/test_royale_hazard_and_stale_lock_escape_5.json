@@ -1,7 +1,7 @@
 {
   "name": "test_royale_hazard_and_stale_lock_escape_5",
   "mode": "royale",
-  "note": "Near-death hazard penalty ordering and severe stale-lock override.",
+  "note": "Left is blocked by a body and right is the wall. Down eats, but the corner past it is a hazard corridor walled in by your own body. Up pays one hazard step and comes back inside to open board.",
   "expect": {
     "type": "exact",
     "move": "up"

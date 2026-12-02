@@ -1,7 +1,7 @@
 {
   "name": "test_royale_avoid_lethal_hazard_suicide",
   "mode": "royale",
-  "note": "With hp=9 <= 1+hazard_dmg, avoid guaranteed Turn-1 lethal hazard down, choose non-hazard right.",
+  "note": "At 9 health, the hazard below costs more than you have: stepping into it is guaranteed death. Take the non-hazard right.",
   "expect": {
     "type": "exact",
     "move": "right"
