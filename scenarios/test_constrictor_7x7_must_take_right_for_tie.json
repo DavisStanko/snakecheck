@@ -1,7 +1,7 @@
 {
   "name": "test_constrictor_7x7_must_take_right_for_tie",
   "mode": "constrictor",
-  "note": "7x7 constrictor duel against the opponent: from (2,1), right to (3,1) is the only move that avoids a forced loss (exhaustively verified: right guarantees at least a tie, up/left/down all lose). The engine played down to (2,0) and died by self-collision 6 moves later.",
+  "note": "From (2,1), right to (3,1) is the only move that avoids a forced loss (exhaustively verified: right guarantees at least a tie, up/left/down all lose).",
   "expect": {
     "type": "exact",
     "move": "right"

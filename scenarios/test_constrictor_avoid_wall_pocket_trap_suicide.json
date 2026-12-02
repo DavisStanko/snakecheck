@@ -1,7 +1,7 @@
 {
   "name": "test_constrictor_avoid_wall_pocket_trap_suicide",
   "mode": "constrictor",
-  "note": "Constrictor 4P: Head at (10, 6), moving up enters 3-cell dead-end pocket capped by body at (10, 9), must choose down into 25+ open cells.",
+  "note": "Head at (10, 6), moving up enters 3-cell dead-end pocket capped by body at (10, 9), must choose down into 25+ open cells.",
   "expect": {
     "type": "exact",
     "move": "down"

@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_unsafe_tail_pocket_1",
   "mode": "standard",
-  "note": "In 4P multiplayer, avoid minimax-unsafe 3-cell tail pocket right, escape left into 81 open squares.",
+  "note": "Avoid minimax-unsafe 3-cell tail pocket right, escape left into 81 open squares.",
   "expect": {
     "type": "exact",
     "move": "left"

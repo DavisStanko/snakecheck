@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_head_threat_4cell_deadend_2",
   "mode": "standard",
-  "note": "In 4P multiplayer, avoid 4-cell dead-end pocket down, choose open board escape.",
+  "note": "Avoid 4-cell dead-end pocket down, choose open board escape.",
   "expect": {
     "type": "one_of",
     "moves": [

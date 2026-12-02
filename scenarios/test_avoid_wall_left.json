@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_wall_left",
   "mode": "standard",
-  "note": "Multiplayer: Head at (0, 3), left leads to out-of-bounds wall death, must choose up or down.",
+  "note": "Head at (0, 3), left leads to out-of-bounds wall death, must choose up or down.",
   "expect": {
     "type": "one_of",
     "moves": [
