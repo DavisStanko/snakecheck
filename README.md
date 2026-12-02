@@ -2,7 +2,7 @@
 
 **Check your Battlesnake for common bugs in under a minute.**
 
-`snakecheck` sends pre-made board states to your Battlesnake's HTTP API and checks the moves it returns. Uses only the Python standard library.
+`snakecheck` sends pre-made board states to your Battlesnake's HTTP API and checks the moves it returns.
 
 Start your snake locally on port 8000, then run:
 
@@ -12,11 +12,11 @@ cd snakecheck
 python3 snakecheck.py http://localhost:8000
 ```
 
-Your snake must already be running and answer `GET /`. The checker verifies that first, then sends every bundled scenario to `POST /move`.
+Your snake must already be running and answer `GET /` and `POST /move`.
 
 ## What it checks
 
-The scenarios cover common mistakes: walls, self and opponent bodies, non-receding constrictor tails, dead-end pockets, head-to-head threats, wrap arithmetic, Royale hazards, and starvation. Each scenario grades your move using one of three rules:
+The scenarios cover common mistakes: avoid walls, self and opponent bodies, non-receding constrictor tails, dead-end pockets, head-to-head threats, hazards, and starvation. Each scenario grades your move using one of three rules:
 
 - **exact**: one specific move is correct.
 - **one_of**: any of a set of moves is accepted.
@@ -57,7 +57,7 @@ Uppercase letters are heads, lowercase are bodies. `Y` is you; `A`, `B`, `C` are
 
 ## Adding a scenario
 
-Add one JSON file to `scenarios/`:
+Add a JSON file to `scenarios/`:
 
 ```json
 {
