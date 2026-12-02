@@ -6,7 +6,11 @@
 standard Battlesnake HTTP API and grades the reply. No dependencies, no
 configuration, one command.
 
+Clone the repo and run it against your snake:
+
 ```bash
+git clone https://github.com/DavisStanko/snakecheck.git
+cd snakecheck
 python3 snakecheck.py http://localhost:8000
 ```
 
