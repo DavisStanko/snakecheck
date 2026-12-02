@@ -100,6 +100,6 @@ selects the ruleset (`standard`, `duel`, `royale`, `constrictor`, `wrapped`).
 Use a unique `game.id` per scenario so servers that cache per game cannot carry
 state between checks.
 
-## Licence
+## License
 
-GPLv3. See `LICENSE`.
+This project uses the GPL-3.0 license. See the [LICENSE.md](LICENSE.md) file for details.
