@@ -33,7 +33,7 @@
       "map": "standard",
       "source": "arena"
     },
-    "turn": 375,
+    "turn": 0,
     "board": {
       "height": 11,
       "width": 11,
