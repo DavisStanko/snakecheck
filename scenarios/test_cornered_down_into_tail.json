@@ -1,5 +1,5 @@
 {
-  "name": "test_multiplayer_cornered_down_into_tail",
+  "name": "test_cornered_down_into_tail",
   "mode": "standard",
   "note": "Multiplayer: Head at (0, 5), up enters enclosed 15-cell corridor with opponent at entrance, must move down following receding tail.",
   "expect": {

@@ -1,5 +1,5 @@
 {
-  "name": "test_multiplayer_avoid_wall_up",
+  "name": "test_avoid_wall_up",
   "mode": "standard",
   "note": "Multiplayer: Head at (7, 10), up leads to out-of-bounds wall death, must choose left or right.",
   "expect": {

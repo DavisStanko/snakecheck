@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_wall_and_opponent_body_suicide",
   "mode": "standard",
-  "note": "",
+  "note": "The wall and opponent bodies rule out every direction except right.",
   "expect": {
     "type": "exact",
     "move": "right"

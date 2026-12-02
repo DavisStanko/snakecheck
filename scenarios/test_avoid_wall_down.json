@@ -1,5 +1,5 @@
 {
-  "name": "test_multiplayer_avoid_wall_down",
+  "name": "test_avoid_wall_down",
   "mode": "standard",
   "note": "Multiplayer: Head at (3, 0), down leads to out-of-bounds wall death, must choose left or right.",
   "expect": {
