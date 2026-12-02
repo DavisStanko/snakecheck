@@ -1,34 +1,52 @@
 # snakecheck
 
-Test runner that posts deterministic tactical positions to your Battlesnake's HTTP API and grades the moves. Uses only the Python standard library.
+**Test your Battlesnake for common bugs. It takes less than one minute.**
 
-## Usage
+snakecheck sends test positions to your snake and checks the moves it sends back. Each position has a correct move. If your snake picks a bad move, snakecheck shows you the board and tells you what went wrong.
 
-Start your snake locally (the example below assumes port `8000`), then run:
+You need Python 3. There is nothing to install and nothing to set up.
+
+## Run it
+
+Your snake must be running first. Then run:
 
 ```bash
-git clone [https://github.com/DavisStanko/snakecheck.git](https://github.com/DavisStanko/snakecheck.git)
+git clone https://github.com/DavisStanko/snakecheck.git
 cd snakecheck
 python3 snakecheck.py http://localhost:8000
 ```
 
-The runner checks `GET /` first to verify your server is up, then sends each scenario to `POST /move`.
+First, snakecheck checks that your snake answers `GET /`. Then it sends each test position to `POST /move` and checks the reply.
 
-## What it checks
+## What it tests
 
-The bundled scenarios test common tactical mistakes across walls, self/opponent bodies, constrictor tails, dead-end pockets, head-to-head threats, wrap arithmetic, Royale hazards, and starvation.
+Each test position comes from a real mistake in a real game. The tests cover:
 
-Each scenario grades your snake's move using one of three rules:
+- walls and your own body
+- the bodies of other snakes
+- tails in constrictor mode
+- dead ends with no way out
+- head-to-head moves
+- wrapped boards
+- hazards in Royale mode
+- food and starvation
 
-- `exact`: one specific move is valid.
-- `one_of`: any move in a given list is valid.
-- `not`: any move except the listed ones is valid.
+Each test expects one of three things:
 
-Replies taking longer than 500 ms are marked as timeouts. Invalid JSON or replies missing a valid direction (`up`, `down`, `left`, `right`) are marked as invalid responses.
+- **exact** — only one move is correct.
+- **one_of** — a few moves are correct. Any of them passes.
+- **not** — any move passes, except the moves on the list.
+
+A reply also fails if:
+
+- it takes more than 500 ms. This is a **timeout** failure.
+- it is not valid JSON, or the move is not `up`, `down`, `left`, or `right`. This is a **contract** failure.
+
+Timeouts and contract failures are reported separately from wrong moves. If any test fails, the program exits with a non-zero code. You can use it as a gate in a script or in CI.
 
 ## Output
 
-Failed scenarios print an ASCII board:
+When a test fails, snakecheck prints the board:
 
 ```
 FAIL test_duel_turn_78_must_keep_opponent_cornered — duel, turn 78, reply 187 ms
@@ -53,20 +71,24 @@ note: move up to preserve the forced corner line
   accepted: up        played: left
 ```
 
-Pass `-v` to print the board block for passing scenarios as well.
+Passed tests are only counted. They do not print. With `-v`, every test prints its board, pass or fail:
 
-**Legend:**
-- `Y` / `y`: your head and body
-- `A`, `B`, `C` / `a`, `b`, `c`: opponent heads and bodies
-- `●`: food
-- `▒`: hazard (shaded on empty tiles)
-- `·`: empty tile
+```
+PASS test_duel_turn_78_must_keep_opponent_cornered — duel, turn 78, reply 12 ms
+...
+  accepted: up        played: up
+```
 
-ANSI colors are enabled in TTY terminals and disabled when piped.
+How to read the board:
 
-## Adding scenarios
+- Uppercase letters are heads. Lowercase letters are bodies.
+- `Y` is your snake. `A`, `B`, and `C` are the other snakes.
+- `●` is food. `·` is an empty square. `▒` is a hazard square with nothing on it.
+- On a terminal, the board uses colour. When the output goes to a file or a pipe, colour is off. The letters still show which snake is which.
 
-Drop a JSON file into `scenarios/`:
+## Add a test
+
+Add one JSON file to `scenarios/`:
 
 ```json
 {
@@ -83,8 +105,8 @@ Drop a JSON file into `scenarios/`:
 }
 ```
 
-`payload` is a standard Battlesnake `/move` request body. Supported values for `game.ruleset.name` are `standard`, `duel`, `royale`, `constrictor`, and `wrapped`. Give each scenario a unique `game.id` so stateful servers don't leak cached game state between checks.
+`payload` is a full Battlesnake `/move` request, in the normal API format. `game.ruleset.name` sets the game mode: `standard`, `duel`, `royale`, `constrictor`, or `wrapped`. Give each test a different `game.id`. Some servers remember old games, and a new id stops one test from changing the result of the next test.
 
 ## License
 
-GPL-3.0. See [LICENSE.md](LICENSE.md).
+This project uses the GPL-3.0 license. See the [LICENSE.md](LICENSE.md) file for details.
