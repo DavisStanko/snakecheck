@@ -1,5 +1,5 @@
 {
-  "name": "test_avoid_head_threat_2cell_pocket_2",
+  "name": "test_avoid_head_threat_2_cell_pocket_2",
   "mode": "standard",
   "note": "Left is the wall and up is your own body. Right is a one-cell notch inside the longer snake's coil. Down passes its head and keeps the open left-hand column.",
   "expect": {
