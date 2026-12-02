@@ -1,5 +1,5 @@
 {
-  "name": "elim_placement_second_over_third",
+  "name": "test_elim_placement_second_over_third",
   "mode": "standard",
   "note": "First place is unreachable here, so survival length is the wrong objective. Left eats the food but walks into a dead end and dies 3rd. Right forces a head-to-head where an opponent dies first, then we starve and die 2nd. Placement points reward eliminating an opponent before us (2nd is worth more than 3rd even though we die one turn sooner), so the shorter-lived 2nd-place line is correct. Do not chase first place or longest survival in this position.",
   "expect": {
@@ -8,7 +8,7 @@
   },
   "payload": {
     "game": {
-      "id": "elim_placement_second_over_third",
+      "id": "test_elim_placement_second_over_third",
       "ruleset": {
         "name": "standard",
         "settings": {}
