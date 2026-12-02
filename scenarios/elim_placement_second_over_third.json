@@ -1,0 +1,172 @@
+{
+  "name": "elim_placement_second_over_third",
+  "mode": "standard",
+  "note": "First place is unreachable here, so survival length is the wrong objective. Left eats the food but walks into a dead end and dies 3rd. Right forces a head-to-head where an opponent dies first, then we starve and die 2nd. Placement points reward eliminating an opponent before us (2nd is worth more than 3rd even though we die one turn sooner), so the shorter-lived 2nd-place line is correct. Do not chase first place or longest survival in this position.",
+  "expect": {
+    "type": "exact",
+    "move": "right"
+  },
+  "payload": {
+    "game": {
+      "id": "elim_placement_second_over_third",
+      "ruleset": {
+        "name": "standard",
+        "settings": {}
+      }
+    },
+    "turn": 0,
+    "board": {
+      "width": 7,
+      "height": 5,
+      "snakes": [
+        {
+          "id": "you",
+          "name": "You",
+          "health": 2,
+          "body": [
+            {
+              "x": 1,
+              "y": 1
+            },
+            {
+              "x": 1,
+              "y": 0
+            },
+            {
+              "x": 2,
+              "y": 0
+            }
+          ],
+          "head": {
+            "x": 1,
+            "y": 1
+          },
+          "length": 3
+        },
+        {
+          "id": "opp_0",
+          "name": "Opponent 0",
+          "health": 100,
+          "body": [
+            {
+              "x": 3,
+              "y": 1
+            },
+            {
+              "x": 4,
+              "y": 1
+            }
+          ],
+          "head": {
+            "x": 3,
+            "y": 1
+          },
+          "length": 2
+        },
+        {
+          "id": "opp_1",
+          "name": "Opponent 1",
+          "health": 100,
+          "body": [
+            {
+              "x": 5,
+              "y": 4
+            },
+            {
+              "x": 4,
+              "y": 4
+            },
+            {
+              "x": 3,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 4
+            },
+            {
+              "x": 1,
+              "y": 4
+            },
+            {
+              "x": 1,
+              "y": 3
+            },
+            {
+              "x": 1,
+              "y": 2
+            },
+            {
+              "x": 2,
+              "y": 2
+            },
+            {
+              "x": 3,
+              "y": 2
+            },
+            {
+              "x": 4,
+              "y": 2
+            },
+            {
+              "x": 5,
+              "y": 2
+            },
+            {
+              "x": 0,
+              "y": 3
+            },
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 4,
+              "y": 0
+            }
+          ],
+          "head": {
+            "x": 5,
+            "y": 4
+          },
+          "length": 15
+        }
+      ],
+      "food": [
+        {
+          "x": 0,
+          "y": 1
+        }
+      ],
+      "hazards": []
+    },
+    "you": {
+      "id": "you",
+      "name": "You",
+      "health": 2,
+      "body": [
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        }
+      ],
+      "head": {
+        "x": 1,
+        "y": 1
+      },
+      "length": 3
+    }
+  }
+}
