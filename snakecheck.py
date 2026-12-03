@@ -207,21 +207,14 @@ def _print_result_block(result, color):
     mode = result.get("mode", "standard")
     turn = payload.get("turn", 0)
     status = result["status"]
-    print()
+    print(status.upper())
+    print(name)
     if status == "timeout":
-        print(
-            f"TIMEOUT {name} \u2014 {mode}, turn {turn}, reply "
-            f"{result['elapsed_ms']:.0f} ms (limit {TIMEOUT_MS:.0f} ms)"
-        )
+        print(f"{mode}, turn {turn}, reply {result['elapsed_ms']:.0f} ms (limit {TIMEOUT_MS:.0f} ms)")
     elif status == "contract":
-        print(
-            f"CONTRACT {name} \u2014 {mode}, turn {turn}, invalid reply: "
-            f"{result['reason']} ({result['elapsed_ms']:.0f} ms)"
-        )
-    elif status == "pass":
-        print(f"PASS {name} \u2014 {mode}, turn {turn}, reply {result['elapsed_ms']:.0f} ms")
+        print(f"{mode}, turn {turn}, invalid reply: {result['reason']} ({result['elapsed_ms']:.0f} ms)")
     else:
-        print(f"FAIL {name} \u2014 {mode}, turn {turn}, reply {result['elapsed_ms']:.0f} ms")
+        print(f"{mode}, turn {turn}, reply {result['elapsed_ms']:.0f} ms")
     note = (result.get("note") or "").strip()
     if note:
         print("note: " + " ".join(note.split()))
@@ -260,6 +253,7 @@ def main(argv=None):
         return 2
 
     passed = failed = timed_out = contract = 0
+    block_state = {"printed": False}
     wall_start = time.perf_counter()
     slowest_ms = -1.0
     slowest_name = ""
@@ -293,7 +287,7 @@ def main(argv=None):
                 result["status"] = "contract"
                 result["reason"] = "reply is not valid JSON"
                 contract += 1
-                _emit(result, args.verbose, color)
+                _emit(result, args.verbose, color, block_state)
                 continue
             move = reply.get("move") if isinstance(reply, dict) else None
             result["played"] = move
@@ -301,12 +295,12 @@ def main(argv=None):
                 result["status"] = "contract"
                 result["reason"] = f"missing or invalid move {move!r}"
                 contract += 1
-                _emit(result, args.verbose, color)
+                _emit(result, args.verbose, color, block_state)
                 continue
             if elapsed_ms > TIMEOUT_MS:
                 result["status"] = "timeout"
                 timed_out += 1
-                _emit(result, args.verbose, color)
+                _emit(result, args.verbose, color, block_state)
                 continue
             if _satisfies(expect, move):
                 passed += 1
@@ -314,23 +308,23 @@ def main(argv=None):
             else:
                 failed += 1
                 result["status"] = "fail"
-            _emit(result, args.verbose, color)
+            _emit(result, args.verbose, color, block_state)
         except urllib.error.HTTPError as exc:
             result["elapsed_ms"] = (time.perf_counter() - wall_start) * 1000.0
             result["status"] = "contract"
             result["reason"] = f"HTTP {exc.code}"
             contract += 1
-            _emit(result, args.verbose, color)
+            _emit(result, args.verbose, color, block_state)
         except urllib.error.URLError as exc:
             result["status"] = "contract"
             result["reason"] = f"connection error: {exc.reason}"
             contract += 1
-            _emit(result, args.verbose, color)
+            _emit(result, args.verbose, color, block_state)
         except Exception as exc:  # noqa: BLE001 - a broken snake should not crash the checker
             result["status"] = "contract"
             result["reason"] = f"request failed: {exc}"
             contract += 1
-            _emit(result, args.verbose, color)
+            _emit(result, args.verbose, color, block_state)
 
     total_sec = time.perf_counter() - wall_start
     slowest = f"{slowest_ms:.0f} ms ({slowest_name})" if slowest_ms >= 0 else "n/a"
@@ -342,9 +336,13 @@ def main(argv=None):
     return 0 if (failed == 0 and timed_out == 0 and contract == 0) else 1
 
 
-def _emit(result, verbose, color):
+def _emit(result, verbose, color, state=None):
     if verbose or result["status"] != "pass":
+        if state and state.get("printed"):
+            print("\u2500" * 64)
         _print_result_block(result, color)
+        if state is not None:
+            state["printed"] = True
 
 
 if __name__ == "__main__":
