@@ -1,7 +1,7 @@
 {
   "name": "test_standard_turn_43_avoid_1cell_dead_end_corner_4abe7eae",
   "mode": "standard",
-  "note": "Regression test: Game 4abe7eae Turn 43. Avoid fatal 1-cell corner dead end (10, 10), escape left.",
+  "note": "Turn 43. Avoid fatal 1-cell corner dead end (10, 10), escape left.",
   "expect": {
     "type": "exact",
     "move": "left"

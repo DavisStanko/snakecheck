@@ -1,7 +1,7 @@
 {
   "name": "test_royale_hazard_escape_horizon__0b1075d0-c369-4479-9049-585af52c72d9",
   "mode": "royale",
-  "note": "Regression: avoid multi-turn guaranteed hazard starvation when a survivable exit or food exists.",
+  "note": "Avoid multi-turn guaranteed hazard starvation when a survivable exit or food exists.",
   "expect": {
     "type": "exact",
     "move": "down"

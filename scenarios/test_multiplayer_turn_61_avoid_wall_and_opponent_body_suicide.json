@@ -1,7 +1,7 @@
 {
   "name": "test_multiplayer_turn_61_avoid_wall_and_opponent_body_suicide",
   "mode": "standard",
-  "note": "20. Multiplayer Turn 61 (Game 4fb02178): up/down/left lead to death, must choose right.",
+  "note": "Multiplayer Turn 61: up/down/left lead to death, must choose right.",
   "expect": {
     "type": "exact",
     "move": "right"

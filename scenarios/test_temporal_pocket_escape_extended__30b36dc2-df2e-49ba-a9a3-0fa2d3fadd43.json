@@ -1,7 +1,7 @@
 {
   "name": "test_temporal_pocket_escape_extended__30b36dc2-df2e-49ba-a9a3-0fa2d3fadd43",
   "mode": "standard",
-  "note": "Regression: temporal pocket-escape override with exact turn-1 legality and extended 18-ply horizon.",
+  "note": "Temporal pocket-escape override with exact turn-1 legality and extended 18-ply horizon.",
   "expect": {
     "type": "exact",
     "move": "right"

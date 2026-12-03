@@ -1,7 +1,7 @@
 {
   "name": "test_standard_turn_54_avoid_larger_snake_forward_head_threat",
   "mode": "standard",
-  "note": "26. Standard 4P Turn 54 (Game d022e888): Head at (3, 7), moving right to (4, 7) steps directly into the forward trajectory of larger opponent (Snakes on a Control Plane, len 6 > 5) at (4, 6) heading UP, must choose down into open space.",
+  "note": "Standard 4P Turn 54: Head at (3, 7), moving right to (4, 7) steps directly into the forward trajectory of larger opponent (Snakes on a Control Plane, len 6 > 5) at (4, 6) heading UP, must choose down into open space.",
   "expect": {
     "type": "exact",
     "move": "down"

@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_running_into_opponent_if_open_space",
   "mode": "standard",
-  "note": "5. Opponent body avoidance when open space is available.",
+  "note": "Opponent body avoidance when open space is available.",
   "expect": {
     "type": "exact",
     "move": "down"

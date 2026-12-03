@@ -1,7 +1,7 @@
 {
   "name": "test_multiplayer_turn_85_avoid_wall_up",
   "mode": "standard",
-  "note": "28. Multiplayer Turn 85 (Game 44df92a9): Head at (7, 10), up leads to out-of-bounds wall death, must choose left or right.",
+  "note": "Multiplayer Turn 85: Head at (7, 10), up leads to out-of-bounds wall death, must choose left or right.",
   "expect": {
     "type": "one_of",
     "moves": [
