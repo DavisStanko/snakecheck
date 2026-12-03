@@ -1,7 +1,7 @@
 {
   "name": "test_dont_run_into_tail_if_just_ate",
   "mode": "standard",
-  "note": "You just ate, so your tail is stacked two deep and will not vacate on the next move: lines that plan to follow it through fail. Right is the clean exit from the coil.",
+  "note": "You just ate, so your tail is stacked two deep at (5, 4), directly below your head, and will not vacate on the next move: down runs into it and dies. Right is the clean exit from the coil.",
   "expect": {
     "type": "exact",
     "move": "right"
@@ -48,7 +48,11 @@
               "y": 4
             },
             {
-              "x": 4,
+              "x": 5,
+              "y": 4
+            },
+            {
+              "x": 5,
               "y": 4
             }
           ],
@@ -56,7 +60,7 @@
             "x": 5,
             "y": 5
           },
-          "length": 6
+          "length": 7
         }
       ]
     },
@@ -86,7 +90,11 @@
           "y": 4
         },
         {
-          "x": 4,
+          "x": 5,
+          "y": 4
+        },
+        {
+          "x": 5,
           "y": 4
         }
       ],
@@ -94,7 +102,7 @@
         "x": 5,
         "y": 5
       },
-      "length": 6
+      "length": 7
     },
     "turn": 0
   }
