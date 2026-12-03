@@ -1,7 +1,7 @@
 {
   "name": "test_standard_turn_77_avoid_pocket_corner_trap_c4aa0faa",
   "mode": "standard",
-  "note": "Regression test: Game c4aa0faa Turn 77. Avoid fatal 2-cell pocket dead end left into (9, 3), choose open board escape up into (10, 4).",
+  "note": "Turn 77. Avoid fatal 2-cell pocket dead end left into (9, 3), choose open board escape up into (10, 4).",
   "expect": {
     "type": "exact",
     "move": "up"

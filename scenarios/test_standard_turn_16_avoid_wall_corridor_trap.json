@@ -1,7 +1,7 @@
 {
   "name": "test_standard_turn_16_avoid_wall_corridor_trap",
   "mode": "standard",
-  "note": "Regression test: Game 1929e45f Turn 16. Avoid fatal 1-wide wall corridor trapped by own body.",
+  "note": "Turn 16. Avoid fatal 1-wide wall corridor trapped by own body.",
   "expect": {
     "type": "exact",
     "move": "down"

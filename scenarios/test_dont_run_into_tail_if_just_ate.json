@@ -1,7 +1,7 @@
 {
   "name": "test_dont_run_into_tail_if_just_ate",
   "mode": "standard",
-  "note": "4. Stacked tail obstacle when snake just ate.",
+  "note": "Stacked tail obstacle when snake just ate.",
   "expect": {
     "type": "exact",
     "move": "right"

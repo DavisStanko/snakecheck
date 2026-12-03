@@ -1,7 +1,7 @@
 {
   "name": "test_standard_turn_98_avoid_lethal_hazard_suicide_1a1a9c91",
   "mode": "standard",
-  "note": "Regression test: Game 1a1a9c91 Turn 98. With hp=9 <= 1+hazard_dmg, avoid guaranteed Turn-1 lethal hazard up, choose non-hazard down.",
+  "note": "Turn 98. With hp=9 <= 1+hazard_dmg, avoid guaranteed Turn-1 lethal hazard up, choose non-hazard down.",
   "expect": {
     "type": "exact",
     "move": "down"

@@ -1,7 +1,7 @@
 {
   "name": "test_constrictor_turn_12_avoid_dead_end_pocket_suicide",
   "mode": "constrictor",
-  "note": "22. Constrictor 4P Turn 12 (Game 95db4840): Head at (8, 0), moving right enters 3-cell dead-end pocket capped by body at (10, 2), must choose left.",
+  "note": "Constrictor 4P Turn 12: Head at (8, 0), moving right enters 3-cell dead-end pocket capped by body at (10, 2), must choose left.",
   "expect": {
     "type": "exact",
     "move": "left"

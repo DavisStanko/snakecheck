@@ -1,7 +1,7 @@
 {
   "name": "test_multiplayer_turn_194_pocket_trap_follow_tail",
   "mode": "standard",
-  "note": "26. Multiplayer Turn 194 (Game 280d769b): Head at (6, 6), up enters enclosed 2-cell dead end, must move down following receding tail at (6, 5).",
+  "note": "Multiplayer Turn 194: Head at (6, 6), up enters enclosed 2-cell dead end, must move down following receding tail at (6, 5).",
   "expect": {
     "type": "exact",
     "move": "down"

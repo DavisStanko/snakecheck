@@ -1,7 +1,7 @@
 {
   "name": "test_execute_adjacent_head_kill_on_smaller_opponent",
   "mode": "standard",
-  "note": "9. Avoid suicidal move into adjacent opponent's head, choosing safe escape.",
+  "note": "Avoid suicidal move into adjacent opponent's head, choosing safe escape.",
   "expect": {
     "type": "exact",
     "move": "right"

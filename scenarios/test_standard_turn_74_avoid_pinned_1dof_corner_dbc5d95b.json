@@ -1,7 +1,7 @@
 {
   "name": "test_standard_turn_74_avoid_pinned_1dof_corner_dbc5d95b",
   "mode": "standard",
-  "note": "Regression test: Game dbc5d95b Turn 74. Avoid fatal 1-DOF pinned corner up into (10, 10), choose open board escape left.",
+  "note": "Turn 74. Avoid fatal 1-DOF pinned corner up into (10, 10), choose open board escape left.",
   "expect": {
     "type": "exact",
     "move": "left"

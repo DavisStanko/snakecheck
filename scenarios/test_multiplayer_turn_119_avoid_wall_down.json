@@ -1,7 +1,7 @@
 {
   "name": "test_multiplayer_turn_119_avoid_wall_down",
   "mode": "standard",
-  "note": "27. Multiplayer Turn 119 (Game c8df6e5f): Head at (3, 0), down leads to out-of-bounds wall death, must choose left or right.",
+  "note": "Multiplayer Turn 119: Head at (3, 0), down leads to out-of-bounds wall death, must choose left or right.",
   "expect": {
     "type": "one_of",
     "moves": [

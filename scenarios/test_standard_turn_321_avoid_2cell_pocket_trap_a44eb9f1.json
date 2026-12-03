@@ -1,7 +1,7 @@
 {
   "name": "test_standard_turn_321_avoid_2cell_pocket_trap_a44eb9f1",
   "mode": "standard",
-  "note": "Regression test: Game a44eb9f1 Turn 321. In 1v1 endgame, avoid fatal 2-cell pocket trap on right, take open board down.",
+  "note": "Turn 321. In 1v1 endgame, avoid fatal 2-cell pocket trap on right, take open board down.",
   "expect": {
     "type": "exact",
     "move": "down"

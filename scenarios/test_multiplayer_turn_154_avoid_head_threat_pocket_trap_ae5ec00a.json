@@ -1,7 +1,7 @@
 {
   "name": "test_multiplayer_turn_154_avoid_head_threat_pocket_trap_ae5ec00a",
   "mode": "standard",
-  "note": "Regression test: Game ae5ec00a Turn 154. In 4P multiplayer, avoid fatal 2-cell pocket dead end up into (6, 9), choose open board escape down into (6, 7).",
+  "note": "Turn 154. In 4P multiplayer, avoid fatal 2-cell pocket dead end up into (6, 9), choose open board escape down into (6, 7).",
   "expect": {
     "type": "exact",
     "move": "down"

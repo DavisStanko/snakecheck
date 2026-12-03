@@ -1,7 +1,7 @@
 {
   "name": "test_constrictor_pocket_dfs_and_tiebreak_escape__1f0699af-ee6b-45aa-ac0a-f81899994c96",
   "mode": "constrictor",
-  "note": "Regression: Constrictor static DFS pocket survival and tight dead-end tie-break preservation.",
+  "note": "Constrictor static DFS pocket survival and tight dead-end tie-break preservation.",
   "expect": {
     "type": "exact",
     "move": "left"

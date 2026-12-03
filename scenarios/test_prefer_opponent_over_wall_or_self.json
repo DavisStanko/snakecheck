@@ -1,7 +1,7 @@
 {
   "name": "test_prefer_opponent_over_wall_or_self",
   "mode": "standard",
-  "note": "6. Opponent body tile preferred over guaranteed death (wall/self) when cornered.",
+  "note": "Opponent body tile preferred over guaranteed death (wall/self) when cornered.",
   "expect": {
     "type": "exact",
     "move": "up"

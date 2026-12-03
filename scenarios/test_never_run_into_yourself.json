@@ -1,7 +1,7 @@
 {
   "name": "test_never_run_into_yourself",
   "mode": "standard",
-  "note": "2. Self-body collision avoidance (Self = 100% death).",
+  "note": "Self-body collision avoidance (Self = 100% death).",
   "expect": {
     "type": "exact",
     "move": "down"

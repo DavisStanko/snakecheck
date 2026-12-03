@@ -1,7 +1,7 @@
 {
   "name": "test_royale_turn_112_escape_deadend_pocket_into_hazard_43b0112b",
   "mode": "royale",
-  "note": "Regression test: Game 43b0112b Turn 112. With hp=62, escape fatal 1-cell tail pocket right into survivable hazard left (87 open squares).",
+  "note": "Turn 112. With hp=62, escape fatal 1-cell tail pocket right into survivable hazard left (87 open squares).",
   "expect": {
     "type": "exact",
     "move": "left"

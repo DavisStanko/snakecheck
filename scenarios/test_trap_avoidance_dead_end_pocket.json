@@ -1,7 +1,7 @@
 {
   "name": "test_trap_avoidance_dead_end_pocket",
   "mode": "standard",
-  "note": "8. Dead-end pocket avoidance using flood fill evaluation.",
+  "note": "Dead-end pocket avoidance using flood fill evaluation.",
   "expect": {
     "type": "exact",
     "move": "right"

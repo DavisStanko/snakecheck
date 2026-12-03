@@ -1,7 +1,7 @@
 {
   "name": "test_constrictor_7x7_turn_11_must_take_right_for_tie",
   "mode": "constrictor",
-  "note": "30. Game 842a546f turn 11 (7x7 constrictor duel vs Bwukinator): from (2,1),\nright to (3,1) is the only move that avoids a forced loss (exhaustively\nverified: right guarantees at least a tie, up/left/down all lose).\nThe engine played down to (2,0) and died by self-collision on turn 17.",
+  "note": "Turn 11 (7x7 constrictor duel vs Bwukinator): from (2,1), right to (3,1) is the only move that avoids a forced loss (exhaustively verified: right guarantees at least a tie, up/left/down all lose). The engine played down to (2,0) and died by self-collision on turn 17.",
   "expect": {
     "type": "exact",
     "move": "right"

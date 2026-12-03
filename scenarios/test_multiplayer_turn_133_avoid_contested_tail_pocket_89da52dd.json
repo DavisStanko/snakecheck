@@ -1,7 +1,7 @@
 {
   "name": "test_multiplayer_turn_133_avoid_contested_tail_pocket_89da52dd",
   "mode": "standard",
-  "note": "Regression test: Game 89da52dd Turn 133. In 4P multiplayer, avoid contested vacating-tail 3-cell pocket up, choose open board down.",
+  "note": "Turn 133. In 4P multiplayer, avoid contested vacating-tail 3-cell pocket up, choose open board down.",
   "expect": {
     "type": "exact",
     "move": "down"

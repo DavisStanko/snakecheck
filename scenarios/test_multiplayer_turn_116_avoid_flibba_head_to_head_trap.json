@@ -1,7 +1,7 @@
 {
   "name": "test_multiplayer_turn_116_avoid_flibba_head_to_head_trap",
   "mode": "standard",
-  "note": "24. Multiplayer Turn 116 (Game 532c8077): Moving left corners smaller SmartyRat (len 4), avoiding Flibba (len 14) cutoff trap on right.",
+  "note": "Multiplayer Turn 116: Moving left corners smaller SmartyRat (len 4), avoiding Flibba (len 14) cutoff trap on right.",
   "expect": {
     "type": "one_of",
     "moves": [
