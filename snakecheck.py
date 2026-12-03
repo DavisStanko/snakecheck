@@ -27,7 +27,7 @@ DEFAULT_SCENARIOS = os.path.join(HERE, "scenarios")
 
 ANSI_RESET = "\033[0m"
 SNAKE_COLORS = ("\033[32m", "\033[31m", "\033[33m", "\033[36m")  # green, red, amber, cyan
-HAZARD_BG = "\033[48;5;94m"
+HAZARD_BG = "\033[48;5;52m"
 FOOD_COLOR = "\033[31m"
 
 
@@ -125,22 +125,23 @@ def _render_board(payload, color):
             glyph = "\u25cf"  # ●
             col = FOOD_COLOR if color else ""
         elif hazard:
-            glyph = "\u2592"  # ▒
+            glyph = " " if color else "\u2592"  # solid shade with color; ▒ without
         else:
             glyph = "\u00b7"  # ·
 
+        content = glyph + " "
         if hazard and color:
-            return f"{HAZARD_BG}{col}{glyph}{ANSI_RESET}"
+            return f"{HAZARD_BG}{col}{content}{ANSI_RESET}"
         if col:
-            return f"{col}{glyph}{ANSI_RESET}"
-        return glyph
+            return f"{col}{content}{ANSI_RESET}"
+        return content
 
     lines = []
     gutter = 4
-    header = " " * gutter + " " + " ".join(str(x) for x in range(width))
+    header = " " * (gutter + 1) + "".join(f"{x:<2}" for x in range(width))
     lines.append(header)
     for y in range(height - 1, -1, -1):
-        cells = " ".join(cell(x, y) for x in range(width))
+        cells = "".join(cell(x, y) for x in range(width))
         lines.append(f"{y:>{gutter}} {cells}")
 
     lines.append("")
@@ -161,7 +162,7 @@ def _legend():
     return (
         "Legend: Y/y = you (green); A/a, B/b, C/c = opponents (red, amber, cyan); "
         "uppercase = head, lowercase = body. \u25cf food, \u00b7 empty, "
-        "\u2592 / shaded = hazard. Rows are labelled by y, 10 at the top."
+        "shaded blocks = hazard (\u2592 when color is off). Rows are labelled by y, 10 at the top."
     )
 
 
