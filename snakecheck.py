@@ -137,11 +137,11 @@ def _render_board(payload, color):
 
     lines = []
     gutter = 4
-    header = " " * gutter + "  " + "  ".join(str(x) for x in range(width))
+    header = " " * gutter + " " + " ".join(str(x) for x in range(width))
     lines.append(header)
     for y in range(height - 1, -1, -1):
-        cells = "  ".join(cell(x, y) for x in range(width))
-        lines.append(f"{y:>{gutter}}  {cells}")
+        cells = " ".join(cell(x, y) for x in range(width))
+        lines.append(f"{y:>{gutter}} {cells}")
 
     lines.append("")
     for s in ordered:
