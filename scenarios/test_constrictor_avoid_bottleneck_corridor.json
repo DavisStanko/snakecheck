@@ -1,7 +1,7 @@
 {
   "name": "test_constrictor_avoid_bottleneck_corridor",
   "mode": "constrictor",
-  "note": "Turn 7. Avoid 1-DOF bottleneck detour down into (8, 4), choose open space right into (9, 5).",
+  "note": "Avoid 1-DOF bottleneck detour down into (8, 4), choose open space right into (9, 5).",
   "expect": {
     "type": "exact",
     "move": "right"

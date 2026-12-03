@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_phantom_royale_sauce_suicide",
   "mode": "royale",
-  "note": "Turn 91. Standard games must not treat royale settings with shrinkEveryNTurns=0 as active royale sauce.",
+  "note": "Standard games must not treat royale settings with shrinkEveryNTurns=0 as active royale sauce.",
   "expect": {
     "type": "exact",
     "move": "right"

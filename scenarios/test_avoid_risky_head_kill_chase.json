@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_risky_head_kill_chase",
   "mode": "standard",
-  "note": "Avoid chasing a risky head-kill when open space is left. Turn 60. Our snake (len 11, HP 100) at (8,4) with opponent (len 9) head at (9,3). Going right toward the opponent risks a failed head-kill chase that led to death at turn 79. Going left leads to open space. Up=(8,5) is our body, down=(8,3) is opponent body, so only left and right are valid \u2014 left is the only correct answer.",
+  "note": "Avoid chasing a risky head-kill when open space is left. Our snake (len 11, HP 100) at (8,4) with opponent (len 9) head at (9,3). Going right toward the opponent risks a failed head-kill chase that led to death 19 moves later. Going left leads to open space. Up=(8,5) is our body, down=(8,3) is opponent body, so only left and right are valid \u2014 left is the only correct answer.",
   "expect": {
     "type": "exact",
     "move": "left"

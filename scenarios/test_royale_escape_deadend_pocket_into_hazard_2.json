@@ -1,7 +1,7 @@
 {
   "name": "test_royale_escape_deadend_pocket_into_hazard_2",
   "mode": "royale",
-  "note": "Turn 135. With hp=55, escape fatal 2-cell tail pocket up into survivable hazard right (61 open squares).",
+  "note": "With hp=55, escape fatal 2-cell tail pocket up into survivable hazard right (61 open squares).",
   "expect": {
     "type": "exact",
     "move": "right"

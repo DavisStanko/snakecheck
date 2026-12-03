@@ -1,7 +1,7 @@
 {
   "name": "test_constrictor_must_take_right",
   "mode": "constrictor",
-  "note": "Turn 22: preserve the head-on route and avoid left dead-end.",
+  "note": "Preserve the head-on route and avoid left dead-end.",
   "expect": {
     "type": "exact",
     "move": "right"
@@ -128,7 +128,12 @@
             "x": 9,
             "y": 7
           },
-          "length": 24
+          "length": 24,
+          "customizations": {
+            "color": "#ff0000",
+            "head": "dragon",
+            "tail": "dragon"
+          }
         },
         {
           "id": "opp_0",
@@ -236,111 +241,12 @@
             "x": 10,
             "y": 8
           },
-          "length": 24
-        },
-        {
-          "id": "opp_1",
-          "name": "Opponent 1",
-          "health": 100,
-          "body": [
-            {
-              "x": 3,
-              "y": 1
-            },
-            {
-              "x": 3,
-              "y": 0
-            },
-            {
-              "x": 4,
-              "y": 0
-            },
-            {
-              "x": 4,
-              "y": 1
-            },
-            {
-              "x": 3,
-              "y": 1
-            },
-            {
-              "x": 2,
-              "y": 1
-            },
-            {
-              "x": 2,
-              "y": 0
-            },
-            {
-              "x": 1,
-              "y": 0
-            },
-            {
-              "x": 1,
-              "y": 1
-            },
-            {
-              "x": 1,
-              "y": 1
-            }
-          ],
-          "head": {
-            "x": 3,
-            "y": 1
-          },
-          "length": 10
-        },
-        {
-          "id": "opp_2",
-          "name": "Opponent 2",
-          "health": 100,
-          "body": [
-            {
-              "x": 9,
-              "y": 9
-            },
-            {
-              "x": 9,
-              "y": 8
-            },
-            {
-              "x": 9,
-              "y": 7
-            },
-            {
-              "x": 9,
-              "y": 6
-            },
-            {
-              "x": 9,
-              "y": 5
-            },
-            {
-              "x": 9,
-              "y": 4
-            },
-            {
-              "x": 9,
-              "y": 3
-            },
-            {
-              "x": 9,
-              "y": 2
-            },
-            {
-              "x": 9,
-              "y": 1
-            },
-            {
-              "x": 9,
-              "y": 1
-            }
-          ],
-          "head": {
-            "x": 9,
-            "y": 9
-          },
-          "length": 10
+          "length": 24,
+          "customizations": {
+            "color": "#aaccff",
+            "head": "submarine",
+            "tail": "submarine"
+          }
         }
       ]
     },
@@ -450,7 +356,12 @@
         "x": 9,
         "y": 7
       },
-      "length": 24
+      "length": 24,
+      "customizations": {
+        "color": "#ff0000",
+        "head": "dragon",
+        "tail": "dragon"
+      }
     },
     "turn": 0
   }

@@ -1,7 +1,7 @@
 {
   "name": "test_constrictor_avoid_detour_loop_nook",
   "mode": "constrictor",
-  "note": "Turn 9. Avoid redundant 1-DOF detour corridor right into dead nook, choose open escape up.",
+  "note": "Avoid redundant 1-DOF detour corridor right into dead nook, choose open escape up.",
   "expect": {
     "type": "exact",
     "move": "up"

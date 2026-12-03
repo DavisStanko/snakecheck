@@ -1,7 +1,7 @@
 {
   "name": "test_standard_avoid_pinned_1dof_corridor",
   "mode": "standard",
-  "note": "Turn 29. Avoid fatal 1-DOF pinned exit up into (5, 8) contested by opponent at (5, 9), choose open escape left.",
+  "note": "Avoid fatal 1-DOF pinned exit up into (5, 8) contested by opponent at (5, 9), choose open escape left.",
   "expect": {
     "type": "exact",
     "move": "left"

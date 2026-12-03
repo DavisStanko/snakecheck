@@ -1,7 +1,7 @@
 {
   "name": "test_constrictor_avoid_pocket_corner_trap",
   "mode": "constrictor",
-  "note": "Turn 12. Avoid fatal pocket corner trap down into (6, 9), choose contest gateway right into (7, 10).",
+  "note": "Avoid fatal pocket corner trap down into (6, 9), choose contest gateway right into (7, 10).",
   "expect": {
     "type": "exact",
     "move": "right"
