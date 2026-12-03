@@ -1,7 +1,7 @@
 {
   "name": "test_failure_case_avoid_contested_head_collision",
   "mode": "standard",
-  "note": "Replay failure case: Variant at (1, 0) length 6, Baseline at (2, 1) length 8. Must select safe move 'left' to (0, 0), not contested move 'up' to (1, 1).",
+  "note": "Replay failure case: Our snake at (1, 0) length 6, the opponent at (2, 1) length 8. Must select safe move 'left' to (0, 0), not contested move 'up' to (1, 1).",
   "expect": {
     "type": "exact",
     "move": "left"

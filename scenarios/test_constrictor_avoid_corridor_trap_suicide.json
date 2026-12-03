@@ -1,7 +1,7 @@
 {
   "name": "test_constrictor_avoid_corridor_trap_suicide",
   "mode": "constrictor",
-  "note": "Constrictor 4P: Head at (5, 10), moving right enters trapped corridor capped by Kaisel at (9, 4), must choose left into 31 open cells.",
+  "note": "Constrictor 4P: Head at (5, 10), moving right enters trapped corridor capped by the opponent at (9, 4), must choose left into 31 open cells.",
   "expect": {
     "type": "exact",
     "move": "left"
