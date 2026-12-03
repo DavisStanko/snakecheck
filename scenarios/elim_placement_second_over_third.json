@@ -16,8 +16,8 @@
     },
     "turn": 0,
     "board": {
-      "width": 7,
-      "height": 5,
+      "width": 11,
+      "height": 11,
       "snakes": [
         {
           "id": "you",
@@ -148,6 +148,39 @@
             "color": "#ff9f0a",
             "head": "scarf",
             "tail": "wave"
+          }
+        },
+        {
+          "id": "opp_2",
+          "name": "Opponent 2",
+          "health": 100,
+          "body": [
+            {
+              "x": 8,
+              "y": 10
+            },
+            {
+              "x": 9,
+              "y": 10
+            },
+            {
+              "x": 10,
+              "y": 10
+            },
+            {
+              "x": 10,
+              "y": 9
+            }
+          ],
+          "head": {
+            "x": 8,
+            "y": 10
+          },
+          "length": 4,
+          "customizations": {
+            "color": "#22c55e",
+            "head": "all-seeing",
+            "tail": "tiger-tail"
           }
         }
       ],
