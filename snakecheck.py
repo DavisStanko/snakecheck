@@ -10,6 +10,7 @@ library.
 """
 
 import argparse
+import copy
 import glob
 import json
 import os
@@ -55,6 +56,61 @@ def _satisfies(expect, move):
     if kind == "not":
         return move not in expect.get("moves", [])
     return False
+
+
+def grade_reply(expect, move, elapsed_ms):
+    """Return ``(status, reason)`` for a move and its measured latency.
+
+    Public entry point for other tools (such as the web demo) that want to
+    reuse the exact same grading rules as the CLI.
+    """
+    if not isinstance(move, str) or move not in MOVE_SET:
+        return "contract", f"missing or invalid move {move!r}"
+    if elapsed_ms > TIMEOUT_MS:
+        return "timeout", ""
+    if _satisfies(expect, move):
+        return "pass", ""
+    return "fail", ""
+
+
+def complete_payload(payload):
+    """Return a copy of a scenario payload with fields strict snakes require.
+
+    Bundled scenarios only carry the board state and the settings they care
+    about.  Real Battlesnake ``/move`` payloads also include a game timeout,
+    a ruleset version, and the complete standard ruleset settings.  Snakes
+    that deserialize the wire format strictly reject the partial form, so the
+    checker fills in the standard defaults before sending.  Board positions,
+    turns, and expectations are never changed.
+    """
+    completed = copy.deepcopy(payload)
+    game = completed.setdefault("game", {})
+    game.setdefault("timeout", 500)
+    ruleset = game.setdefault("ruleset", {})
+    ruleset.setdefault("name", "standard")
+    ruleset.setdefault("version", "v1.0.0")
+    settings = ruleset.get("settings")
+    if not isinstance(settings, dict):
+        settings = {}
+        ruleset["settings"] = settings
+    settings.setdefault("foodSpawnChance", 15)
+    settings.setdefault("minimumFood", 1)
+    settings.setdefault("hazardDamagePerTurn", 14)
+    settings.setdefault("hazardMap", "")
+    settings.setdefault("hazardMapAuthor", "")
+    settings.setdefault("hazardMapName", "")
+    settings.setdefault("royale", {"shrinkEveryNTurns": 25})
+    board = completed.setdefault("board", {})
+    board.setdefault("food", [])
+    board.setdefault("hazards", [])
+    board.setdefault("snakes", [])
+    for snake in board.get("snakes") or []:
+        if isinstance(snake, dict):
+            snake.setdefault("shout", "")
+    you = completed.get("you")
+    if isinstance(you, dict):
+        you.setdefault("shout", "")
+    return completed
 
 
 def _snake_letter(index):
@@ -167,7 +223,7 @@ def _legend():
 
 
 def _post_move(base_url, payload):
-    data = json.dumps(payload).encode("utf-8")
+    data = json.dumps(complete_payload(payload)).encode("utf-8")
     req = urllib.request.Request(
         base_url.rstrip("/") + "/move",
         data=data,
@@ -183,7 +239,7 @@ def _post_move(base_url, payload):
 
 def _verify_endpoint(base_url):
     try:
-        req = urllib.request.Request(base_url.rstrip("/") + "/", method="GET")
+        req = urllib.request.Request(base_url.rstrip("/"), method="GET")
         with urllib.request.urlopen(req, timeout=10.0) as resp:
             resp.read()
         return True, ""
@@ -291,23 +347,17 @@ def main(argv=None):
                 continue
             move = reply.get("move") if isinstance(reply, dict) else None
             result["played"] = move
-            if not isinstance(move, str) or move not in MOVE_SET:
-                result["status"] = "contract"
-                result["reason"] = f"missing or invalid move {move!r}"
-                contract += 1
-                _emit(result, args.verbose, color, block_state)
-                continue
-            if elapsed_ms > TIMEOUT_MS:
-                result["status"] = "timeout"
-                timed_out += 1
-                _emit(result, args.verbose, color, block_state)
-                continue
-            if _satisfies(expect, move):
+            status, reason = grade_reply(expect, move, elapsed_ms)
+            result["status"] = status
+            result["reason"] = reason
+            if status == "pass":
                 passed += 1
-                result["status"] = "pass"
-            else:
+            elif status == "fail":
                 failed += 1
-                result["status"] = "fail"
+            elif status == "timeout":
+                timed_out += 1
+            else:
+                contract += 1
             _emit(result, args.verbose, color, block_state)
         except urllib.error.HTTPError as exc:
             result["elapsed_ms"] = (time.perf_counter() - wall_start) * 1000.0
