@@ -1,7 +1,7 @@
 {
   "name": "test_prefer_survival_chance_over_certain_death",
   "mode": "standard",
-  "note": "Turn 106. Left enters a guaranteed 2-turn self-trap: (1,10) then (0,10), with no legal exit. Right (3,10) is only fatal if the larger opponent moves up into the head-to-head; if it moves down, we survive. Prefer the survival chance over certain death.",
+  "note": "Left walks into a guaranteed 2-turn self-trap: (1,10) then (0,10), with no legal exit. Right (3,10) is fatal only if the larger opponent moves up into the head-to-head; if it moves down, we survive. Take the survival chance over certain death.",
   "expect": {
     "type": "exact",
     "move": "right"
