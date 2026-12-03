@@ -1,7 +1,7 @@
 {
   "name": "test_temporal_pocket_escape_3",
   "mode": "standard",
-  "note": "Choose right to keep an exit open; the tempting alternative closes the pocket one move later.",
+  "note": "Choose right to keep an exit open; the tempting alternative closes the pocket.",
   "expect": {
     "type": "exact",
     "move": "right"
