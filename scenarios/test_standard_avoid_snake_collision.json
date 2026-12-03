@@ -1,7 +1,7 @@
 {
   "name": "test_standard_avoid_snake_collision",
   "mode": "standard",
-  "note": "Turn 307. Fatal left collides with a body; right keeps the escape open.",
+  "note": "Fatal left collides with a body; right keeps the escape open.",
   "expect": {
     "type": "exact",
     "move": "right"

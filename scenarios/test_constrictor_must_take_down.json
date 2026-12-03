@@ -1,7 +1,7 @@
 {
   "name": "test_constrictor_must_take_down",
   "mode": "constrictor",
-  "note": "Turn 30: down is the only survivable move.",
+  "note": "Down is the only survivable move.",
   "expect": {
     "type": "exact",
     "move": "down"

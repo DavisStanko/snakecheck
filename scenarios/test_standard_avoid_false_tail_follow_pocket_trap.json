@@ -1,7 +1,7 @@
 {
   "name": "test_standard_avoid_false_tail_follow_pocket_trap",
   "mode": "standard",
-  "note": "Turn 88. Avoid fatal 2-cell false tail-follow pocket trap down into (0, 1), choose open board escape up into (0, 3).",
+  "note": "Avoid fatal 2-cell false tail-follow pocket trap down into (0, 1), choose open board escape up into (0, 3).",
   "expect": {
     "type": "exact",
     "move": "up"

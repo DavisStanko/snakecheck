@@ -1,7 +1,7 @@
 {
   "name": "test_standard_avoid_wall_corridor_trap_1",
   "mode": "standard",
-  "note": "Turn 11. Post-search safety must not override safe escape into fatal wall corridor.",
+  "note": "Post-search safety must not override safe escape into fatal wall corridor.",
   "expect": {
     "type": "exact",
     "move": "up"

@@ -1,7 +1,7 @@
 {
   "name": "test_duel_avoid_wall_pocket_tunnel_left",
   "mode": "duel",
-  "note": "Duel Turn 172: Head at (1, 1), left enters 1-wide wall corridor (0, 1) capped at north, must choose right towards center.",
+  "note": "Duel: Head at (1, 1), left enters 1-wide wall corridor (0, 1) capped at north, must choose right towards center.",
   "expect": {
     "type": "exact",
     "move": "right"

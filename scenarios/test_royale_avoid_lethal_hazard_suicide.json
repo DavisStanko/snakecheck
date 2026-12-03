@@ -1,7 +1,7 @@
 {
   "name": "test_royale_avoid_lethal_hazard_suicide",
   "mode": "royale",
-  "note": "Turn 156. With hp=9 <= 1+hazard_dmg, avoid guaranteed Turn-1 lethal hazard down, choose non-hazard right.",
+  "note": "With hp=9 <= 1+hazard_dmg, avoid guaranteed Turn-1 lethal hazard down, choose non-hazard right.",
   "expect": {
     "type": "exact",
     "move": "right"

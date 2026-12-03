@@ -1,7 +1,7 @@
 {
   "name": "test_multiplayer_avoid_3cell_deadend_pocket_trap_1",
   "mode": "standard",
-  "note": "Turn 131. In 4P multiplayer, avoid fatal 3-cell dead-end pocket down into (1, 0), choose open board escape up into (1, 2).",
+  "note": "In 4P multiplayer, avoid fatal 3-cell dead-end pocket down into (1, 0), choose open board escape up into (1, 2).",
   "expect": {
     "type": "exact",
     "move": "up"

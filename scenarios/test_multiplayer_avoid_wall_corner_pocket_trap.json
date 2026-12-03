@@ -1,7 +1,7 @@
 {
   "name": "test_multiplayer_avoid_wall_corner_pocket_trap",
   "mode": "standard",
-  "note": "Multiplayer Turn 61: Head at (1, 8), left enters 1-wide wall pocket pinned between Rusty (1, 6) and @~~~~@ (3, 10), must choose up.",
+  "note": "Multiplayer: Head at (1, 8), left enters 1-wide wall pocket pinned between Rusty (1, 6) and @~~~~@ (3, 10), must choose up.",
   "expect": {
     "type": "exact",
     "move": "up"

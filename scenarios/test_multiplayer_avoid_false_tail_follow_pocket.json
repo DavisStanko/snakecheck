@@ -1,7 +1,7 @@
 {
   "name": "test_multiplayer_avoid_false_tail_follow_pocket",
   "mode": "standard",
-  "note": "Turn 221. In 4P multiplayer, avoid false tail-follow 2-cell pocket left, choose open board right.",
+  "note": "In 4P multiplayer, avoid false tail-follow 2-cell pocket left, choose open board right.",
   "expect": {
     "type": "exact",
     "move": "right"

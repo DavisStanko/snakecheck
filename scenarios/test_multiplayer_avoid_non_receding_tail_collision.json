@@ -1,7 +1,7 @@
 {
   "name": "test_multiplayer_avoid_non_receding_tail_collision",
   "mode": "standard",
-  "note": "Multiplayer Turn 10: Head at (2, 4), Rusty at (5, 5) with health=100 has stacked non-receding tail at (2, 5), up is fatal, must choose right or left.",
+  "note": "Multiplayer: Head at (2, 4), Rusty at (5, 5) with health=100 has stacked non-receding tail at (2, 5), up is fatal, must choose right or left.",
   "expect": {
     "type": "one_of",
     "moves": [

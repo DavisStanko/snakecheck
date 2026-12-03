@@ -1,7 +1,7 @@
 {
   "name": "test_standard_avoid_open_wall_corridor_h2h",
   "mode": "standard",
-  "note": "Turn 98. Snake (len 7) at (3, 9) must move up to (3, 10) where the right wall corridor opens cleanly into wide space instead of stepping right into a larger opponent head-to-head zone.",
+  "note": "Snake (len 7) at (3, 9) must move up to (3, 10) where the right wall corridor opens cleanly into wide space instead of stepping right into a larger opponent head-to-head zone.",
   "expect": {
     "type": "exact",
     "move": "up"

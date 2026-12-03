@@ -1,7 +1,7 @@
 {
   "name": "test_multiplayer_avoid_head_threat_2cell_pocket_2",
   "mode": "standard",
-  "note": "Turn 88. In 4P multiplayer, when best_move is already in head threat and has 2-cell space, escape down into 91 open squares.",
+  "note": "In 4P multiplayer, when best_move is already in head threat and has 2-cell space, escape down into 91 open squares.",
   "expect": {
     "type": "exact",
     "move": "down"

@@ -1,7 +1,7 @@
 {
   "name": "test_standard_avoid_2cell_pocket_trap_1",
   "mode": "standard",
-  "note": "Turn 156. Avoid fatal 2-cell pocket trap up into (8, 1), choose open board escape left.",
+  "note": "Avoid fatal 2-cell pocket trap up into (8, 1), choose open board escape left.",
   "expect": {
     "type": "exact",
     "move": "left"
