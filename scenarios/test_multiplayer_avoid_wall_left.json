@@ -1,0 +1,242 @@
+{
+  "name": "test_multiplayer_avoid_wall_left",
+  "mode": "standard",
+  "note": "Multiplayer Turn 29: Head at (0, 3), left leads to out-of-bounds wall death, must choose up or down.",
+  "expect": {
+    "type": "one_of",
+    "moves": [
+      "up",
+      "down"
+    ]
+  },
+  "payload": {
+    "game": {
+      "id": "test_multiplayer_turn_29_avoid_wall_left",
+      "ruleset": {
+        "name": "standard",
+        "settings": {
+          "hazardDamagePerTurn": 14
+        }
+      }
+    },
+    "board": {
+      "width": 11,
+      "height": 11,
+      "food": [
+        {
+          "x": 7,
+          "y": 8
+        }
+      ],
+      "hazards": [
+        {
+          "x": 10,
+          "y": 0
+        },
+        {
+          "x": 10,
+          "y": 1
+        },
+        {
+          "x": 10,
+          "y": 2
+        },
+        {
+          "x": 10,
+          "y": 3
+        },
+        {
+          "x": 10,
+          "y": 4
+        },
+        {
+          "x": 10,
+          "y": 5
+        },
+        {
+          "x": 10,
+          "y": 6
+        },
+        {
+          "x": 10,
+          "y": 7
+        },
+        {
+          "x": 10,
+          "y": 8
+        },
+        {
+          "x": 10,
+          "y": 9
+        },
+        {
+          "x": 10,
+          "y": 10
+        }
+      ],
+      "snakes": [
+        {
+          "id": "player_id",
+          "name": "Player Snake",
+          "health": 77,
+          "body": [
+            {
+              "x": 0,
+              "y": 3
+            },
+            {
+              "x": 1,
+              "y": 3
+            },
+            {
+              "x": 2,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 3
+            }
+          ],
+          "head": {
+            "x": 0,
+            "y": 3
+          },
+          "length": 4
+        },
+        {
+          "id": "opp_0",
+          "name": "Opponent 0",
+          "health": 90,
+          "body": [
+            {
+              "x": 0,
+              "y": 7
+            },
+            {
+              "x": 0,
+              "y": 6
+            },
+            {
+              "x": 1,
+              "y": 6
+            },
+            {
+              "x": 2,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 6
+            }
+          ],
+          "head": {
+            "x": 0,
+            "y": 7
+          },
+          "length": 5
+        },
+        {
+          "id": "opp_1",
+          "name": "Opponent 1",
+          "health": 92,
+          "body": [
+            {
+              "x": 4,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 6
+            },
+            {
+              "x": 4,
+              "y": 7
+            },
+            {
+              "x": 5,
+              "y": 7
+            },
+            {
+              "x": 6,
+              "y": 7
+            },
+            {
+              "x": 6,
+              "y": 6
+            }
+          ],
+          "head": {
+            "x": 4,
+            "y": 5
+          },
+          "length": 6
+        },
+        {
+          "id": "opp_2",
+          "name": "Opponent 2",
+          "health": 99,
+          "body": [
+            {
+              "x": 7,
+              "y": 4
+            },
+            {
+              "x": 7,
+              "y": 3
+            },
+            {
+              "x": 7,
+              "y": 2
+            },
+            {
+              "x": 8,
+              "y": 2
+            },
+            {
+              "x": 8,
+              "y": 1
+            },
+            {
+              "x": 8,
+              "y": 0
+            }
+          ],
+          "head": {
+            "x": 7,
+            "y": 4
+          },
+          "length": 6
+        }
+      ]
+    },
+    "you": {
+      "id": "player_id",
+      "name": "Player Snake",
+      "health": 77,
+      "body": [
+        {
+          "x": 0,
+          "y": 3
+        },
+        {
+          "x": 1,
+          "y": 3
+        },
+        {
+          "x": 2,
+          "y": 3
+        },
+        {
+          "x": 3,
+          "y": 3
+        }
+      ],
+      "head": {
+        "x": 0,
+        "y": 3
+      },
+      "length": 4
+    },
+    "turn": 0
+  }
+}

@@ -1,0 +1,319 @@
+{
+  "name": "test_temporal_pocket_escape_6",
+  "mode": "standard",
+  "note": "",
+  "expect": {
+    "type": "exact",
+    "move": "left"
+  },
+  "payload": {
+    "game": {
+      "id": "test_temporal_pocket_escape__7b41818c-8d50-4a0f-9f7c-0958b99b3c94",
+      "ruleset": {
+        "name": "standard",
+        "version": "v1.0.0",
+        "settings": {
+          "foodSpawnChance": 15,
+          "minimumFood": 1,
+          "hazardDamagePerTurn": 15,
+          "hazardMap": "",
+          "hazardMapAuthor": "",
+          "royale": {
+            "shrinkEveryNTurns": 0
+          },
+          "squad": {
+            "allowBodyCollisions": false,
+            "sharedElimination": false,
+            "sharedHealth": false,
+            "sharedLength": false
+          }
+        }
+      },
+      "timeout": 500,
+      "map": "standard",
+      "source": "arena"
+    },
+    "turn": 111,
+    "board": {
+      "height": 11,
+      "width": 11,
+      "food": [
+        {
+          "x": 1,
+          "y": 10
+        },
+        {
+          "x": 3,
+          "y": 10
+        }
+      ],
+      "snakes": [
+        {
+          "id": "1c585420-f40a-49a0-a08d-0406dee3f8d4",
+          "name": "Cache Me Outside",
+          "health": 86,
+          "body": [
+            {
+              "x": 2,
+              "y": 5
+            },
+            {
+              "x": 2,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 7
+            },
+            {
+              "x": 3,
+              "y": 8
+            },
+            {
+              "x": 4,
+              "y": 8
+            },
+            {
+              "x": 5,
+              "y": 8
+            },
+            {
+              "x": 6,
+              "y": 8
+            },
+            {
+              "x": 7,
+              "y": 8
+            },
+            {
+              "x": 7,
+              "y": 7
+            },
+            {
+              "x": 7,
+              "y": 6
+            },
+            {
+              "x": 6,
+              "y": 6
+            }
+          ],
+          "head": {
+            "x": 2,
+            "y": 5
+          },
+          "length": 12,
+          "latency": "267",
+          "shout": "",
+          "squad": "",
+          "customizations": {
+            "color": "#e8590c",
+            "head": "default",
+            "tail": "default"
+          }
+        },
+        {
+          "id": "4ea97bc7-aa38-487e-a20f-efd512100cd2",
+          "name": "rift",
+          "health": 96,
+          "body": [
+            {
+              "x": 2,
+              "y": 1
+            },
+            {
+              "x": 1,
+              "y": 1
+            },
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": 0,
+              "y": 2
+            },
+            {
+              "x": 1,
+              "y": 2
+            },
+            {
+              "x": 2,
+              "y": 2
+            },
+            {
+              "x": 3,
+              "y": 2
+            },
+            {
+              "x": 4,
+              "y": 2
+            },
+            {
+              "x": 5,
+              "y": 2
+            },
+            {
+              "x": 6,
+              "y": 2
+            },
+            {
+              "x": 6,
+              "y": 1
+            }
+          ],
+          "head": {
+            "x": 2,
+            "y": 1
+          },
+          "length": 11,
+          "latency": "85",
+          "shout": "",
+          "squad": "",
+          "customizations": {
+            "color": "#58c4b8",
+            "head": "default",
+            "tail": "default"
+          }
+        },
+        {
+          "id": "5f43f106-1dd7-4cd2-863b-004cc0663ae3",
+          "name": "\ud83d\udc41\ufe0f Kwisatz Haderach",
+          "health": 39,
+          "body": [
+            {
+              "x": 9,
+              "y": 10
+            },
+            {
+              "x": 9,
+              "y": 9
+            },
+            {
+              "x": 9,
+              "y": 8
+            },
+            {
+              "x": 8,
+              "y": 8
+            },
+            {
+              "x": 8,
+              "y": 9
+            },
+            {
+              "x": 8,
+              "y": 10
+            }
+          ],
+          "head": {
+            "x": 9,
+            "y": 10
+          },
+          "length": 6,
+          "latency": "346",
+          "shout": "",
+          "squad": "",
+          "customizations": {
+            "color": "#0f9fd4",
+            "head": "all-seeing",
+            "tail": "wave"
+          }
+        },
+        {
+          "id": "876ebf45-0b44-4da0-902e-cd96a29da4db",
+          "name": "Python Python",
+          "health": 44,
+          "body": [
+            {
+              "x": 10,
+              "y": 7
+            },
+            {
+              "x": 10,
+              "y": 6
+            },
+            {
+              "x": 9,
+              "y": 6
+            },
+            {
+              "x": 8,
+              "y": 6
+            },
+            {
+              "x": 8,
+              "y": 5
+            },
+            {
+              "x": 8,
+              "y": 4
+            }
+          ],
+          "head": {
+            "x": 10,
+            "y": 7
+          },
+          "length": 6,
+          "latency": "430",
+          "shout": "",
+          "squad": "",
+          "customizations": {
+            "color": "#e74c3c",
+            "head": "dragon",
+            "tail": "dragon"
+          }
+        }
+      ],
+      "hazards": []
+    },
+    "you": {
+      "id": "876ebf45-0b44-4da0-902e-cd96a29da4db",
+      "name": "Python Python",
+      "health": 44,
+      "body": [
+        {
+          "x": 10,
+          "y": 7
+        },
+        {
+          "x": 10,
+          "y": 6
+        },
+        {
+          "x": 9,
+          "y": 6
+        },
+        {
+          "x": 8,
+          "y": 6
+        },
+        {
+          "x": 8,
+          "y": 5
+        },
+        {
+          "x": 8,
+          "y": 4
+        }
+      ],
+      "head": {
+        "x": 10,
+        "y": 7
+      },
+      "length": 6,
+      "latency": "430",
+      "shout": "",
+      "squad": "",
+      "customizations": {
+        "color": "#e74c3c",
+        "head": "dragon",
+        "tail": "dragon"
+      }
+    }
+  }
+}
