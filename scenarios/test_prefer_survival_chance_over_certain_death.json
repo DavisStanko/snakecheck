@@ -1,14 +1,14 @@
 {
-  "name": "test_avoid_suicidal_head_threat_override",
+  "name": "test_prefer_survival_chance_over_certain_death",
   "mode": "standard",
-  "note": "Post-search safety must not override into head threat of larger opponent.",
+  "note": "Turn 106. Left enters a guaranteed 2-turn self-trap: (1,10) then (0,10), with no legal exit. Right (3,10) is only fatal if the larger opponent moves up into the head-to-head; if it moves down, we survive. Prefer the survival chance over certain death.",
   "expect": {
     "type": "exact",
-    "move": "left"
+    "move": "right"
   },
   "payload": {
     "game": {
-      "id": "test_game_de138756_turn_106_avoid_suicidal_head_threat_override",
+      "id": "test_prefer_survival_chance_over_certain_death",
       "ruleset": {
         "name": "standard",
         "settings": {
