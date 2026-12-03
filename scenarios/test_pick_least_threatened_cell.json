@@ -1,5 +1,5 @@
 {
-  "name": "test_avoid_phantom_royale_sauce_suicide",
+  "name": "test_pick_least_threatened_cell",
   "mode": "royale",
   "note": "Left is blocked by a body, and every other step risks a head-on with a longer snake. Right is the only cell just one longer head can reach.",
   "expect": {
