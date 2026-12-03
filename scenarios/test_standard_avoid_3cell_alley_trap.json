@@ -1,10 +1,10 @@
 {
   "name": "test_standard_avoid_3_cell_alley_trap",
   "mode": "standard",
-  "note": "Avoid fatal 3-cell alley pocket trap down into (3, 9), choose open board escape right.",
+  "note": "The alley down looks fatal, but your tail recedes as you descend and it opens into the empty lower board. Right keeps you in the top strip, walled in by the other snake's body below and its head ahead.",
   "expect": {
     "type": "exact",
-    "move": "right"
+    "move": "down"
   },
   "payload": {
     "game": {
