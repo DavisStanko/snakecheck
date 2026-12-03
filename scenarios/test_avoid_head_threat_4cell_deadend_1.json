@@ -54,7 +54,7 @@
       "snakes": [
         {
           "id": "2ad3edfe-d8ad-4d87-9e2a-922d6f7ab514",
-          "name": "Hovering Hobbs",
+          "name": "Opponent 1",
           "health": 88,
           "body": [
             {
@@ -115,14 +115,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#da8a1a",
-            "head": "beach-puffin-special",
-            "tail": "beach-puffin-special"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "76fbf26a-8728-4908-b314-33c2cf31c0c4",
-          "name": "Sandworm",
+          "name": "Opponent 2",
           "health": 48,
           "body": [
             {
@@ -175,9 +175,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#bba98b",
-            "head": "sand-worm",
-            "tail": "round-bum"
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
@@ -234,7 +234,7 @@
         },
         {
           "id": "ca79dbfe-8cff-4f49-8687-346751f2a2c6",
-          "name": "hive-standard",
+          "name": "Opponent 3",
           "health": 100,
           "body": [
             {
@@ -291,9 +291,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#49ad1f",
-            "head": "smart-caterpillar",
-            "tail": "curled"
+            "color": "#06b6d4",
+            "head": "default",
+            "tail": "default"
           }
         }
       ],

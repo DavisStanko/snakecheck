@@ -250,7 +250,7 @@
         },
         {
           "id": "fee50ba4-e74c-48e5-9d85-d42e90b01625",
-          "name": "RootCode",
+          "name": "Opponent 1",
           "health": 85,
           "body": [
             {
@@ -327,9 +327,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#19d3a2",
-            "head": "evil",
-            "tail": "bolt"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         }
       ],

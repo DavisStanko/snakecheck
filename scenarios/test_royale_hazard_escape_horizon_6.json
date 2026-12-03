@@ -58,7 +58,7 @@
       "snakes": [
         {
           "id": "142e01f0-fc62-40dd-b27e-1cbd81486f66",
-          "name": "go-st",
+          "name": "Opponent 1",
           "health": 85,
           "body": [
             {
@@ -107,14 +107,14 @@
           "shout": "achievedDepth=2 elapsed=304ms prev_latency=325",
           "squad": "",
           "customizations": {
-            "color": "#554a78",
-            "head": "ghost",
-            "tail": "cosmic-horror"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "6a693eec-e2fb-41e5-b4b0-6af97e7bb842",
-          "name": "\ud83d\udc2d Muad'Dib",
+          "name": "Opponent 2",
           "health": 39,
           "body": [
             {
@@ -163,14 +163,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#61311b",
-            "head": "ferret",
-            "tail": "ferret"
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "c3c5c2f8-a0c1-44d5-beaf-401c58c694b5",
-          "name": "Tensor Terror",
+          "name": "Opponent 3",
           "health": 50,
           "body": [
             {
@@ -207,9 +207,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#ff6600",
-            "head": "all-seeing",
-            "tail": "comet"
+            "color": "#06b6d4",
+            "head": "default",
+            "tail": "default"
           }
         },
         {

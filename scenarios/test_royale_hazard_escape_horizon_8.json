@@ -114,7 +114,7 @@
         },
         {
           "id": "3686971a-1482-480a-89dd-47fb5c994974",
-          "name": "elizabeth1",
+          "name": "Opponent 1",
           "health": 98,
           "body": [
             {
@@ -179,14 +179,14 @@
           "shout": "Senate Serpent",
           "squad": "",
           "customizations": {
-            "color": "#45d6b0",
+            "color": "#ef4444",
             "head": "default",
             "tail": "default"
           }
         },
         {
           "id": "38e30651-79dd-47ea-95a6-fc614b2def22",
-          "name": "Makkapakka",
+          "name": "Opponent 2",
           "health": 78,
           "body": [
             {
@@ -223,14 +223,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#1f6f4a",
-            "head": "smart-caterpillar",
-            "tail": "weight"
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "bb4b26ed-f4b2-44f3-b53a-8def36c3170d",
-          "name": "Cache Me Outside",
+          "name": "Opponent 3",
           "health": 42,
           "body": [
             {
@@ -279,7 +279,7 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#e8590c",
+            "color": "#06b6d4",
             "head": "default",
             "tail": "default"
           }

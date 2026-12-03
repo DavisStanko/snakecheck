@@ -46,7 +46,7 @@
       "snakes": [
         {
           "id": "5ce74adf-7395-4013-8740-6bca1cacf10b",
-          "name": "Sea Reign",
+          "name": "Opponent 1",
           "health": 93,
           "body": [
             {
@@ -75,14 +75,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#bf5af2",
-            "head": "tiger-king",
-            "tail": "tiger-tail"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "87f120d3-1d5a-4240-b959-e5f312464c3d",
-          "name": "Judicious Jev",
+          "name": "Opponent 2",
           "health": 91,
           "body": [
             {
@@ -111,14 +111,14 @@
           "shout": "A considered choice.",
           "squad": "",
           "customizations": {
-            "color": "#14b8a6",
-            "head": "trans-rights-scarf",
+            "color": "#f59e0b",
+            "head": "default",
             "tail": "default"
           }
         },
         {
           "id": "dcabd829-35cf-408a-b855-81537e899c9e",
-          "name": "Fairy Rust",
+          "name": "Opponent 3",
           "health": 91,
           "body": [
             {
@@ -147,9 +147,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#bb77cc",
-            "head": "fang",
-            "tail": "hook"
+            "color": "#06b6d4",
+            "head": "default",
+            "tail": "default"
           }
         },
         {

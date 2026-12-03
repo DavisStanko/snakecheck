@@ -50,7 +50,7 @@
       "snakes": [
         {
           "id": "15cb60fe-905f-4a05-8674-3cf508433c18",
-          "name": "go-st",
+          "name": "Opponent 1",
           "health": 99,
           "body": [
             {
@@ -95,9 +95,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#554a78",
-            "head": "ghost",
-            "tail": "cosmic-horror"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
@@ -166,7 +166,7 @@
         },
         {
           "id": "808fd613-3e15-4c67-9aba-291638e4fdbb",
-          "name": "hive-standard",
+          "name": "Opponent 2",
           "health": 98,
           "body": [
             {
@@ -251,14 +251,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#49ad1f",
-            "head": "smart-caterpillar",
-            "tail": "curled"
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "9ab30bc4-83c5-4475-bd01-00cd855f8f39",
-          "name": "\ud83d\udc41\ufe0f Kwisatz Haderach",
+          "name": "Opponent 3",
           "health": 84,
           "body": [
             {
@@ -319,9 +319,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#0f9fd4",
-            "head": "all-seeing",
-            "tail": "wave"
+            "color": "#06b6d4",
+            "head": "default",
+            "tail": "default"
           }
         }
       ],

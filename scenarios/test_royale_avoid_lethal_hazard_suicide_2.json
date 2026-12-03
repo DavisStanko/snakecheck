@@ -90,7 +90,7 @@
         },
         {
           "id": "12ee567f-7e95-4ea3-91bd-43854853748a",
-          "name": "Pr\u00fczze v2.3.0",
+          "name": "Opponent 1",
           "health": 64,
           "body": [
             {
@@ -139,14 +139,14 @@
           "shout": ", t=401",
           "squad": "",
           "customizations": {
-            "color": "#c91f37",
-            "head": "pruzze-special",
-            "tail": "pruzze-special"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "75155221-3047-40e9-9bab-9931a8a11ef2",
-          "name": "corrosion",
+          "name": "Opponent 2",
           "health": 81,
           "body": [
             {
@@ -207,14 +207,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#522617",
-            "head": "comet",
-            "tail": "comet"
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "a42d9725-6ae3-4d77-bac7-6e3fd23d8ba7",
-          "name": "Shai-Hulud v5",
+          "name": "Opponent 3",
           "health": 94,
           "body": [
             {
@@ -279,9 +279,9 @@
           "shout": "d0 n0 s0 b320 net22 c0",
           "squad": "",
           "customizations": {
-            "color": "#2e8b57",
-            "head": "evil",
-            "tail": "bolt"
+            "color": "#06b6d4",
+            "head": "default",
+            "tail": "default"
           }
         }
       ],

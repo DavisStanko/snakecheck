@@ -70,7 +70,7 @@
       "snakes": [
         {
           "id": "60249896-6fe8-4371-a866-4d39ab57c785",
-          "name": "Geriatric Jagwire",
+          "name": "Opponent 1",
           "health": 86,
           "body": [
             {
@@ -195,9 +195,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#ffe58f",
-            "head": "glasses",
-            "tail": "freckled"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {

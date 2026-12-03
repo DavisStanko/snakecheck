@@ -58,7 +58,7 @@
       "snakes": [
         {
           "id": "032d3a46-32a3-4008-9c51-26c136c2f0eb",
-          "name": "Cache Me Outside",
+          "name": "Opponent 1",
           "health": 73,
           "body": [
             {
@@ -111,7 +111,7 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#e8590c",
+            "color": "#ef4444",
             "head": "default",
             "tail": "default"
           }
@@ -170,7 +170,7 @@
         },
         {
           "id": "cabc48c6-40aa-4300-8dc2-e1d04f06f7b6",
-          "name": "Rino",
+          "name": "Opponent 2",
           "health": 88,
           "body": [
             {
@@ -207,14 +207,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#40838e",
-            "head": "fang",
-            "tail": "bolt"
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "f0c5ae1f-8bd9-4c96-ac57-c9eff2753b1f",
-          "name": "elizabeth2",
+          "name": "Opponent 3",
           "health": 84,
           "body": [
             {
@@ -255,7 +255,7 @@
           "shout": "elizabeth2",
           "squad": "",
           "customizations": {
-            "color": "#b579ff",
+            "color": "#06b6d4",
             "head": "default",
             "tail": "default"
           }

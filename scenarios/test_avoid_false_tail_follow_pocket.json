@@ -50,7 +50,7 @@
       "snakes": [
         {
           "id": "1d5c1ed3-99fe-4884-966d-aef78191fea7",
-          "name": "Sandworm",
+          "name": "Opponent 1",
           "health": 76,
           "body": [
             {
@@ -123,14 +123,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#bba98b",
-            "head": "sand-worm",
-            "tail": "round-bum"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "256663a9-1ca5-4a42-98d7-3ee5dc103984",
-          "name": "\ud83d\udc41\ufe0f Kwisatz Haderach",
+          "name": "Opponent 2",
           "health": 98,
           "body": [
             {
@@ -191,9 +191,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#0f9fd4",
-            "head": "all-seeing",
-            "tail": "wave"
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
@@ -274,7 +274,7 @@
         },
         {
           "id": "f292433a-f08a-48fc-842f-1cfa95b04e93",
-          "name": "Hovering Hobbs",
+          "name": "Opponent 3",
           "health": 82,
           "body": [
             {
@@ -359,9 +359,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#da8a1a",
-            "head": "beach-puffin-special",
-            "tail": "beach-puffin-special"
+            "color": "#06b6d4",
+            "head": "default",
+            "tail": "default"
           }
         }
       ],

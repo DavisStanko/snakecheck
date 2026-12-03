@@ -78,7 +78,7 @@
       "snakes": [
         {
           "id": "79d63687-a34b-4388-87e0-f9cb8c46e015",
-          "name": "Kirill",
+          "name": "Opponent 1",
           "health": 93,
           "body": [
             {
@@ -139,7 +139,7 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#326e66",
+            "color": "#ef4444",
             "head": "default",
             "tail": "default"
           }

@@ -97,7 +97,7 @@
         },
         {
           "id": "opp_0",
-          "name": "Opponent 0",
+          "name": "Opponent 1",
           "health": 90,
           "body": [
             {
@@ -145,7 +145,12 @@
             "x": 4,
             "y": 1
           },
-          "length": 10
+          "length": 10,
+          "customizations": {
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
+          }
         }
       ]
     },

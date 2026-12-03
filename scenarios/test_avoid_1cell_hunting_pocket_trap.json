@@ -118,7 +118,7 @@
         },
         {
           "id": "e6df5038-592c-4f67-8ae3-0e5667d2187f",
-          "name": "apprentice",
+          "name": "Opponent 1",
           "health": 94,
           "body": [
             {
@@ -163,14 +163,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#7ac5df",
+            "color": "#ef4444",
             "head": "default",
             "tail": "default"
           }
         },
         {
           "id": "snake-3",
-          "name": "distant-snake",
+          "name": "Opponent 2",
           "health": 100,
           "body": [
             {
@@ -193,7 +193,12 @@
           },
           "length": 3,
           "shout": "",
-          "squad": ""
+          "squad": "",
+          "customizations": {
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
+          }
         }
       ],
       "hazards": []

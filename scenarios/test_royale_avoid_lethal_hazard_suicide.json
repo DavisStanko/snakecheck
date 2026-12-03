@@ -54,7 +54,7 @@
       "snakes": [
         {
           "id": "3722961f-e3ca-4007-a5c9-28d3492e1f8c",
-          "name": "Ouroboros",
+          "name": "Opponent 1",
           "health": 91,
           "body": [
             {
@@ -111,14 +111,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#16b8a6",
+            "color": "#ef4444",
             "head": "default",
             "tail": "default"
           }
         },
         {
           "id": "982f0ccf-3851-473e-8f4e-ec338520ceea",
-          "name": "Viper",
+          "name": "Opponent 2",
           "health": 79,
           "body": [
             {
@@ -183,14 +183,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#36d6a0",
+            "color": "#f59e0b",
             "head": "default",
             "tail": "default"
           }
         },
         {
           "id": "c1181530-f2eb-4f41-a0bf-71059ddfd1d7",
-          "name": "Slytherin",
+          "name": "Opponent 3",
           "health": 61,
           "body": [
             {
@@ -239,9 +239,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#186414",
-            "head": "scarf",
-            "tail": "rbc-necktie"
+            "color": "#06b6d4",
+            "head": "default",
+            "tail": "default"
           }
         },
         {

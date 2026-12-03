@@ -46,7 +46,7 @@
       "snakes": [
         {
           "id": "54ba69eb-db80-4b63-9317-8c1456b4d3d8",
-          "name": "Cache Me Outside",
+          "name": "Opponent 1",
           "health": 99,
           "body": [
             {
@@ -99,14 +99,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#e8590c",
+            "color": "#ef4444",
             "head": "default",
             "tail": "default"
           }
         },
         {
           "id": "6858324d-688e-4a3b-a5e5-c2cb79d3b50d",
-          "name": "Slytherin",
+          "name": "Opponent 2",
           "health": 61,
           "body": [
             {
@@ -151,14 +151,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#186414",
-            "head": "scarf",
-            "tail": "rbc-necktie"
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "d9bc076c-f4ee-4e20-88aa-9dfb41bcf01f",
-          "name": "Ouroboros",
+          "name": "Opponent 3",
           "health": 74,
           "body": [
             {
@@ -215,7 +215,7 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#16b8a6",
+            "color": "#06b6d4",
             "head": "default",
             "tail": "default"
           }

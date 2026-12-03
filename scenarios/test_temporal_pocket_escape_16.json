@@ -58,7 +58,7 @@
       "snakes": [
         {
           "id": "5876c72e-24ff-4c83-80cb-3fca76107570",
-          "name": "apprentice",
+          "name": "Opponent 1",
           "health": 90,
           "body": [
             {
@@ -211,7 +211,7 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#c99852",
+            "color": "#ef4444",
             "head": "default",
             "tail": "default"
           }
