@@ -1,7 +1,7 @@
 {
   "name": "test_royale_hazard_and_stale_lock_escape__8a00a043-05af-4fcf-9d7c-c28a976c2149",
   "mode": "royale",
-  "note": "Regression: Royale near-death hazard penalty ordering and severe stale-lock override.",
+  "note": "Royale near-death hazard penalty ordering and severe stale-lock override.",
   "expect": {
     "type": "exact",
     "move": "down"

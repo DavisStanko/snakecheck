@@ -1,7 +1,7 @@
 {
   "name": "test_constrictor_turn_22_must_take_right",
   "mode": "constrictor",
-  "note": "13. Game 9402f7df turn 22: preserve the head-on route and avoid left dead-end.",
+  "note": "Turn 22: preserve the head-on route and avoid left dead-end.",
   "expect": {
     "type": "exact",
     "move": "right"

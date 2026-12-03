@@ -1,7 +1,7 @@
 {
   "name": "test_standard_turn_41_avoid_3cell_alley_trap_260c078d",
   "mode": "standard",
-  "note": "Regression test: Game 260c078d Turn 41. Avoid fatal 3-cell alley pocket trap down into (3, 9), choose open board escape right.",
+  "note": "Turn 41. Avoid fatal 3-cell alley pocket trap down into (3, 9), choose open board escape right.",
   "expect": {
     "type": "exact",
     "move": "right"

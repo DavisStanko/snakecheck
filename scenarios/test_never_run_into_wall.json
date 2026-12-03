@@ -1,7 +1,7 @@
 {
   "name": "test_never_run_into_wall",
   "mode": "standard",
-  "note": "1. Corner wall avoidance (Wall = 100% death).",
+  "note": "Corner wall avoidance (Wall = 100% death).",
   "expect": {
     "type": "exact",
     "move": "up"

@@ -1,7 +1,7 @@
 {
   "name": "test_concurrent_move_requests_under_timeout_cap",
   "mode": "standard",
-  "note": "24. Production verification: Concurrent move requests respect end-to-end deadline and do not exceed 500ms.",
+  "note": "Production verification: Concurrent move requests respect end-to-end deadline and do not exceed 500ms.",
   "expect": {
     "type": "one_of",
     "moves": [

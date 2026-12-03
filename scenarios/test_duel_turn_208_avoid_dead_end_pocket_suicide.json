@@ -1,7 +1,7 @@
 {
   "name": "test_duel_turn_208_avoid_dead_end_pocket_suicide",
   "mode": "duel",
-  "note": "21. Duel 1v1 Turn 208 (Game f61c53b0): Head at (8, 0), moving right enters 6-cell dead-end corridor capped by body at (10, 4), must choose left.",
+  "note": "Duel 1v1 Turn 208: Head at (8, 0), moving right enters 6-cell dead-end corridor capped by body at (10, 4), must choose left.",
   "expect": {
     "type": "exact",
     "move": "left"

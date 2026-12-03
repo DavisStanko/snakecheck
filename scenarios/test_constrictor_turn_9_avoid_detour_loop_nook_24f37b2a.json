@@ -1,7 +1,7 @@
 {
   "name": "test_constrictor_turn_9_avoid_detour_loop_nook_24f37b2a",
   "mode": "constrictor",
-  "note": "Regression test: Game 24f37b2a Turn 9. Avoid redundant 1-DOF detour corridor right into dead nook, choose open escape up.",
+  "note": "Turn 9. Avoid redundant 1-DOF detour corridor right into dead nook, choose open escape up.",
   "expect": {
     "type": "exact",
     "move": "up"

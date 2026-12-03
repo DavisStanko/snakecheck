@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_dead_end_when_boxed_in_corner",
   "mode": "standard",
-  "note": "11. Real-world: game 4e447e8b turn 61. Snake (len 13, HP 94) at (10,3)\nhas right=wall, left=own body[1]. Only up=(10,4) and down=(10,2) are\nopen. Up leads to a 1-tile pocket enclosed by own body on 3 sides;\ndown leads to open bottom-right space. Must choose down.",
+  "note": "Turn 61. Snake (len 13, HP 94) at (10,3) has right=wall, left=own body[1]. Only up=(10,4) and down=(10,2) are open. Up leads to a 1-tile pocket enclosed by own body on 3 sides; down leads to open bottom-right space. Must choose down.",
   "expect": {
     "type": "exact",
     "move": "down"

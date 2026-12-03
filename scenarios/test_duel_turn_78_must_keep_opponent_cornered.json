@@ -1,7 +1,7 @@
 {
   "name": "test_duel_turn_78_must_keep_opponent_cornered",
   "mode": "duel",
-  "note": "14. Game c0e38ca4 turn 78: move up to preserve the forced corner line.",
+  "note": "Turn 78: move up to preserve the forced corner line.",
   "expect": {
     "type": "exact",
     "move": "up"

@@ -1,7 +1,7 @@
 {
   "name": "test_multiplayer_turn_106_avoid_head_threat_2cell_pocket_500325ca",
   "mode": "standard",
-  "note": "Regression test: Game 500325ca Turn 106. In 4P multiplayer, when best_move is already in head threat and has 2-cell space, escape down into 90 open squares.",
+  "note": "Turn 106. In 4P multiplayer, when best_move is already in head threat and has 2-cell space, escape down into 90 open squares.",
   "expect": {
     "type": "exact",
     "move": "down"

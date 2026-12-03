@@ -1,7 +1,7 @@
 {
   "name": "test_multiplayer_turn_153_avoid_unsafe_tail_pocket_774a5038",
   "mode": "standard",
-  "note": "Regression test: Game 774a5038 Turn 153. In 4P multiplayer, avoid minimax-unsafe 3-cell tail pocket right, escape left into 81 open squares.",
+  "note": "Turn 153. In 4P multiplayer, avoid minimax-unsafe 3-cell tail pocket right, escape left into 81 open squares.",
   "expect": {
     "type": "exact",
     "move": "left"

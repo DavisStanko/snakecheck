@@ -1,7 +1,7 @@
 {
   "name": "test_dont_run_into_tail_if_constrictor",
   "mode": "constrictor",
-  "note": "3. Non-receding tail obstacle in Constrictor mode.",
+  "note": "Non-receding tail obstacle in Constrictor mode.",
   "expect": {
     "type": "exact",
     "move": "right"

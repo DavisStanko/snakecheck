@@ -1,7 +1,7 @@
 {
   "name": "test_multiplayer_turn_321_cornered_down_into_tail",
   "mode": "standard",
-  "note": "25. Multiplayer Turn 321 (Game aab0dcf5): Head at (0, 5), up enters enclosed 15-cell corridor with opponent at entrance, must move down following receding tail.",
+  "note": "Multiplayer Turn 321: Head at (0, 5), up enters enclosed 15-cell corridor with opponent at entrance, must move down following receding tail.",
   "expect": {
     "type": "exact",
     "move": "down"

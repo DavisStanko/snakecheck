@@ -1,7 +1,7 @@
 {
   "name": "test_multiplayer_turn_165_avoid_3cell_deadend_false_tail_pocket_trap_06a3e10a",
   "mode": "standard",
-  "note": "Regression test: Game 06a3e10a Turn 165. In 4P multiplayer, avoid fatal 3-cell dead-end pocket left into (2, 8), choose open board escape right into (4, 8).",
+  "note": "Turn 165. In 4P multiplayer, avoid fatal 3-cell dead-end pocket left into (2, 8), choose open board escape right into (4, 8).",
   "expect": {
     "type": "exact",
     "move": "right"

@@ -1,7 +1,7 @@
 {
   "name": "test_constrictor_turn_12_avoid_equal_length_head_threat_swap",
   "mode": "constrictor",
-  "note": "25. Constrictor 4P Turn 12 (Game 60407b3c): Head at (4, 10), moving right enters 1-step head threat of honey_badger at (6, 10), must choose left into open space.",
+  "note": "Constrictor 4P Turn 12: Head at (4, 10), moving right enters 1-step head threat of honey_badger at (6, 10), must choose left into open space.",
   "expect": {
     "type": "exact",
     "move": "left"

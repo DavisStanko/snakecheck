@@ -1,7 +1,7 @@
 {
   "name": "test_duel_turn_79_avoid_corner_trap_wall_collision",
   "mode": "duel",
-  "note": "25. Duel Turn 79 (Game c748eaa7): Head at (9, 10), up hits top wall (9, 11), must choose left towards open board.",
+  "note": "Duel Turn 79: Head at (9, 10), up hits top wall (9, 11), must choose left towards open board.",
   "expect": {
     "type": "exact",
     "move": "left"
