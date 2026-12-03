@@ -29,7 +29,9 @@ A reply is a **timeout** if it takes longer than 500 ms, and an **invalid respon
 By default, every failure prints a board block:
 
 ```
-FAIL test_duel_turn_78_must_keep_opponent_cornered — duel, turn 78, reply 187 ms
+FAIL
+test_duel_turn_78_must_keep_opponent_cornered
+duel, turn 78, reply 187 ms
 note: move up to preserve the forced corner line
 
      0 1 2 3 4 5 6 7 8 9 10
@@ -51,7 +53,7 @@ note: move up to preserve the forced corner line
   accepted: up        played: left
 ```
 
-Run with `-v` to print the board block for passing scenarios too.
+Blocks are separated by a horizontal rule. Run with `-v` to print the board block for passing scenarios too.
 
 Uppercase letters are heads, lowercase are bodies. `Y` is you; `A`, `B`, `C` are opponents. Food is `●`, empty is `·`, and hazards are shaded (`▒` when color is off). Colors show up in a terminal and turn off automatically when output is piped.
 
