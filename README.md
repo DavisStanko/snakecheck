@@ -32,18 +32,18 @@ By default, every failure prints a board block:
 FAIL test_duel_turn_78_must_keep_opponent_cornered — duel, turn 78, reply 187 ms
 note: move up to preserve the forced corner line
 
-      0  1  2  3  4  5  6  7  8  9  10
-  10  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
-   9  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
-   8  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
-   7  ·  ·  ·  ·  ·  ·  ·  ·  ·  Y  ·
-   6  ·  ·  ·  ·  ·  ·  ·  ·  y  y  A
-   5  ·  ●  ●  ·  y  y  y  y  y  ·  a
-   4  ·  ·  ·  ·  y  ·  ·  ·  ·  a  a
-   3  ·  ·  ·  ·  ·  ·  ·  ·  ·  a  ·
-   2  ·  ·  ·  ·  ·  ·  ·  ·  ·  a  ·
-   1  ·  ·  ·  ·  ·  ·  ·  ·  ·  a  ·
-   0  ·  ·  ·  ·  ·  ·  a  a  a  a  ·
+     0 1 2 3 4 5 6 7 8 9 10
+  10 · · · · · · · · · · ·
+   9 · · · · · · · · · · ·
+   8 · · · · · · · · · · ·
+   7 · · · · · · · · · Y ·
+   6 · · · · · · · · y y A
+   5 · ● ● · y y y y y · a
+   4 · · · · y · · · · a a
+   3 · · · · · · · · · a ·
+   2 · · · · · · · · · a ·
+   1 · · · · · · · · · a ·
+   0 · · · · · · a a a a ·
 
   Y (you)  len  9 · hp 99
   A        len 11 · hp 89
