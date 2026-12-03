@@ -1,14 +1,14 @@
 {
-  "name": "test_multiplayer_avoid_head_threat_4cell_deadend_1",
+  "name": "test_avoid_3cell_deadend_pocket_trap_2",
   "mode": "standard",
-  "note": "In 4P multiplayer, avoid 4-cell dead-end pocket left, choose open board escape up.",
+  "note": "In 4P multiplayer, avoid fatal 3-cell dead-end pocket down into (10, 0), choose open board escape up into (10, 2).",
   "expect": {
     "type": "exact",
     "move": "up"
   },
   "payload": {
     "game": {
-      "id": "test_multiplayer_turn_120_avoid_head_threat_4cell_deadend_176bd26b",
+      "id": "test_multiplayer_turn_213_avoid_3cell_deadend_pocket_trap_4fac013a",
       "ruleset": {
         "name": "standard",
         "version": "v1.0.0",
@@ -33,173 +33,185 @@
       "map": "standard",
       "source": "arena"
     },
-    "turn": 120,
+    "turn": 213,
     "board": {
       "height": 11,
       "width": 11,
       "food": [
         {
-          "x": 10,
-          "y": 8
-        },
-        {
-          "x": 10,
-          "y": 10
-        },
-        {
-          "x": 8,
-          "y": 1
-        },
-        {
-          "x": 9,
-          "y": 10
-        },
-        {
-          "x": 9,
-          "y": 0
+          "x": 6,
+          "y": 4
         }
       ],
       "snakes": [
         {
-          "id": "5fd50182-94f8-413c-bf47-b4a29b6b3e96",
-          "name": "Vesper",
-          "health": 76,
+          "id": "57b8d5a1-5191-4a75-9565-74ed777ef73e",
+          "name": "\ud83d\udc41\ufe0f Kwisatz Haderach",
+          "health": 92,
           "body": [
             {
-              "x": 7,
+              "x": 2,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 4,
+              "y": 3
+            },
+            {
+              "x": 4,
+              "y": 2
+            },
+            {
+              "x": 4,
               "y": 1
             },
             {
-              "x": 7,
-              "y": 2
-            },
-            {
-              "x": 6,
-              "y": 2
-            },
-            {
-              "x": 6,
-              "y": 3
-            },
-            {
-              "x": 5,
-              "y": 3
-            },
-            {
               "x": 4,
-              "y": 3
-            },
-            {
-              "x": 4,
-              "y": 4
+              "y": 0
             },
             {
               "x": 3,
-              "y": 4
+              "y": 0
             },
             {
               "x": 3,
-              "y": 5
+              "y": 1
+            },
+            {
+              "x": 3,
+              "y": 2
             },
             {
               "x": 2,
-              "y": 5
+              "y": 2
             },
             {
               "x": 2,
-              "y": 4
+              "y": 1
+            },
+            {
+              "x": 1,
+              "y": 1
+            },
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": 0,
+              "y": 2
+            },
+            {
+              "x": 0,
+              "y": 3
             }
           ],
           "head": {
-            "x": 7,
-            "y": 1
+            "x": 2,
+            "y": 3
           },
-          "length": 11,
-          "latency": "345",
+          "length": 15,
+          "latency": "343",
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#d8262f",
+            "color": "#0f9fd4",
+            "head": "all-seeing",
+            "tail": "wave"
+          }
+        },
+        {
+          "id": "7fa08a0f-d23d-4cf0-b04b-1ea1964c0f3f",
+          "name": "UwuTek",
+          "health": 31,
+          "body": [
+            {
+              "x": 5,
+              "y": 6
+            },
+            {
+              "x": 5,
+              "y": 5
+            },
+            {
+              "x": 5,
+              "y": 4
+            },
+            {
+              "x": 4,
+              "y": 4
+            },
+            {
+              "x": 4,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 6
+            },
+            {
+              "x": 2,
+              "y": 6
+            },
+            {
+              "x": 2,
+              "y": 7
+            },
+            {
+              "x": 2,
+              "y": 8
+            }
+          ],
+          "head": {
+            "x": 5,
+            "y": 6
+          },
+          "length": 10,
+          "latency": "387",
+          "shout": "",
+          "squad": "",
+          "customizations": {
+            "color": "#1f6feb",
             "head": "default",
             "tail": "default"
           }
         },
         {
-          "id": "944f8e12-d55d-4672-b51c-3195ec6640c7",
-          "name": "Python Python",
-          "health": 54,
-          "body": [
-            {
-              "x": 10,
-              "y": 6
-            },
-            {
-              "x": 10,
-              "y": 5
-            },
-            {
-              "x": 9,
-              "y": 5
-            },
-            {
-              "x": 9,
-              "y": 4
-            },
-            {
-              "x": 9,
-              "y": 3
-            },
-            {
-              "x": 10,
-              "y": 3
-            },
-            {
-              "x": 10,
-              "y": 2
-            },
-            {
-              "x": 10,
-              "y": 1
-            },
-            {
-              "x": 9,
-              "y": 1
-            },
-            {
-              "x": 9,
-              "y": 2
-            }
-          ],
-          "head": {
-            "x": 10,
-            "y": 6
-          },
-          "length": 10,
-          "latency": "36",
-          "shout": "",
-          "squad": "",
-          "customizations": {
-            "color": "#e74c3c",
-            "head": "dragon",
-            "tail": "dragon"
-          }
-        },
-        {
-          "id": "a015d1a2-a866-4b15-8194-3a41d7132f35",
+          "id": "845cf612-97fa-4211-9463-c9b547dbfca3",
           "name": "hive-standard",
-          "health": 91,
+          "health": 100,
           "body": [
             {
               "x": 9,
-              "y": 7
+              "y": 2
+            },
+            {
+              "x": 9,
+              "y": 3
+            },
+            {
+              "x": 9,
+              "y": 4
+            },
+            {
+              "x": 9,
+              "y": 5
+            },
+            {
+              "x": 9,
+              "y": 6
             },
             {
               "x": 8,
-              "y": 7
-            },
-            {
-              "x": 7,
-              "y": 7
+              "y": 6
             },
             {
               "x": 7,
@@ -211,39 +223,35 @@
             },
             {
               "x": 6,
-              "y": 5
+              "y": 7
+            },
+            {
+              "x": 7,
+              "y": 7
+            },
+            {
+              "x": 7,
+              "y": 8
             },
             {
               "x": 6,
-              "y": 4
+              "y": 8
             },
             {
-              "x": 7,
-              "y": 4
+              "x": 5,
+              "y": 8
             },
             {
-              "x": 7,
-              "y": 3
-            },
-            {
-              "x": 8,
-              "y": 3
-            },
-            {
-              "x": 8,
-              "y": 4
-            },
-            {
-              "x": 8,
-              "y": 5
+              "x": 5,
+              "y": 8
             }
           ],
           "head": {
             "x": 9,
-            "y": 7
+            "y": 2
           },
-          "length": 12,
-          "latency": "286",
+          "length": 14,
+          "latency": "271",
           "shout": "",
           "squad": "",
           "customizations": {
@@ -253,103 +261,75 @@
           }
         },
         {
-          "id": "e2004391-3c2a-4914-aae4-d38e867fa913",
-          "name": "rift",
-          "health": 77,
+          "id": "c2c9e2a6-4b73-4488-83e6-0124646c8c53",
+          "name": "Python Python",
+          "health": 96,
           "body": [
             {
-              "x": 1,
-              "y": 5
+              "x": 10,
+              "y": 1
             },
             {
-              "x": 1,
-              "y": 6
+              "x": 9,
+              "y": 1
             },
             {
-              "x": 2,
-              "y": 6
+              "x": 8,
+              "y": 1
             },
             {
-              "x": 2,
-              "y": 7
+              "x": 7,
+              "y": 1
             },
             {
-              "x": 2,
-              "y": 8
+              "x": 7,
+              "y": 0
             },
             {
-              "x": 2,
-              "y": 9
+              "x": 6,
+              "y": 0
             },
             {
-              "x": 3,
-              "y": 9
+              "x": 6,
+              "y": 1
             },
             {
-              "x": 3,
-              "y": 8
+              "x": 6,
+              "y": 2
             },
             {
-              "x": 4,
-              "y": 8
+              "x": 6,
+              "y": 3
             },
             {
-              "x": 4,
-              "y": 9
+              "x": 7,
+              "y": 3
             }
           ],
           "head": {
-            "x": 1,
-            "y": 5
+            "x": 10,
+            "y": 1
           },
           "length": 10,
-          "latency": "88",
+          "latency": "63",
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#58c4b8",
-            "head": "default",
-            "tail": "default"
+            "color": "#e74c3c",
+            "head": "dragon",
+            "tail": "dragon"
           }
         }
       ],
       "hazards": []
     },
     "you": {
-      "id": "944f8e12-d55d-4672-b51c-3195ec6640c7",
+      "id": "c2c9e2a6-4b73-4488-83e6-0124646c8c53",
       "name": "Python Python",
-      "health": 54,
+      "health": 96,
       "body": [
         {
           "x": 10,
-          "y": 6
-        },
-        {
-          "x": 10,
-          "y": 5
-        },
-        {
-          "x": 9,
-          "y": 5
-        },
-        {
-          "x": 9,
-          "y": 4
-        },
-        {
-          "x": 9,
-          "y": 3
-        },
-        {
-          "x": 10,
-          "y": 3
-        },
-        {
-          "x": 10,
-          "y": 2
-        },
-        {
-          "x": 10,
           "y": 1
         },
         {
@@ -357,16 +337,44 @@
           "y": 1
         },
         {
-          "x": 9,
+          "x": 8,
+          "y": 1
+        },
+        {
+          "x": 7,
+          "y": 1
+        },
+        {
+          "x": 7,
+          "y": 0
+        },
+        {
+          "x": 6,
+          "y": 0
+        },
+        {
+          "x": 6,
+          "y": 1
+        },
+        {
+          "x": 6,
           "y": 2
+        },
+        {
+          "x": 6,
+          "y": 3
+        },
+        {
+          "x": 7,
+          "y": 3
         }
       ],
       "head": {
         "x": 10,
-        "y": 6
+        "y": 1
       },
       "length": 10,
-      "latency": "36",
+      "latency": "63",
       "shout": "",
       "squad": "",
       "customizations": {

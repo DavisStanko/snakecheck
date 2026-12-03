@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_opponent_body_suicide_1",
   "mode": "standard",
-  "note": "",
+  "note": "The opponent bodies block the vertical exits. Either horizontal escape avoids the collision.",
   "expect": {
     "type": "one_of",
     "moves": [

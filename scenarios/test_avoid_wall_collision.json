@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_wall_collision",
   "mode": "standard",
-  "note": "",
+  "note": "Down is off the board; take either horizontal escape.",
   "expect": {
     "type": "one_of",
     "moves": [
