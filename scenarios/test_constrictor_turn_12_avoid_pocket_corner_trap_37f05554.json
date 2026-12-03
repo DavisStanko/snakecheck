@@ -1,7 +1,7 @@
 {
   "name": "test_constrictor_turn_12_avoid_pocket_corner_trap_37f05554",
   "mode": "constrictor",
-  "note": "Regression test: Game 37f05554 Turn 12. Avoid fatal pocket corner trap down into (6, 9), choose contest gateway right into (7, 10).",
+  "note": "Turn 12. Avoid fatal pocket corner trap down into (6, 9), choose contest gateway right into (7, 10).",
   "expect": {
     "type": "exact",
     "move": "right"

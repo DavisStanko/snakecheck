@@ -1,7 +1,7 @@
 {
   "name": "test_multiplayer_turn_97_avoid_opponent_body_suicide",
   "mode": "standard",
-  "note": "19. Multiplayer Turn 97 (Game d2cee703): up/down lead to death, must choose left or right.",
+  "note": "Multiplayer Turn 97: up/down lead to death, must choose left or right.",
   "expect": {
     "type": "one_of",
     "moves": [

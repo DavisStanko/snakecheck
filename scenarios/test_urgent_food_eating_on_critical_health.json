@@ -1,7 +1,7 @@
 {
   "name": "test_urgent_food_eating_on_critical_health",
   "mode": "standard",
-  "note": "7. Urgent food seeking on 1 HP to prevent starvation.",
+  "note": "Urgent food seeking on 1 HP to prevent starvation.",
   "expect": {
     "type": "exact",
     "move": "up"

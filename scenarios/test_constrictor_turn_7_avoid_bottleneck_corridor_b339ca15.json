@@ -1,7 +1,7 @@
 {
   "name": "test_constrictor_turn_7_avoid_bottleneck_corridor_b339ca15",
   "mode": "constrictor",
-  "note": "Regression test: Game b339ca15 Turn 7. Avoid 1-DOF bottleneck detour down into (8, 4), choose open space right into (9, 5).",
+  "note": "Turn 7. Avoid 1-DOF bottleneck detour down into (8, 4), choose open space right into (9, 5).",
   "expect": {
     "type": "exact",
     "move": "right"

@@ -1,7 +1,7 @@
 {
   "name": "test_constrictor_turn_30_must_take_down",
   "mode": "constrictor",
-  "note": "12. Game e387f943 turn 30: down is the only survivable move.",
+  "note": "Turn 30: down is the only survivable move.",
   "expect": {
     "type": "exact",
     "move": "down"

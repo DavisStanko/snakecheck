@@ -1,7 +1,7 @@
 {
   "name": "test_multiplayer_turn_63_avoid_self_collision",
   "mode": "standard",
-  "note": "22. Multiplayer Turn 63 (Game 22d3d364): Head at (8, 3), down/left collide with own body, neck at (9, 3), must choose up.",
+  "note": "Multiplayer Turn 63: Head at (8, 3), down/left collide with own body, neck at (9, 3), must choose up.",
   "expect": {
     "type": "exact",
     "move": "up"

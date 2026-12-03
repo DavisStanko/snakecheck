@@ -1,7 +1,7 @@
 {
   "name": "test_standard_turn_121_avoid_blocked_tail_corridor_trap_8bea3df2",
   "mode": "standard",
-  "note": "Regression test: Game 8bea3df2 Turn 121. Avoid fatal wall corridor pocket trap right into dead end, choose open board escape up.",
+  "note": "Turn 121. Avoid fatal wall corridor pocket trap right into dead end, choose open board escape up.",
   "expect": {
     "type": "exact",
     "move": "up"

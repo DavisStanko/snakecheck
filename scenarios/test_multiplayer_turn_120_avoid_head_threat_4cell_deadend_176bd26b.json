@@ -1,7 +1,7 @@
 {
   "name": "test_multiplayer_turn_120_avoid_head_threat_4cell_deadend_176bd26b",
   "mode": "standard",
-  "note": "Regression test: Game 176bd26b Turn 120. In 4P multiplayer, avoid 4-cell dead-end pocket left, choose open board escape up.",
+  "note": "Turn 120. In 4P multiplayer, avoid 4-cell dead-end pocket left, choose open board escape up.",
   "expect": {
     "type": "exact",
     "move": "up"
