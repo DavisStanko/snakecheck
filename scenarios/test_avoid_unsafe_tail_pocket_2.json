@@ -1,14 +1,14 @@
 {
-  "name": "test_multiplayer_avoid_false_tail_follow_pocket",
+  "name": "test_avoid_unsafe_tail_pocket_2",
   "mode": "standard",
-  "note": "In 4P multiplayer, avoid false tail-follow 2-cell pocket left, choose open board right.",
+  "note": "In 4P multiplayer, avoid minimax-unsafe 2-cell tail pocket up, escape down into 28 open squares.",
   "expect": {
     "type": "exact",
-    "move": "right"
+    "move": "down"
   },
   "payload": {
     "game": {
-      "id": "test_multiplayer_turn_221_avoid_false_tail_follow_pocket_d1c7d237",
+      "id": "test_multiplayer_turn_200_avoid_unsafe_tail_pocket_a21a93bd",
       "ruleset": {
         "name": "standard",
         "version": "v1.0.0",
@@ -33,237 +33,77 @@
       "map": "standard",
       "source": "arena"
     },
-    "turn": 221,
+    "turn": 200,
     "board": {
       "height": 11,
       "width": 11,
       "food": [
         {
-          "x": 10,
-          "y": 9
-        },
-        {
-          "x": 7,
-          "y": 8
+          "x": 8,
+          "y": 10
         }
       ],
       "snakes": [
         {
-          "id": "1d5c1ed3-99fe-4884-966d-aef78191fea7",
-          "name": "Sandworm",
-          "health": 76,
+          "id": "379e50a7-b475-4077-92ec-05227acf311a",
+          "name": "Python Python",
+          "health": 97,
           "body": [
-            {
-              "x": 6,
-              "y": 3
-            },
-            {
-              "x": 6,
-              "y": 4
-            },
-            {
-              "x": 6,
-              "y": 5
-            },
-            {
-              "x": 6,
-              "y": 6
-            },
-            {
-              "x": 5,
-              "y": 6
-            },
-            {
-              "x": 4,
-              "y": 6
-            },
-            {
-              "x": 4,
-              "y": 7
-            },
-            {
-              "x": 3,
-              "y": 7
-            },
-            {
-              "x": 2,
-              "y": 7
-            },
-            {
-              "x": 2,
-              "y": 6
-            },
-            {
-              "x": 3,
-              "y": 6
-            },
-            {
-              "x": 3,
-              "y": 5
-            },
-            {
-              "x": 4,
-              "y": 5
-            },
-            {
-              "x": 5,
-              "y": 5
-            },
-            {
-              "x": 5,
-              "y": 4
-            }
-          ],
-          "head": {
-            "x": 6,
-            "y": 3
-          },
-          "length": 15,
-          "latency": "500",
-          "shout": "",
-          "squad": "",
-          "customizations": {
-            "color": "#bba98b",
-            "head": "sand-worm",
-            "tail": "round-bum"
-          }
-        },
-        {
-          "id": "256663a9-1ca5-4a42-98d7-3ee5dc103984",
-          "name": "\ud83d\udc41\ufe0f Kwisatz Haderach",
-          "health": 98,
-          "body": [
-            {
-              "x": 9,
-              "y": 0
-            },
-            {
-              "x": 8,
-              "y": 0
-            },
-            {
-              "x": 8,
-              "y": 1
-            },
-            {
-              "x": 8,
-              "y": 2
-            },
-            {
-              "x": 8,
-              "y": 3
-            },
-            {
-              "x": 8,
-              "y": 4
-            },
-            {
-              "x": 8,
-              "y": 5
-            },
-            {
-              "x": 8,
-              "y": 6
-            },
-            {
-              "x": 9,
-              "y": 6
-            },
             {
               "x": 10,
               "y": 6
             },
             {
-              "x": 10,
+              "x": 9,
+              "y": 6
+            },
+            {
+              "x": 8,
+              "y": 6
+            },
+            {
+              "x": 8,
               "y": 7
             },
             {
+              "x": 8,
+              "y": 8
+            },
+            {
               "x": 9,
+              "y": 8
+            },
+            {
+              "x": 9,
+              "y": 9
+            },
+            {
+              "x": 9,
+              "y": 10
+            },
+            {
+              "x": 10,
+              "y": 10
+            },
+            {
+              "x": 10,
+              "y": 9
+            },
+            {
+              "x": 10,
+              "y": 8
+            },
+            {
+              "x": 10,
               "y": 7
             }
           ],
           "head": {
-            "x": 9,
-            "y": 0
+            "x": 10,
+            "y": 6
           },
           "length": 12,
-          "latency": "347",
-          "shout": "",
-          "squad": "",
-          "customizations": {
-            "color": "#0f9fd4",
-            "head": "all-seeing",
-            "tail": "wave"
-          }
-        },
-        {
-          "id": "c93ce525-036c-46ea-af9c-3a4f436018f4",
-          "name": "Python Python",
-          "health": 92,
-          "body": [
-            {
-              "x": 6,
-              "y": 1
-            },
-            {
-              "x": 6,
-              "y": 0
-            },
-            {
-              "x": 5,
-              "y": 0
-            },
-            {
-              "x": 4,
-              "y": 0
-            },
-            {
-              "x": 3,
-              "y": 0
-            },
-            {
-              "x": 3,
-              "y": 1
-            },
-            {
-              "x": 2,
-              "y": 1
-            },
-            {
-              "x": 2,
-              "y": 2
-            },
-            {
-              "x": 2,
-              "y": 3
-            },
-            {
-              "x": 3,
-              "y": 3
-            },
-            {
-              "x": 3,
-              "y": 2
-            },
-            {
-              "x": 4,
-              "y": 2
-            },
-            {
-              "x": 5,
-              "y": 2
-            },
-            {
-              "x": 5,
-              "y": 1
-            }
-          ],
-          "head": {
-            "x": 6,
-            "y": 1
-          },
-          "length": 14,
-          "latency": "36",
+          "latency": "63",
           "shout": "",
           "squad": "",
           "customizations": {
@@ -273,73 +113,117 @@
           }
         },
         {
-          "id": "f292433a-f08a-48fc-842f-1cfa95b04e93",
-          "name": "Hovering Hobbs",
-          "health": 82,
+          "id": "3bcd0109-97a2-4890-aa3c-4375597439bd",
+          "name": "\ud83d\udc41\ufe0f Kwisatz Haderach",
+          "health": 100,
           "body": [
             {
-              "x": 1,
-              "y": 8
-            },
-            {
-              "x": 1,
-              "y": 7
-            },
-            {
-              "x": 1,
-              "y": 6
-            },
-            {
-              "x": 1,
-              "y": 5
-            },
-            {
-              "x": 1,
+              "x": 10,
               "y": 4
             },
             {
-              "x": 1,
-              "y": 3
-            },
-            {
-              "x": 1,
-              "y": 2
-            },
-            {
-              "x": 0,
-              "y": 2
-            },
-            {
-              "x": 0,
-              "y": 3
-            },
-            {
-              "x": 0,
+              "x": 9,
               "y": 4
             },
             {
-              "x": 0,
-              "y": 5
+              "x": 8,
+              "y": 4
             },
             {
-              "x": 0,
-              "y": 6
+              "x": 8,
+              "y": 3
             },
             {
-              "x": 0,
-              "y": 7
+              "x": 7,
+              "y": 3
             },
             {
-              "x": 0,
-              "y": 8
+              "x": 7,
+              "y": 2
             },
             {
-              "x": 0,
+              "x": 7,
+              "y": 1
+            },
+            {
+              "x": 8,
+              "y": 1
+            },
+            {
+              "x": 8,
+              "y": 2
+            },
+            {
+              "x": 9,
+              "y": 2
+            },
+            {
+              "x": 9,
+              "y": 1
+            },
+            {
+              "x": 10,
+              "y": 1
+            },
+            {
+              "x": 10,
+              "y": 1
+            }
+          ],
+          "head": {
+            "x": 10,
+            "y": 4
+          },
+          "length": 13,
+          "latency": "344",
+          "shout": "",
+          "squad": "",
+          "customizations": {
+            "color": "#0f9fd4",
+            "head": "all-seeing",
+            "tail": "wave"
+          }
+        },
+        {
+          "id": "7b054f38-bfd6-4fdf-a145-8869956be70f",
+          "name": "hive-standard",
+          "health": 55,
+          "body": [
+            {
+              "x": 5,
               "y": 9
             },
             {
-              "x": 0,
-              "y": 10
+              "x": 5,
+              "y": 8
+            },
+            {
+              "x": 4,
+              "y": 8
+            },
+            {
+              "x": 4,
+              "y": 7
+            },
+            {
+              "x": 3,
+              "y": 7
+            },
+            {
+              "x": 2,
+              "y": 7
+            },
+            {
+              "x": 1,
+              "y": 7
+            },
+            {
+              "x": 1,
+              "y": 8
+            },
+            {
+              "x": 1,
+              "y": 9
             },
             {
               "x": 1,
@@ -348,14 +232,122 @@
             {
               "x": 2,
               "y": 10
+            },
+            {
+              "x": 2,
+              "y": 9
+            },
+            {
+              "x": 2,
+              "y": 8
+            },
+            {
+              "x": 3,
+              "y": 8
+            },
+            {
+              "x": 3,
+              "y": 9
+            },
+            {
+              "x": 4,
+              "y": 9
             }
           ],
           "head": {
-            "x": 1,
-            "y": 8
+            "x": 5,
+            "y": 9
           },
-          "length": 18,
-          "latency": "381",
+          "length": 16,
+          "latency": "311",
+          "shout": "",
+          "squad": "",
+          "customizations": {
+            "color": "#49ad1f",
+            "head": "smart-caterpillar",
+            "tail": "curled"
+          }
+        },
+        {
+          "id": "a8bcea70-8a1e-4b15-978d-eedc19c26bcb",
+          "name": "Hovering Hobbs",
+          "health": 95,
+          "body": [
+            {
+              "x": 5,
+              "y": 3
+            },
+            {
+              "x": 5,
+              "y": 2
+            },
+            {
+              "x": 6,
+              "y": 2
+            },
+            {
+              "x": 6,
+              "y": 1
+            },
+            {
+              "x": 5,
+              "y": 1
+            },
+            {
+              "x": 4,
+              "y": 1
+            },
+            {
+              "x": 3,
+              "y": 1
+            },
+            {
+              "x": 3,
+              "y": 2
+            },
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 4
+            },
+            {
+              "x": 3,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 6
+            },
+            {
+              "x": 5,
+              "y": 6
+            },
+            {
+              "x": 5,
+              "y": 5
+            },
+            {
+              "x": 6,
+              "y": 5
+            },
+            {
+              "x": 6,
+              "y": 4
+            }
+          ],
+          "head": {
+            "x": 5,
+            "y": 3
+          },
+          "length": 17,
+          "latency": "395",
           "shout": "",
           "squad": "",
           "customizations": {
@@ -368,73 +360,65 @@
       "hazards": []
     },
     "you": {
-      "id": "c93ce525-036c-46ea-af9c-3a4f436018f4",
+      "id": "379e50a7-b475-4077-92ec-05227acf311a",
       "name": "Python Python",
-      "health": 92,
+      "health": 97,
       "body": [
         {
-          "x": 6,
-          "y": 1
+          "x": 10,
+          "y": 6
         },
         {
-          "x": 6,
-          "y": 0
+          "x": 9,
+          "y": 6
         },
         {
-          "x": 5,
-          "y": 0
+          "x": 8,
+          "y": 6
         },
         {
-          "x": 4,
-          "y": 0
+          "x": 8,
+          "y": 7
         },
         {
-          "x": 3,
-          "y": 0
+          "x": 8,
+          "y": 8
         },
         {
-          "x": 3,
-          "y": 1
+          "x": 9,
+          "y": 8
         },
         {
-          "x": 2,
-          "y": 1
+          "x": 9,
+          "y": 9
         },
         {
-          "x": 2,
-          "y": 2
+          "x": 9,
+          "y": 10
         },
         {
-          "x": 2,
-          "y": 3
+          "x": 10,
+          "y": 10
         },
         {
-          "x": 3,
-          "y": 3
+          "x": 10,
+          "y": 9
         },
         {
-          "x": 3,
-          "y": 2
+          "x": 10,
+          "y": 8
         },
         {
-          "x": 4,
-          "y": 2
-        },
-        {
-          "x": 5,
-          "y": 2
-        },
-        {
-          "x": 5,
-          "y": 1
+          "x": 10,
+          "y": 7
         }
       ],
       "head": {
-        "x": 6,
-        "y": 1
+        "x": 10,
+        "y": 6
       },
-      "length": 14,
-      "latency": "36",
+      "length": 12,
+      "latency": "63",
       "shout": "",
       "squad": "",
       "customizations": {

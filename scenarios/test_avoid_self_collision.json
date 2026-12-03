@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_self_collision",
   "mode": "standard",
-  "note": "",
+  "note": "The neck and own body block down and left; up is the only safe escape.",
   "expect": {
     "type": "exact",
     "move": "up"

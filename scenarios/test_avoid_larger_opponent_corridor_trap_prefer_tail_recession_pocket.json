@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_larger_opponent_corridor_trap_prefer_tail_recession_pocket",
   "mode": "standard",
-  "note": "",
+  "note": "The larger opponent is trying to seal the corridor. Taking the tail-recession pocket keeps an escape open; the other route walks into the corridor trap.",
   "expect": {
     "type": "exact",
     "move": "down"

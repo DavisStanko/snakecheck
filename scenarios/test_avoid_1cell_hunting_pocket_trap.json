@@ -1,5 +1,5 @@
 {
-  "name": "test_multiplayer_avoid_1cell_hunting_pocket_trap",
+  "name": "test_avoid_1cell_hunting_pocket_trap",
   "mode": "standard",
   "note": "Verify that in multiplayer (num_opps >= 2), stepping into a 1-cell dead-end pocket trap to hunt a smaller snake is rejected in favor of open board space.",
   "expect": {
