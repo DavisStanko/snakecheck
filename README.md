@@ -30,7 +30,7 @@ By default, every failure prints a board block:
 
 ```
 FAIL
-test_duel_turn_78_must_keep_opponent_cornered
+test_duel_must_keep_opponent_cornered
 duel, turn 78, reply 187 ms
 note: move up to preserve the forced corner line
 
