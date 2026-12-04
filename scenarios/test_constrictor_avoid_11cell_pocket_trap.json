@@ -1,5 +1,5 @@
 {
-  "name": "test_constrictor_avoid_11cell_pocket_trap",
+  "name": "test_constrictor_avoid_11_cell_pocket_trap",
   "mode": "constrictor",
   "note": "Snake (len 12) at (0, 2) must move up into open board space (58 cells) instead of down into an enclosed 11-cell pocket.",
   "expect": {

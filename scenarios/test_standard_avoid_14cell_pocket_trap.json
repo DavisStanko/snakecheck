@@ -1,5 +1,5 @@
 {
-  "name": "test_standard_avoid_14cell_pocket_trap",
+  "name": "test_standard_avoid_14_cell_pocket_trap",
   "mode": "standard",
   "note": "Snake (len 27) at (8, 0) must move left into open territory instead of right into an enclosed 14-cell pocket.",
   "expect": {

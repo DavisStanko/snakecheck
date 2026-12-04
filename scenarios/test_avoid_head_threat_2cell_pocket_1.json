@@ -1,7 +1,7 @@
 {
-  "name": "test_avoid_head_threat_2cell_pocket_1",
+  "name": "test_avoid_head_threat_2_cell_pocket_1",
   "mode": "standard",
-  "note": "Right is the wall and up is your own body. Left steps onto your vacating tail, a one-cell notch with a longer snake's head beside it and no way onward. Down passes the same head but keeps the open right-hand column.",
+  "note": "When best_move is already in head threat and has 2-cell space, escape down into 90 open squares.",
   "expect": {
     "type": "exact",
     "move": "down"
