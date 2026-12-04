@@ -1,14 +1,14 @@
 {
   "name": "test_royale_hazard_and_stale_lock_escape_2",
   "mode": "royale",
-  "note": "Up is your own body and left is the hazard border. Down turns out of the corridor along the ring and back into the open board.",
+  "note": "Up is the wall and down is a blocked hazard cell. Both ways out cross the hazard, but left eats on the way, which pays back the damage. Right pays the same damage for nothing.",
   "expect": {
     "type": "exact",
-    "move": "down"
+    "move": "left"
   },
   "payload": {
     "game": {
-      "id": "test_royale_hazard_and_stale_lock_escape__22a4c83c-b8b7-436d-8a58-f337bd99a9bc",
+      "id": "test_royale_hazard_and_stale_lock_escape__523d5127-7d62-4347-a78b-7d7ff1f2857f",
       "ruleset": {
         "name": "standard",
         "version": "v1.0.0",
@@ -41,197 +41,57 @@
         {
           "x": 0,
           "y": 10
-        },
-        {
-          "x": 5,
-          "y": 0
         }
       ],
       "snakes": [
         {
-          "id": "0c1dfdd5-8144-403a-9b49-00d724248804",
-          "name": "elizabeth1",
-          "health": 85,
+          "id": "37daaf15-e126-4fab-badf-4d071d72595b",
+          "name": "Python Python",
+          "health": 31,
           "body": [
             {
               "x": 1,
-              "y": 2
+              "y": 10
             },
             {
               "x": 1,
-              "y": 3
+              "y": 9
             },
             {
               "x": 2,
-              "y": 3
+              "y": 9
             },
             {
               "x": 2,
-              "y": 4
-            },
-            {
-              "x": 2,
-              "y": 5
+              "y": 8
             },
             {
               "x": 3,
-              "y": 5
+              "y": 8
+            },
+            {
+              "x": 3,
+              "y": 9
             },
             {
               "x": 4,
-              "y": 5
+              "y": 9
             },
             {
               "x": 4,
-              "y": 4
+              "y": 8
             },
             {
-              "x": 5,
-              "y": 4
-            },
-            {
-              "x": 6,
-              "y": 4
-            },
-            {
-              "x": 7,
-              "y": 4
-            },
-            {
-              "x": 8,
-              "y": 4
-            },
-            {
-              "x": 9,
-              "y": 4
+              "x": 4,
+              "y": 7
             }
           ],
           "head": {
             "x": 1,
-            "y": 2
-          },
-          "length": 13,
-          "latency": "122",
-          "shout": "Senate Serpent",
-          "squad": "",
-          "customizations": {
-            "color": "#45d6b0",
-            "head": "default",
-            "tail": "default"
-          }
-        },
-        {
-          "id": "115bacb0-326c-4976-9cf6-d15e22813750",
-          "name": "Cache Me Outside",
-          "health": 98,
-          "body": [
-            {
-              "x": 9,
-              "y": 2
-            },
-            {
-              "x": 8,
-              "y": 2
-            },
-            {
-              "x": 7,
-              "y": 2
-            },
-            {
-              "x": 6,
-              "y": 2
-            },
-            {
-              "x": 6,
-              "y": 3
-            },
-            {
-              "x": 5,
-              "y": 3
-            },
-            {
-              "x": 5,
-              "y": 2
-            },
-            {
-              "x": 4,
-              "y": 2
-            },
-            {
-              "x": 3,
-              "y": 2
-            }
-          ],
-          "head": {
-            "x": 9,
-            "y": 2
+            "y": 10
           },
           "length": 9,
-          "latency": "267",
-          "shout": "",
-          "squad": "",
-          "customizations": {
-            "color": "#e8590c",
-            "head": "default",
-            "tail": "default"
-          }
-        },
-        {
-          "id": "45eb0c33-be76-46e3-ab03-3c0062e81ca8",
-          "name": "Python Python",
-          "health": 33,
-          "body": [
-            {
-              "x": 1,
-              "y": 6
-            },
-            {
-              "x": 0,
-              "y": 6
-            },
-            {
-              "x": 0,
-              "y": 7
-            },
-            {
-              "x": 1,
-              "y": 7
-            },
-            {
-              "x": 2,
-              "y": 7
-            },
-            {
-              "x": 3,
-              "y": 7
-            },
-            {
-              "x": 4,
-              "y": 7
-            },
-            {
-              "x": 4,
-              "y": 8
-            },
-            {
-              "x": 3,
-              "y": 8
-            },
-            {
-              "x": 3,
-              "y": 9
-            },
-            {
-              "x": 2,
-              "y": 9
-            }
-          ],
-          "head": {
-            "x": 1,
-            "y": 6
-          },
-          "length": 11,
-          "latency": "431",
+          "latency": "432",
           "shout": "",
           "squad": "",
           "customizations": {
@@ -241,57 +101,161 @@
           }
         },
         {
-          "id": "f5848ac4-79aa-431a-b447-ccc4e5cc13b7",
-          "name": "elizabeth3",
-          "health": 98,
+          "id": "6b752eb8-7689-4553-a941-0a4c496519d8",
+          "name": "Cache Me Outside",
+          "health": 33,
           "body": [
             {
-              "x": 6,
-              "y": 5
-            },
-            {
               "x": 7,
-              "y": 5
-            },
-            {
-              "x": 8,
-              "y": 5
-            },
-            {
-              "x": 8,
-              "y": 6
-            },
-            {
-              "x": 8,
-              "y": 7
-            },
-            {
-              "x": 7,
-              "y": 7
-            },
-            {
-              "x": 7,
-              "y": 8
+              "y": 4
             },
             {
               "x": 6,
-              "y": 8
+              "y": 4
             },
             {
               "x": 6,
-              "y": 7
+              "y": 3
+            },
+            {
+              "x": 5,
+              "y": 3
+            },
+            {
+              "x": 4,
+              "y": 3
+            },
+            {
+              "x": 4,
+              "y": 4
+            },
+            {
+              "x": 5,
+              "y": 4
+            },
+            {
+              "x": 5,
+              "y": 5
+            },
+            {
+              "x": 6,
+              "y": 5
             }
           ],
           "head": {
-            "x": 6,
-            "y": 5
+            "x": 7,
+            "y": 4
           },
           "length": 9,
-          "latency": "83",
+          "latency": "7",
+          "shout": "",
+          "squad": "",
+          "customizations": {
+            "color": "#e8590c",
+            "head": "default",
+            "tail": "default"
+          }
+        },
+        {
+          "id": "75559a49-5ee5-4f78-bd32-cab59864ab8d",
+          "name": "elizabeth3",
+          "health": 92,
+          "body": [
+            {
+              "x": 3,
+              "y": 6
+            },
+            {
+              "x": 2,
+              "y": 6
+            },
+            {
+              "x": 2,
+              "y": 5
+            },
+            {
+              "x": 2,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 3
+            },
+            {
+              "x": 2,
+              "y": 2
+            },
+            {
+              "x": 3,
+              "y": 2
+            },
+            {
+              "x": 3,
+              "y": 1
+            },
+            {
+              "x": 3,
+              "y": 0
+            }
+          ],
+          "head": {
+            "x": 3,
+            "y": 6
+          },
+          "length": 9,
+          "latency": "151",
           "shout": "elizabeth3",
           "squad": "",
           "customizations": {
             "color": "#ff9a63",
+            "head": "default",
+            "tail": "default"
+          }
+        },
+        {
+          "id": "80d9deaa-8703-4040-bf31-80c52c2dafe6",
+          "name": "elizabeth4",
+          "health": 48,
+          "body": [
+            {
+              "x": 5,
+              "y": 8
+            },
+            {
+              "x": 5,
+              "y": 7
+            },
+            {
+              "x": 6,
+              "y": 7
+            },
+            {
+              "x": 7,
+              "y": 7
+            },
+            {
+              "x": 8,
+              "y": 7
+            },
+            {
+              "x": 8,
+              "y": 8
+            },
+            {
+              "x": 7,
+              "y": 8
+            }
+          ],
+          "head": {
+            "x": 5,
+            "y": 8
+          },
+          "length": 7,
+          "latency": "69",
+          "shout": "elizabeth4",
+          "squad": "",
+          "customizations": {
+            "color": "#82dbc5",
             "head": "default",
             "tail": "default"
           }
@@ -348,6 +312,38 @@
         },
         {
           "x": 1,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 2
+        },
+        {
+          "x": 1,
+          "y": 3
+        },
+        {
+          "x": 1,
+          "y": 4
+        },
+        {
+          "x": 1,
+          "y": 5
+        },
+        {
+          "x": 1,
+          "y": 6
+        },
+        {
+          "x": 1,
+          "y": 7
+        },
+        {
+          "x": 1,
+          "y": 8
+        },
+        {
+          "x": 1,
           "y": 9
         },
         {
@@ -360,7 +356,7 @@
         },
         {
           "x": 2,
-          "y": 9
+          "y": 1
         },
         {
           "x": 2,
@@ -372,7 +368,7 @@
         },
         {
           "x": 3,
-          "y": 9
+          "y": 1
         },
         {
           "x": 3,
@@ -384,7 +380,7 @@
         },
         {
           "x": 4,
-          "y": 9
+          "y": 1
         },
         {
           "x": 4,
@@ -396,7 +392,7 @@
         },
         {
           "x": 5,
-          "y": 9
+          "y": 1
         },
         {
           "x": 5,
@@ -408,7 +404,7 @@
         },
         {
           "x": 6,
-          "y": 9
+          "y": 1
         },
         {
           "x": 6,
@@ -420,7 +416,7 @@
         },
         {
           "x": 7,
-          "y": 9
+          "y": 1
         },
         {
           "x": 7,
@@ -432,7 +428,7 @@
         },
         {
           "x": 8,
-          "y": 9
+          "y": 1
         },
         {
           "x": 8,
@@ -444,7 +440,7 @@
         },
         {
           "x": 9,
-          "y": 9
+          "y": 1
         },
         {
           "x": 9,
@@ -460,77 +456,29 @@
         },
         {
           "x": 10,
-          "y": 2
-        },
-        {
-          "x": 10,
-          "y": 3
-        },
-        {
-          "x": 10,
-          "y": 4
-        },
-        {
-          "x": 10,
-          "y": 5
-        },
-        {
-          "x": 10,
-          "y": 6
-        },
-        {
-          "x": 10,
-          "y": 7
-        },
-        {
-          "x": 10,
-          "y": 8
-        },
-        {
-          "x": 10,
-          "y": 9
-        },
-        {
-          "x": 10,
           "y": 10
         }
       ]
     },
     "you": {
-      "id": "45eb0c33-be76-46e3-ab03-3c0062e81ca8",
+      "id": "37daaf15-e126-4fab-badf-4d071d72595b",
       "name": "Python Python",
-      "health": 33,
+      "health": 31,
       "body": [
         {
           "x": 1,
-          "y": 6
-        },
-        {
-          "x": 0,
-          "y": 6
-        },
-        {
-          "x": 0,
-          "y": 7
+          "y": 10
         },
         {
           "x": 1,
-          "y": 7
+          "y": 9
         },
         {
           "x": 2,
-          "y": 7
+          "y": 9
         },
         {
-          "x": 3,
-          "y": 7
-        },
-        {
-          "x": 4,
-          "y": 7
-        },
-        {
-          "x": 4,
+          "x": 2,
           "y": 8
         },
         {
@@ -542,16 +490,24 @@
           "y": 9
         },
         {
-          "x": 2,
+          "x": 4,
           "y": 9
+        },
+        {
+          "x": 4,
+          "y": 8
+        },
+        {
+          "x": 4,
+          "y": 7
         }
       ],
       "head": {
         "x": 1,
-        "y": 6
+        "y": 10
       },
-      "length": 11,
-      "latency": "431",
+      "length": 9,
+      "latency": "432",
       "shout": "",
       "squad": "",
       "customizations": {

@@ -1,14 +1,14 @@
 {
   "name": "test_royale_hazard_and_stale_lock_escape_1",
   "mode": "royale",
-  "note": "Down and right are blocked by bodies. At 39 health the hazard costs 15 a turn, and the only food on the board is along the top row. Up climbs the hazard column toward it; left drifts into open board with no food in reach and starves.",
+  "note": "Up and down are blocked by bodies. Right is a two-cell notch that ends at a longer snake's head. Left pays one hazard step and keeps the border column.",
   "expect": {
     "type": "exact",
-    "move": "up"
+    "move": "left"
   },
   "payload": {
     "game": {
-      "id": "test_royale_hazard_and_stale_lock_escape__0634012b-65d5-4fa6-a684-5131863f94f1",
+      "id": "test_royale_hazard_and_stale_lock_escape__5193899b-ba7f-4779-9fe2-b3b8d911f388",
       "ruleset": {
         "name": "standard",
         "version": "v1.0.0",
@@ -39,28 +39,20 @@
       "width": 11,
       "food": [
         {
-          "x": 10,
+          "x": 9,
           "y": 9
         },
         {
-          "x": 7,
-          "y": 10
-        },
-        {
-          "x": 5,
+          "x": 0,
           "y": 10
         }
       ],
       "snakes": [
         {
-          "id": "726117ef-aba8-4a2d-bc61-a828d1916e7b",
-          "name": "Shai-Hulud v5",
-          "health": 88,
+          "id": "570eb77c-eb1c-4d26-aaab-58c404966991",
+          "name": "Python Python",
+          "health": 100,
           "body": [
-            {
-              "x": 2,
-              "y": 3
-            },
             {
               "x": 1,
               "y": 3
@@ -78,168 +70,24 @@
               "y": 1
             },
             {
+              "x": 2,
+              "y": 0
+            },
+            {
               "x": 3,
-              "y": 1
-            },
-            {
-              "x": 4,
-              "y": 1
-            },
-            {
-              "x": 4,
               "y": 0
             },
             {
-              "x": 5,
-              "y": 0
-            },
-            {
-              "x": 6,
-              "y": 0
-            },
-            {
-              "x": 7,
-              "y": 0
-            },
-            {
-              "x": 8,
-              "y": 0
-            },
-            {
-              "x": 9,
-              "y": 0
-            },
-            {
-              "x": 10,
-              "y": 0
-            },
-            {
-              "x": 10,
-              "y": 1
-            },
-            {
-              "x": 9,
+              "x": 3,
               "y": 1
             }
           ],
           "head": {
-            "x": 2,
+            "x": 1,
             "y": 3
           },
-          "length": 16,
-          "latency": "348",
-          "shout": "",
-          "squad": "",
-          "customizations": {
-            "color": "#2e8b57",
-            "head": "evil",
-            "tail": "bolt"
-          }
-        },
-        {
-          "id": "8897f5ad-53fe-4f5b-96c0-8ce45bf4c6f5",
-          "name": "Ouroboros",
-          "health": 85,
-          "body": [
-            {
-              "x": 2,
-              "y": 9
-            },
-            {
-              "x": 1,
-              "y": 9
-            },
-            {
-              "x": 1,
-              "y": 8
-            },
-            {
-              "x": 1,
-              "y": 7
-            },
-            {
-              "x": 1,
-              "y": 6
-            },
-            {
-              "x": 1,
-              "y": 5
-            },
-            {
-              "x": 1,
-              "y": 4
-            }
-          ],
-          "head": {
-            "x": 2,
-            "y": 9
-          },
           "length": 7,
-          "latency": "265",
-          "shout": "",
-          "squad": "",
-          "customizations": {
-            "color": "#16b8a6",
-            "head": "default",
-            "tail": "default"
-          }
-        },
-        {
-          "id": "b87db37d-687c-49eb-83e9-bd696a861c89",
-          "name": "Python Python",
-          "health": 39,
-          "body": [
-            {
-              "x": 9,
-              "y": 4
-            },
-            {
-              "x": 10,
-              "y": 4
-            },
-            {
-              "x": 10,
-              "y": 3
-            },
-            {
-              "x": 9,
-              "y": 3
-            },
-            {
-              "x": 8,
-              "y": 3
-            },
-            {
-              "x": 7,
-              "y": 3
-            },
-            {
-              "x": 6,
-              "y": 3
-            },
-            {
-              "x": 5,
-              "y": 3
-            },
-            {
-              "x": 5,
-              "y": 4
-            },
-            {
-              "x": 4,
-              "y": 4
-            },
-            {
-              "x": 3,
-              "y": 4
-            }
-          ],
-          "head": {
-            "x": 9,
-            "y": 4
-          },
-          "length": 11,
-          "latency": "49",
+          "latency": "35",
           "shout": "",
           "squad": "",
           "customizations": {
@@ -249,28 +97,84 @@
           }
         },
         {
-          "id": "dba0e152-e54e-45b2-880c-c536d3c2c514",
+          "id": "73f27350-9a62-4571-8aee-313adbe7bfaf",
           "name": "elizabeth2",
-          "health": 100,
+          "health": 90,
           "body": [
             {
-              "x": 9,
-              "y": 8
+              "x": 4,
+              "y": 2
             },
             {
-              "x": 9,
-              "y": 7
+              "x": 4,
+              "y": 3
             },
             {
-              "x": 8,
-              "y": 7
+              "x": 5,
+              "y": 3
             },
             {
-              "x": 8,
+              "x": 5,
+              "y": 4
+            },
+            {
+              "x": 4,
+              "y": 4
+            },
+            {
+              "x": 4,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 4
+            },
+            {
+              "x": 1,
+              "y": 4
+            },
+            {
+              "x": 1,
+              "y": 5
+            },
+            {
+              "x": 2,
+              "y": 5
+            }
+          ],
+          "head": {
+            "x": 4,
+            "y": 2
+          },
+          "length": 12,
+          "latency": "77",
+          "shout": "elizabeth2",
+          "squad": "",
+          "customizations": {
+            "color": "#b579ff",
+            "head": "default",
+            "tail": "default"
+          }
+        },
+        {
+          "id": "ce1055c9-a46b-45c6-ad13-f19cdf042d8b",
+          "name": "hive-royale",
+          "health": 32,
+          "body": [
+            {
+              "x": 6,
               "y": 6
             },
             {
-              "x": 8,
+              "x": 6,
               "y": 5
             },
             {
@@ -278,40 +182,100 @@
               "y": 5
             },
             {
+              "x": 7,
+              "y": 4
+            },
+            {
+              "x": 8,
+              "y": 4
+            },
+            {
+              "x": 9,
+              "y": 4
+            },
+            {
+              "x": 9,
+              "y": 3
+            },
+            {
+              "x": 8,
+              "y": 3
+            },
+            {
+              "x": 7,
+              "y": 3
+            },
+            {
               "x": 6,
-              "y": 5
+              "y": 3
+            },
+            {
+              "x": 6,
+              "y": 2
+            }
+          ],
+          "head": {
+            "x": 6,
+            "y": 6
+          },
+          "length": 11,
+          "latency": "268",
+          "shout": "",
+          "squad": "",
+          "customizations": {
+            "color": "#3366ff",
+            "head": "smart-caterpillar",
+            "tail": "curled"
+          }
+        },
+        {
+          "id": "df526e7b-b094-4c27-91ca-e1a293c07ca0",
+          "name": "elizabeth3",
+          "health": 47,
+          "body": [
+            {
+              "x": 6,
+              "y": 8
+            },
+            {
+              "x": 7,
+              "y": 8
+            },
+            {
+              "x": 7,
+              "y": 7
+            },
+            {
+              "x": 6,
+              "y": 7
             },
             {
               "x": 5,
-              "y": 5
+              "y": 7
             },
             {
               "x": 4,
-              "y": 5
+              "y": 7
             },
             {
               "x": 4,
               "y": 6
             },
             {
-              "x": 4,
-              "y": 7
-            },
-            {
-              "x": 4,
-              "y": 7
+              "x": 5,
+              "y": 6
             }
           ],
           "head": {
-            "x": 9,
+            "x": 6,
             "y": 8
           },
-          "length": 12,
-          "latency": "94",
-          "shout": "elizabeth2",
+          "length": 8,
+          "latency": "48",
+          "shout": "elizabeth3",
           "squad": "",
           "customizations": {
-            "color": "#b579ff",
+            "color": "#ff9a63",
             "head": "default",
             "tail": "default"
           }
@@ -364,59 +328,67 @@
         },
         {
           "x": 1,
-          "y": 9
-        },
-        {
-          "x": 1,
-          "y": 10
+          "y": 0
         },
         {
           "x": 2,
-          "y": 9
-        },
-        {
-          "x": 2,
-          "y": 10
+          "y": 0
         },
         {
           "x": 3,
-          "y": 9
-        },
-        {
-          "x": 3,
-          "y": 10
+          "y": 0
         },
         {
           "x": 4,
-          "y": 9
-        },
-        {
-          "x": 4,
-          "y": 10
+          "y": 0
         },
         {
           "x": 5,
-          "y": 9
-        },
-        {
-          "x": 5,
-          "y": 10
+          "y": 0
         },
         {
           "x": 6,
-          "y": 9
-        },
-        {
-          "x": 6,
-          "y": 10
+          "y": 0
         },
         {
           "x": 7,
-          "y": 9
+          "y": 0
         },
         {
-          "x": 7,
-          "y": 10
+          "x": 8,
+          "y": 0
+        },
+        {
+          "x": 8,
+          "y": 1
+        },
+        {
+          "x": 8,
+          "y": 2
+        },
+        {
+          "x": 8,
+          "y": 3
+        },
+        {
+          "x": 8,
+          "y": 4
+        },
+        {
+          "x": 8,
+          "y": 5
+        },
+        {
+          "x": 8,
+          "y": 6
+        },
+        {
+          "x": 8,
+          "y": 7
+        },
+        {
+          "x": 8,
+          "y": 8
         },
         {
           "x": 8,
@@ -517,61 +489,45 @@
       ]
     },
     "you": {
-      "id": "b87db37d-687c-49eb-83e9-bd696a861c89",
+      "id": "570eb77c-eb1c-4d26-aaab-58c404966991",
       "name": "Python Python",
-      "health": 39,
+      "health": 100,
       "body": [
         {
-          "x": 9,
-          "y": 4
-        },
-        {
-          "x": 10,
-          "y": 4
-        },
-        {
-          "x": 10,
+          "x": 1,
           "y": 3
         },
         {
-          "x": 9,
-          "y": 3
+          "x": 1,
+          "y": 2
         },
         {
-          "x": 8,
-          "y": 3
+          "x": 1,
+          "y": 1
         },
         {
-          "x": 7,
-          "y": 3
+          "x": 2,
+          "y": 1
         },
         {
-          "x": 6,
-          "y": 3
-        },
-        {
-          "x": 5,
-          "y": 3
-        },
-        {
-          "x": 5,
-          "y": 4
-        },
-        {
-          "x": 4,
-          "y": 4
+          "x": 2,
+          "y": 0
         },
         {
           "x": 3,
-          "y": 4
+          "y": 0
+        },
+        {
+          "x": 3,
+          "y": 1
         }
       ],
       "head": {
-        "x": 9,
-        "y": 4
+        "x": 1,
+        "y": 3
       },
-      "length": 11,
-      "latency": "49",
+      "length": 7,
+      "latency": "35",
       "shout": "",
       "squad": "",
       "customizations": {
