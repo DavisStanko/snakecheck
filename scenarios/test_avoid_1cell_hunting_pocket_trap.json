@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_1_cell_hunting_pocket_trap",
   "mode": "standard",
-  "note": "Verify that in multiplayer (num_opps >= 2), stepping into a 1-cell dead-end pocket trap to hunt a smaller snake is rejected in favor of open board space.",
+  "note": "Up is the smaller snake's body and down is your own neck. Left steps toward its head into a one-cell pocket walled by your own body. Right takes the open board.",
   "expect": {
     "type": "exact",
     "move": "right"
