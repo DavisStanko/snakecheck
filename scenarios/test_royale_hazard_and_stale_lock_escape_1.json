@@ -1,7 +1,7 @@
 {
   "name": "test_royale_hazard_and_stale_lock_escape_1",
   "mode": "royale",
-  "note": "Up and down are blocked by bodies. Right is a two-cell notch that ends at a longer snake's head. Left pays one hazard step and keeps the border column. If Opponent 1 goes left, it can force a draw, but it cannot win.",
+  "note": "Up and down are blocked by bodies. Right is a two-cell notch that ends at a longer snake's head. Left pays one hazard step and keeps the border column. If Opponent 1 goes left, it forces a head-on guess you can only lose or draw.",
   "expect": {
     "type": "exact",
     "move": "left"
