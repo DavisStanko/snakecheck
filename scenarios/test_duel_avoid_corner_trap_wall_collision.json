@@ -1,7 +1,7 @@
 {
   "name": "test_duel_avoid_corner_trap_wall_collision",
   "mode": "duel",
-  "note": "Duel: Head at (9, 10), up hits top wall (9, 11), must choose left towards open board.",
+  "note": "Head at (9, 10), up hits top wall (9, 11), must choose left towards open board.",
   "expect": {
     "type": "exact",
     "move": "left"

@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_contested_tail_pocket_3",
   "mode": "standard",
-  "note": "In 4P multiplayer, avoid contested vacating-tail 3-cell pocket right, choose open board up.",
+  "note": "Avoid contested vacating-tail 3-cell pocket right, choose open board up.",
   "expect": {
     "type": "exact",
     "move": "up"
