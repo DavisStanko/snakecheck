@@ -1,14 +1,14 @@
 {
   "name": "test_constrictor_avoid_wall_pocket_trap_suicide",
   "mode": "constrictor",
-  "note": "Head at (10, 6), moving up enters 3-cell dead-end pocket capped by body at (10, 9), must choose down into 25+ open cells.",
+  "note": "Moving up enters 3-cell dead-end pocket capped by body, must choose down into 25+ open cells.",
   "expect": {
     "type": "exact",
     "move": "down"
   },
   "payload": {
     "game": {
-      "id": "test_constrictor_turn_10_avoid_wall_pocket_trap_suicide",
+      "id": "ee939a92-6878-46e9-8525-857e6acf850e",
       "ruleset": {
         "name": "constrictor",
         "settings": {

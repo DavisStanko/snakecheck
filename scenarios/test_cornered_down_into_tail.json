@@ -1,14 +1,14 @@
 {
   "name": "test_cornered_down_into_tail",
   "mode": "standard",
-  "note": "Head at (0, 5), up enters enclosed 15-cell corridor with opponent at entrance, must move down following receding tail.",
+  "note": "Up enters enclosed 15-cell corridor with opponent at entrance, must move down following receding tail.",
   "expect": {
     "type": "exact",
     "move": "down"
   },
   "payload": {
     "game": {
-      "id": "test_multiplayer_turn_321_cornered_down_into_tail",
+      "id": "2beb0c15-3bd9-4a3f-a4f3-f64594733f4b",
       "ruleset": {
         "name": "standard",
         "settings": {

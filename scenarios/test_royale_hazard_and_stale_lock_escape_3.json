@@ -1,14 +1,14 @@
 {
   "name": "test_royale_hazard_and_stale_lock_escape_3",
   "mode": "royale",
-  "note": "Down eats the food at (10, 0), crosses the hazard cells along the bottom, and escapes up through your own vacating tail into the open board. Up pays a hazard step with no food and dies in two moves.",
+  "note": "Down eats the food in the corner, crosses the hazard cells along the bottom, and escapes up through your own vacating tail into the open board. Up pays a hazard step with no food and dies in two moves.",
   "expect": {
     "type": "exact",
     "move": "down"
   },
   "payload": {
     "game": {
-      "id": "test_royale_hazard_and_stale_lock_escape__85a004bb-8949-4763-a5b9-490da2294ab5",
+      "id": "654a34f5-b285-4d49-af2a-73d3eb03bea2",
       "ruleset": {
         "name": "standard",
         "version": "v1.0.0",

@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_wall_down",
   "mode": "standard",
-  "note": "Head at (3, 0), down leads to out-of-bounds wall death, must choose left or right.",
+  "note": "Down leads to out-of-bounds wall death, must choose left or right.",
   "expect": {
     "type": "one_of",
     "moves": [
@@ -11,7 +11,7 @@
   },
   "payload": {
     "game": {
-      "id": "test_multiplayer_turn_119_avoid_wall_down",
+      "id": "97276e57-368a-4ffa-b5cf-63b61eea9ebb",
       "ruleset": {
         "name": "standard",
         "settings": {

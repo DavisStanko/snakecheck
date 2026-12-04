@@ -1,0 +1,124 @@
+# snakecheck: scenario format checks.
+# Copyright (C) 2026 Davis Stanko (https://davisstanko.com)
+# License: GPL-3.0-only (see LICENSE.md).
+"""Format invariants for the scenario files in scenarios/.
+
+Each test checks one rule over every fixture, so a failure names the rule
+and the fixtures that break it. Run from the repo root:
+
+    python -m unittest discover -s tests
+"""
+
+import glob
+import json
+import os
+import re
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SCENARIO_DIR = os.path.join(ROOT, "scenarios")
+COORDINATE = re.compile(r"\(\s*\d+\s*,\s*\d+\s*\)")
+
+
+def load_scenarios():
+    scenarios = []
+    for path in sorted(glob.glob(os.path.join(SCENARIO_DIR, "*.json"))):
+        with open(path, encoding="utf-8") as handle:
+            scenarios.append((path, json.load(handle)))
+    return scenarios
+
+
+SCENARIOS = load_scenarios()
+
+
+def all_snakes(scenario):
+    payload = scenario["payload"]
+    yield "you", payload["you"]
+    for snake in payload["board"]["snakes"]:
+        yield snake["id"], snake
+
+
+class TestScenarios(unittest.TestCase):
+    def test_filename_matches_name(self):
+        bad = [
+            f"{os.path.basename(path)} vs {scenario['name']}"
+            for path, scenario in SCENARIOS
+            if os.path.splitext(os.path.basename(path))[0] != scenario["name"]
+        ]
+        self.assertEqual(bad, [], "filename does not match the name field")
+
+    def test_body_shape(self):
+        bad = []
+        for _, scenario in SCENARIOS:
+            for label, snake in all_snakes(scenario):
+                body = [(point["x"], point["y"]) for point in snake["body"]]
+                if snake["head"] != snake["body"][0]:
+                    bad.append(f"{scenario['name']}: {label} head is not body[0]")
+                if snake["length"] != len(body):
+                    bad.append(f"{scenario['name']}: {label} length != body length")
+                for index, (a, b) in enumerate(zip(body, body[1:])):
+                    step = abs(a[0] - b[0]) + abs(a[1] - b[1])
+                    last = index == len(body) - 2
+                    if step != 1 and not (last and step == 0):
+                        bad.append(
+                            f"{scenario['name']}: {label} body step {index} "
+                            f"moves {step} cells"
+                        )
+        self.assertEqual(bad, [], "snake bodies must be contiguous")
+
+    def test_notes_have_no_coordinates(self):
+        bad = [
+            scenario["name"]
+            for _, scenario in SCENARIOS
+            if COORDINATE.search(scenario.get("note", ""))
+        ]
+        self.assertEqual(bad, [], "notes must not use board coordinates")
+
+    def test_hazards_are_royale(self):
+        bad = []
+        for _, scenario in SCENARIOS:
+            payload = scenario["payload"]
+            if not payload["board"].get("hazards"):
+                continue
+            game = payload["game"]
+            if scenario.get("mode") != "royale":
+                bad.append(f"{scenario['name']}: mode is not royale")
+            if game.get("map") != "royale":
+                bad.append(f"{scenario['name']}: game map is not royale")
+            if game["ruleset"]["name"] != "standard":
+                bad.append(f"{scenario['name']}: ruleset is not standard")
+        self.assertEqual(bad, [], "fixtures with hazards are royale")
+
+    def test_game_id_length(self):
+        bad = [
+            f"{scenario['name']}: {len(scenario['payload']['game']['id'])} chars"
+            for _, scenario in SCENARIOS
+            if len(scenario["payload"]["game"]["id"]) > 36
+        ]
+        self.assertEqual(bad, [], "game ids must fit a real game's 36-char UUID")
+
+    def test_you_matches_board(self):
+        bad = []
+        for _, scenario in SCENARIOS:
+            payload = scenario["payload"]
+            you = payload["you"]
+            board_you = next(
+                s for s in payload["board"]["snakes"] if s["id"] == you["id"]
+            )
+            for field in ("body", "health", "length", "head"):
+                if board_you[field] != you[field]:
+                    bad.append(f"{scenario['name']}: you.{field} differs from board")
+        self.assertEqual(bad, [], "you must match the board's copy of the snake")
+
+    def test_boards_have_opponents(self):
+        bad = [
+            scenario["name"]
+            for _, scenario in SCENARIOS
+            if len(scenario["payload"]["board"]["snakes"]) < 2
+            and scenario["payload"]["game"]["ruleset"]["name"] != "solo"
+        ]
+        self.assertEqual(bad, [], "boards need at least two snakes")
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,14 +1,14 @@
 {
   "name": "test_prefer_survival_chance_over_certain_death",
   "mode": "standard",
-  "note": "Left walks into a guaranteed 2-turn self-trap: (1,10) then (0,10), with no legal exit. Right (3,10) is fatal only if the larger opponent moves up into the head-to-head; if it moves down, we survive. Take the survival chance over certain death.",
+  "note": "Left walks into a guaranteed self-trap: one more step left, then the corner, with no legal exit. Right is fatal only if the larger opponent moves up into the head-to-head; if it moves down, we survive. Take the survival chance over certain death.",
   "expect": {
     "type": "exact",
     "move": "right"
   },
   "payload": {
     "game": {
-      "id": "test_prefer_survival_chance_over_certain_death",
+      "id": "f74e819f-8dcd-4299-8cdd-0b1759ceb286",
       "ruleset": {
         "name": "standard",
         "settings": {

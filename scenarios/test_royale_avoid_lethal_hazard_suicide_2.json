@@ -1,6 +1,6 @@
 {
   "name": "test_royale_avoid_lethal_hazard_suicide_2",
-  "mode": "standard",
+  "mode": "royale",
   "note": "At 9 health, the hazard above costs more than you have: stepping into it is guaranteed death. Take the non-hazard down, just in case opponent makes a mistake.",
   "expect": {
     "type": "exact",
@@ -8,7 +8,7 @@
   },
   "payload": {
     "game": {
-      "id": "test_standard_turn_98_avoid_lethal_hazard_suicide_1a1a9c91",
+      "id": "50bbd5e4-4603-4003-b566-2ce928170286",
       "ruleset": {
         "name": "standard",
         "version": "v1.0.0",

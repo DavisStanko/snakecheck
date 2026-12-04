@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_wall_up",
-  "mode": "standard",
-  "note": "Head at (7, 10), up leads to out-of-bounds wall death, must choose left or right.",
+  "mode": "royale",
+  "note": "Up leads to out-of-bounds wall death, must choose left or right.",
   "expect": {
     "type": "one_of",
     "moves": [
@@ -11,13 +11,14 @@
   },
   "payload": {
     "game": {
-      "id": "test_multiplayer_turn_85_avoid_wall_up",
+      "id": "bdd62577-e661-4728-82b8-465310ca2b23",
       "ruleset": {
         "name": "standard",
         "settings": {
           "hazardDamagePerTurn": 14
         }
-      }
+      },
+      "map": "royale"
     },
     "board": {
       "width": 11,

@@ -1,14 +1,14 @@
 {
   "name": "test_duel_avoid_dead_end_pocket_suicide",
   "mode": "duel",
-  "note": "Head at (8, 0), moving right enters 6-cell dead-end corridor capped by body at (10, 4), must choose left.",
+  "note": "Moving right enters 6-cell dead-end corridor capped by body, must choose left.",
   "expect": {
     "type": "exact",
     "move": "left"
   },
   "payload": {
     "game": {
-      "id": "test_duel_turn_208_avoid_dead_end_pocket_suicide",
+      "id": "2b2c0b90-3f3b-4129-af41-5c60fa180467",
       "ruleset": {
         "name": "standard",
         "settings": {

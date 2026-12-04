@@ -8,13 +8,14 @@
   },
   "payload": {
     "game": {
-      "id": "test_royale_danger_zone_low_health_must_seek_food",
+      "id": "1e6db982-fb22-4a27-8f41-a487393575c1",
       "ruleset": {
-        "name": "royale",
+        "name": "standard",
         "settings": {
           "hazardDamagePerTurn": 14
         }
-      }
+      },
+      "map": "royale"
     },
     "board": {
       "width": 11,

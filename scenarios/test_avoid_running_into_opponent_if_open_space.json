@@ -8,7 +8,7 @@
   },
   "payload": {
     "game": {
-      "id": "test_avoid_running_into_opponent_if_open_space",
+      "id": "61f07d04-15cd-443c-9c0f-00b345f6bed2",
       "ruleset": {
         "name": "standard",
         "settings": {

@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_wall_left",
-  "mode": "standard",
-  "note": "Head at (0, 3), left leads to out-of-bounds wall death, must choose up or down.",
+  "mode": "royale",
+  "note": "Left leads to out-of-bounds wall death, must choose up or down.",
   "expect": {
     "type": "one_of",
     "moves": [
@@ -11,13 +11,14 @@
   },
   "payload": {
     "game": {
-      "id": "test_multiplayer_turn_29_avoid_wall_left",
+      "id": "b15f735b-7be1-4fe3-aa86-40614684354d",
       "ruleset": {
         "name": "standard",
         "settings": {
           "hazardDamagePerTurn": 14
         }
-      }
+      },
+      "map": "royale"
     },
     "board": {
       "width": 11,

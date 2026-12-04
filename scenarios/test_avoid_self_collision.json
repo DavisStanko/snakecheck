@@ -1,6 +1,6 @@
 {
   "name": "test_avoid_self_collision",
-  "mode": "standard",
+  "mode": "royale",
   "note": "The neck and own body block down and left; up is the only safe escape.",
   "expect": {
     "type": "exact",
@@ -14,7 +14,8 @@
         "settings": {
           "hazardDamagePerTurn": 14
         }
-      }
+      },
+      "map": "royale"
     },
     "board": {
       "width": 11,

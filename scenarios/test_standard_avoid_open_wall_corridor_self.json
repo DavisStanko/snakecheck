@@ -8,7 +8,7 @@
   },
   "payload": {
     "game": {
-      "id": "test_standard_turn_278_avoid_open_wall_corridor_self",
+      "id": "b14cffb5-54c1-4a56-a690-6e820062ad8a",
       "ruleset": {
         "name": "standard",
         "version": "v1.0.0",
@@ -403,13 +403,17 @@
         {
           "x": 4,
           "y": 3
+        },
+        {
+          "x": 4,
+          "y": 4
         }
       ],
       "head": {
         "x": 10,
         "y": 6
       },
-      "length": 32,
+      "length": 33,
       "latency": "40",
       "shout": "",
       "squad": "",

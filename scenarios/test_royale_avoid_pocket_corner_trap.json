@@ -1,14 +1,14 @@
 {
   "name": "test_royale_avoid_pocket_corner_trap",
-  "mode": "standard",
-  "note": "Avoid fatal 2-cell pocket dead end left into (9, 3), choose open board escape up into (10, 4).",
+  "mode": "royale",
+  "note": "Avoid fatal 2-cell pocket dead end left, choose open board escape up.",
   "expect": {
     "type": "exact",
     "move": "up"
   },
   "payload": {
     "game": {
-      "id": "test_standard_turn_77_avoid_pocket_corner_trap_c4aa0faa",
+      "id": "e056739a-0177-4e3e-a03b-5b652c348526",
       "ruleset": {
         "name": "standard",
         "version": "v1.0.0",
