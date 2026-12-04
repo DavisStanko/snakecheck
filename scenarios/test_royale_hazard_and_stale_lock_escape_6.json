@@ -1,7 +1,7 @@
 {
   "name": "test_royale_hazard_and_stale_lock_escape_6",
   "mode": "royale",
-  "note": "Near-death hazard penalty ordering and severe stale-lock override.",
+  "note": "Up is your own body. Right enters the crowded top of the board, boxed in by three opponents' bodies. Down pays hazard steps down the edge and reaches the open bottom rows.",
   "expect": {
     "type": "exact",
     "move": "down"

@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_phantom_royale_sauce_suicide",
   "mode": "royale",
-  "note": "Standard games must not treat royale settings with shrinkEveryNTurns=0 as active royale sauce.",
+  "note": "Left is blocked by a body, and every other step risks a head-on with a longer snake. Right is the only cell just one longer head can reach.",
   "expect": {
     "type": "exact",
     "move": "right"

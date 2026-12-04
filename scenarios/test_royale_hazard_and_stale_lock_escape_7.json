@@ -1,7 +1,7 @@
 {
   "name": "test_royale_hazard_and_stale_lock_escape_7",
   "mode": "royale",
-  "note": "Near-death hazard penalty ordering and severe stale-lock override.",
+  "note": "Up is a body and down is the wall. Left and right reach the same open board, but right crosses a hazard cell, and at 19 health that is most of what is left.",
   "expect": {
     "type": "exact",
     "move": "left"
