@@ -198,7 +198,7 @@
         },
         {
           "id": "8ffe9719-1ed4-46c1-9ddf-77bcd5ab149b",
-          "name": "yourkrash snake",
+          "name": "Opponent 1",
           "health": 74,
           "body": [
             {
@@ -343,7 +343,7 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#4f9d69",
+            "color": "#ef4444",
             "head": "default",
             "tail": "default"
           }

@@ -41,7 +41,7 @@
       "snakes": [
         {
           "id": "8447707d-f3f1-4bf2-85f0-68b66f1cca0e",
-          "name": "Geriatric Jagwire",
+          "name": "Opponent 1",
           "health": 100,
           "body": [
             {
@@ -98,9 +98,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#ffe58f",
-            "head": "glasses",
-            "tail": "freckled"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
@@ -169,7 +169,7 @@
         },
         {
           "id": "d18ec794-5c75-41aa-a562-35cf5e6473b4",
-          "name": "Slytherin",
+          "name": "Opponent 2",
           "health": 100,
           "body": [
             {
@@ -226,14 +226,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#186414",
-            "head": "scarf",
-            "tail": "rbc-necktie"
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "758ea801-2f04-4a55-998b-9b82e82ba4fc",
-          "name": "\ud83d\udc2d Muad'Dib",
+          "name": "Opponent 3",
           "health": 100,
           "body": [
             {
@@ -290,9 +290,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#61311b",
-            "head": "ferret",
-            "tail": "ferret"
+            "color": "#06b6d4",
+            "head": "default",
+            "tail": "default"
           }
         }
       ],

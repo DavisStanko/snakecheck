@@ -194,7 +194,7 @@
         },
         {
           "id": "bac07bba-ea58-4188-a9d1-ae9cb2ebfa90",
-          "name": "elizabeth1",
+          "name": "Opponent 1",
           "health": 94,
           "body": [
             {
@@ -259,7 +259,7 @@
           "shout": "Senate Serpent",
           "squad": "",
           "customizations": {
-            "color": "#45d6b0",
+            "color": "#ef4444",
             "head": "default",
             "tail": "default"
           }

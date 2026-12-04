@@ -234,7 +234,7 @@
         },
         {
           "id": "6e0bda22-6841-4bf9-b2d2-b68c5c893df2",
-          "name": "Taiga Fang",
+          "name": "Opponent 1",
           "health": 75,
           "body": [
             {
@@ -415,7 +415,7 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#5146c9",
+            "color": "#ef4444",
             "head": "default",
             "tail": "default"
           }

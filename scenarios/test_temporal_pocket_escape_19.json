@@ -58,7 +58,7 @@
       "snakes": [
         {
           "id": "b179fc19-6798-4084-b501-baa9b6f6220f",
-          "name": "Single Orange Braincell",
+          "name": "Opponent 1",
           "health": 97,
           "body": [
             {
@@ -207,9 +207,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#f5b727",
-            "head": "cat",
-            "tail": "tiger-tail"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {

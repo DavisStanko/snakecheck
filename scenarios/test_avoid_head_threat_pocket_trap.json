@@ -46,7 +46,7 @@
       "snakes": [
         {
           "id": "29ed85be-f370-43fa-8a2e-5dd1373b6924",
-          "name": "\ud83d\udc41\ufe0f Kwisatz Haderach",
+          "name": "Opponent 1",
           "health": 92,
           "body": [
             {
@@ -111,9 +111,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#0f9fd4",
-            "head": "all-seeing",
-            "tail": "wave"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
@@ -182,7 +182,7 @@
         },
         {
           "id": "8ea67083-0ecf-422a-9b02-dd9dd750354e",
-          "name": "Sandworm",
+          "name": "Opponent 2",
           "health": 88,
           "body": [
             {
@@ -235,14 +235,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#bba98b",
-            "head": "sand-worm",
-            "tail": "round-bum"
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "f3ceaeb9-03a8-49d9-9ce4-1542983079b9",
-          "name": "UwuTek",
+          "name": "Opponent 3",
           "health": 80,
           "body": [
             {
@@ -303,7 +303,7 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#1f6feb",
+            "color": "#06b6d4",
             "head": "default",
             "tail": "default"
           }

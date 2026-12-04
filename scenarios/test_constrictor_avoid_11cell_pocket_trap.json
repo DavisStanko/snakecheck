@@ -41,7 +41,7 @@
       "snakes": [
         {
           "id": "02fe13ff-f0ec-420a-9aef-c6ed09993572",
-          "name": "Sea Coil",
+          "name": "Opponent 1",
           "health": 100,
           "body": [
             {
@@ -102,9 +102,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#ff9f0a",
+            "color": "#ef4444",
             "head": "default",
-            "tail": "fat-rattle"
+            "tail": "default"
           }
         },
         {
@@ -177,7 +177,7 @@
         },
         {
           "id": "6419d283-3a56-4781-a519-f163e2efd454",
-          "name": "hive-constrictor",
+          "name": "Opponent 2",
           "health": 100,
           "body": [
             {
@@ -238,14 +238,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#ad1f58",
-            "head": "smart-caterpillar",
-            "tail": "curled"
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "72f883f8-6ba4-43d5-ab82-9d4440d37f70",
-          "name": "\ud83d\udc2d Muad'Dib",
+          "name": "Opponent 3",
           "health": 100,
           "body": [
             {
@@ -306,9 +306,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#61311b",
-            "head": "ferret",
-            "tail": "ferret"
+            "color": "#06b6d4",
+            "head": "default",
+            "tail": "default"
           }
         }
       ],

@@ -46,7 +46,7 @@
       "snakes": [
         {
           "id": "1a10be0b-7f8a-4937-a7b1-0dc58be65103",
-          "name": "elizabeth1",
+          "name": "Opponent 1",
           "health": 100,
           "body": [
             {
@@ -103,14 +103,14 @@
           "shout": "Senate Serpent",
           "squad": "",
           "customizations": {
-            "color": "#45d6b0",
+            "color": "#ef4444",
             "head": "default",
             "tail": "default"
           }
         },
         {
           "id": "6822a1fa-5bd2-4d00-b789-0614701d27c4",
-          "name": "ActionHero",
+          "name": "Opponent 2",
           "health": 47,
           "body": [
             {
@@ -155,9 +155,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#03fcf4",
-            "head": "pixel",
-            "tail": "pixel"
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
@@ -214,7 +214,7 @@
         },
         {
           "id": "eb6e7080-873a-490d-928c-6f85978fc3f8",
-          "name": "Baikal Coil",
+          "name": "Opponent 3",
           "health": 59,
           "body": [
             {
@@ -263,7 +263,7 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#5146c9",
+            "color": "#06b6d4",
             "head": "default",
             "tail": "default"
           }

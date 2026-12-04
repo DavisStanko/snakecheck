@@ -50,7 +50,7 @@
         },
         {
           "id": "opp_0",
-          "name": "Opponent 0",
+          "name": "Opponent 1",
           "health": 100,
           "body": [
             {
@@ -68,14 +68,14 @@
           },
           "length": 2,
           "customizations": {
-            "color": "#e74c3c",
-            "head": "dragon",
-            "tail": "dragon"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "opp_1",
-          "name": "Opponent 1",
+          "name": "Opponent 2",
           "health": 100,
           "body": [
             {
@@ -145,14 +145,14 @@
           },
           "length": 15,
           "customizations": {
-            "color": "#ff9f0a",
-            "head": "scarf",
-            "tail": "wave"
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "opp_2",
-          "name": "Opponent 2",
+          "name": "Opponent 3",
           "health": 100,
           "body": [
             {
@@ -178,9 +178,9 @@
           },
           "length": 4,
           "customizations": {
-            "color": "#22c55e",
-            "head": "all-seeing",
-            "tail": "tiger-tail"
+            "color": "#06b6d4",
+            "head": "default",
+            "tail": "default"
           }
         }
       ],

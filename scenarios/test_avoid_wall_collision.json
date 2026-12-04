@@ -109,7 +109,7 @@
         },
         {
           "id": "opp_0",
-          "name": "Opponent 0",
+          "name": "Opponent 1",
           "health": 97,
           "body": [
             {
@@ -141,11 +141,16 @@
             "x": 6,
             "y": 3
           },
-          "length": 6
+          "length": 6,
+          "customizations": {
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
+          }
         },
         {
           "id": "opp_1",
-          "name": "Opponent 1",
+          "name": "Opponent 2",
           "health": 91,
           "body": [
             {
@@ -177,11 +182,16 @@
             "x": 2,
             "y": 3
           },
-          "length": 6
+          "length": 6,
+          "customizations": {
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
+          }
         },
         {
           "id": "opp_2",
-          "name": "Opponent 2",
+          "name": "Opponent 3",
           "health": 83,
           "body": [
             {
@@ -209,7 +219,12 @@
             "x": 6,
             "y": 7
           },
-          "length": 5
+          "length": 5,
+          "customizations": {
+            "color": "#06b6d4",
+            "head": "default",
+            "tail": "default"
+          }
         }
       ]
     },

@@ -94,7 +94,7 @@
         },
         {
           "id": "3dd3a038-fd57-477c-afe6-ae459cab8302",
-          "name": "Slytherin",
+          "name": "Opponent 1",
           "health": 92,
           "body": [
             {
@@ -147,14 +147,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#186414",
-            "head": "scarf",
-            "tail": "rbc-necktie"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "5bd52222-a4a9-4935-9452-f5affd5789f0",
-          "name": "elizabeth3",
+          "name": "Opponent 2",
           "health": 72,
           "body": [
             {
@@ -199,14 +199,14 @@
           "shout": "elizabeth3",
           "squad": "",
           "customizations": {
-            "color": "#ff9a63",
+            "color": "#f59e0b",
             "head": "default",
             "tail": "default"
           }
         },
         {
           "id": "783213e4-1738-4d96-b6a8-a73c69534145",
-          "name": "elizabeth4",
+          "name": "Opponent 3",
           "health": 79,
           "body": [
             {
@@ -259,7 +259,7 @@
           "shout": "elizabeth4",
           "squad": "",
           "customizations": {
-            "color": "#82dbc5",
+            "color": "#06b6d4",
             "head": "default",
             "tail": "default"
           }

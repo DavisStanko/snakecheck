@@ -62,7 +62,7 @@
       "snakes": [
         {
           "id": "2d9dffcc-8e35-4233-8057-b8b929481375",
-          "name": "Triton Teal",
+          "name": "Opponent 1",
           "health": 96,
           "body": [
             {
@@ -223,9 +223,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#008080",
-            "head": "evil",
-            "tail": "bolt"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {

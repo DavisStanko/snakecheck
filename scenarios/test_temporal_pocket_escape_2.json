@@ -214,7 +214,7 @@
         },
         {
           "id": "93383d48-389f-44b8-9e27-e046ae71601b",
-          "name": "DenoM Jedi",
+          "name": "Opponent 1",
           "health": 84,
           "body": [
             {
@@ -295,7 +295,7 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#ffffff",
+            "color": "#ef4444",
             "head": "default",
             "tail": "default"
           }

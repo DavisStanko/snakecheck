@@ -50,7 +50,7 @@
       "snakes": [
         {
           "id": "407a1d66-e9a1-42f0-9dc3-d26720722a10",
-          "name": "journeyman",
+          "name": "Opponent 1",
           "health": 74,
           "body": [
             {
@@ -179,7 +179,7 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#6e83c2",
+            "color": "#ef4444",
             "head": "default",
             "tail": "default"
           }

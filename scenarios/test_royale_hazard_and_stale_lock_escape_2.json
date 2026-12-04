@@ -102,7 +102,7 @@
         },
         {
           "id": "6b752eb8-7689-4553-a941-0a4c496519d8",
-          "name": "Cache Me Outside",
+          "name": "Opponent 1",
           "health": 33,
           "body": [
             {
@@ -151,14 +151,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#e8590c",
+            "color": "#ef4444",
             "head": "default",
             "tail": "default"
           }
         },
         {
           "id": "75559a49-5ee5-4f78-bd32-cab59864ab8d",
-          "name": "elizabeth3",
+          "name": "Opponent 2",
           "health": 92,
           "body": [
             {
@@ -207,14 +207,14 @@
           "shout": "elizabeth3",
           "squad": "",
           "customizations": {
-            "color": "#ff9a63",
+            "color": "#f59e0b",
             "head": "default",
             "tail": "default"
           }
         },
         {
           "id": "80d9deaa-8703-4040-bf31-80c52c2dafe6",
-          "name": "elizabeth4",
+          "name": "Opponent 3",
           "health": 48,
           "body": [
             {
@@ -255,7 +255,7 @@
           "shout": "elizabeth4",
           "squad": "",
           "customizations": {
-            "color": "#82dbc5",
+            "color": "#06b6d4",
             "head": "default",
             "tail": "default"
           }

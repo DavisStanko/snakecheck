@@ -50,7 +50,7 @@
       "snakes": [
         {
           "id": "90118ea7-b581-429f-8bdd-fa410c3594ee",
-          "name": "ZeroEntropy v4.1",
+          "name": "Opponent 1",
           "health": 98,
           "body": [
             {
@@ -119,14 +119,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#4169e1",
-            "head": "evil",
-            "tail": "skinny"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "9b4ac47e-4085-4a14-ab54-b292dd1f6e8c",
-          "name": "Kakemonsteret-v2",
+          "name": "Opponent 2",
           "health": 72,
           "body": [
             {
@@ -187,14 +187,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#9400d3",
+            "color": "#f59e0b",
             "head": "default",
             "tail": "default"
           }
         },
         {
           "id": "c9bd2ab2-ceb5-4e5f-96f2-ee2e7f19aeb4",
-          "name": "ZeroEntropy v4",
+          "name": "Opponent 3",
           "health": 70,
           "body": [
             {
@@ -235,9 +235,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#4169e1",
-            "head": "evil",
-            "tail": "skinny"
+            "color": "#06b6d4",
+            "head": "default",
+            "tail": "default"
           }
         },
         {

@@ -102,7 +102,7 @@
         },
         {
           "id": "2f78b232-31d9-446f-9492-faa91cfb25b7",
-          "name": "Ferret Frenzy Pythonizer",
+          "name": "Opponent 1",
           "health": 97,
           "body": [
             {
@@ -143,14 +143,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#00ff00",
-            "head": "ferret",
-            "tail": "swirl"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "429b8df6-ccd0-4676-9a95-98ece30defe1",
-          "name": "Fairy Rust",
+          "name": "Opponent 2",
           "health": 92,
           "body": [
             {
@@ -223,14 +223,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#bb77cc",
-            "head": "fang",
-            "tail": "hook"
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "d8f7cd60-08df-449e-aa07-d6a6f184dea9",
-          "name": "Sea Surge",
+          "name": "Opponent 3",
           "health": 90,
           "body": [
             {
@@ -287,7 +287,7 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#30d158",
+            "color": "#06b6d4",
             "head": "default",
             "tail": "default"
           }

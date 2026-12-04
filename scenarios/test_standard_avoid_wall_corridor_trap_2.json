@@ -46,7 +46,7 @@
       "snakes": [
         {
           "id": "db731dfc-cbac-47ca-8bce-804e41d9cd82",
-          "name": "Rusty the Hungry Sneke",
+          "name": "Opponent 1",
           "health": 94,
           "body": [
             {
@@ -83,9 +83,9 @@
           "shout": "left,down,right",
           "squad": "",
           "customizations": {
-            "color": "#00aa33",
+            "color": "#ef4444",
             "head": "default",
-            "tail": "round-bum"
+            "tail": "default"
           }
         },
         {
@@ -130,7 +130,7 @@
         },
         {
           "id": "efd9e8b3-08c4-4af8-bc71-20cd53399a3e",
-          "name": "Snakes on a Control Plane",
+          "name": "Opponent 2",
           "health": 86,
           "body": [
             {
@@ -159,14 +159,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#fff200",
-            "head": "sand-worm",
-            "tail": "replit-notmark"
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "ec156b30-09d8-427a-bbf4-686c3c5998f8",
-          "name": "Anger Issued",
+          "name": "Opponent 3",
           "health": 100,
           "body": [
             {
@@ -199,9 +199,9 @@
           "shout": "why would you need an A* for a 1D array? To find shortest path from X to Y, just do array.join``.match(/X.*?Y/)",
           "squad": "",
           "customizations": {
-            "color": "#393939",
+            "color": "#06b6d4",
             "head": "default",
-            "tail": "block-bum"
+            "tail": "default"
           }
         }
       ],

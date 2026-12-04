@@ -84,7 +84,7 @@
         },
         {
           "id": "opp_0",
-          "name": "Opponent 0",
+          "name": "Opponent 1",
           "health": 100,
           "body": [
             {
@@ -116,11 +116,16 @@
             "x": 2,
             "y": 1
           },
-          "length": 6
+          "length": 6,
+          "customizations": {
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
+          }
         },
         {
           "id": "opp_1",
-          "name": "Opponent 1",
+          "name": "Opponent 2",
           "health": 100,
           "body": [
             {
@@ -168,7 +173,12 @@
             "x": 8,
             "y": 3
           },
-          "length": 10
+          "length": 10,
+          "customizations": {
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
+          }
         }
       ]
     },

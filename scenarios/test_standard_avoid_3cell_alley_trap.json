@@ -50,7 +50,7 @@
       "snakes": [
         {
           "id": "abe4e4b3-acde-4fbb-b2fa-31fdfd2f7a88",
-          "name": "ZeroEntropy v5",
+          "name": "Opponent 1",
           "health": 93,
           "body": [
             {
@@ -91,9 +91,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#4169e1",
-            "head": "evil",
-            "tail": "skinny"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {

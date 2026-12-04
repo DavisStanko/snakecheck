@@ -66,7 +66,7 @@
       "snakes": [
         {
           "id": "11135bf9-a00a-4c67-947d-3665ec1bf52e",
-          "name": "SmartyRat",
+          "name": "Opponent 1",
           "health": 100,
           "body": [
             {
@@ -175,9 +175,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#3d2c00",
-            "head": "ferret",
-            "tail": "flytrap"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
