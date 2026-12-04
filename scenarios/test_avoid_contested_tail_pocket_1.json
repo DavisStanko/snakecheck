@@ -1,5 +1,5 @@
 {
-  "name": "test_avoid_contested_tail_pocket_3",
+  "name": "test_avoid_contested_tail_pocket_1",
   "mode": "standard",
   "note": "Avoid contested vacating-tail 3-cell pocket right, choose open board up.",
   "expect": {

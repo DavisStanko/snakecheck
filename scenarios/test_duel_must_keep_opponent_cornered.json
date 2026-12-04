@@ -34,7 +34,7 @@
         {
           "id": "player_id",
           "name": "Player Snake",
-          "health": 99,
+          "health": 6,
           "body": [
             {
               "x": 9,
@@ -140,7 +140,7 @@
     "you": {
       "id": "player_id",
       "name": "Player Snake",
-      "health": 99,
+      "health": 6,
       "body": [
         {
           "x": 9,

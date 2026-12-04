@@ -1,7 +1,7 @@
 {
   "name": "test_prefer_opponent_over_wall_or_self",
   "mode": "standard",
-  "note": "Opponent body tile preferred over guaranteed death (wall/self) when cornered.",
+  "note": "Up steps onto the opponent's head tile. It is a body segment by the time you arrive, so both snakes die: a draw, which beats dying alone to the wall or your own body on every other move.",
   "expect": {
     "type": "exact",
     "move": "up"
