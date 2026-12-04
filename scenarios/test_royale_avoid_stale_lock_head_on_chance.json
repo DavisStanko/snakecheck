@@ -1,7 +1,7 @@
 {
-  "name": "test_royale_hazard_and_stale_lock_escape_5",
+  "name": "test_royale_avoid_stale_lock_head_on_chance",
   "mode": "royale",
-  "note": "Down and right are blocked by bodies. Up is a one-cell notch sealed by the longer snake's body. Left pays hazard steps down the edge and slips back inside behind your own vacating tail.",
+  "note": "Down and right are blocked by bodies. Up is a one-cell notch whose only way onward is the hazard column, where the longer snake above can force a head-on guess. Left takes the column first, pays hazard steps down the edge, and slips back inside behind your own vacating tail.",
   "expect": {
     "type": "exact",
     "move": "left"
