@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_unsafe_tail_pocket_2",
   "mode": "standard",
-  "note": "Avoid minimax-unsafe 2-cell tail pocket up, escape down into 28 open squares.",
+  "note": "Left is a body and right is the wall. Up enters a two-cell pocket behind a tail that will not recede in time. Down passes the longer snake's head zone but reaches open board.",
   "expect": {
     "type": "exact",
     "move": "down"

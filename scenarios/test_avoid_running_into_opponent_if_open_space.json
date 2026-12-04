@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_running_into_opponent_if_open_space",
   "mode": "standard",
-  "note": "Opponent body avoidance when open space is available.",
+  "note": "Up and left are your own body, and right is the opponent's body. Down is the only open cell.",
   "expect": {
     "type": "exact",
     "move": "down"

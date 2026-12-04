@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_unsafe_tail_pocket_1",
   "mode": "standard",
-  "note": "Avoid minimax-unsafe 3-cell tail pocket right, escape left into 81 open squares.",
+  "note": "Down is your own body and up is the wall. Right enters a pocket sealed by your own body and tail in the corner. Left crosses the hazard row toward the food at the far end of it.",
   "expect": {
     "type": "exact",
     "move": "left"
