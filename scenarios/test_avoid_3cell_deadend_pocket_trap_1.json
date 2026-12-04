@@ -1,5 +1,5 @@
 {
-  "name": "test_avoid_3cell_deadend_pocket_trap_1",
+  "name": "test_avoid_3_cell_deadend_pocket_trap_1",
   "mode": "standard",
   "note": "Avoid fatal 3-cell dead-end pocket down into (1, 0), choose open board escape up into (1, 2).",
   "expect": {

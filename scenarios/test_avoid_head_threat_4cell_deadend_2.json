@@ -1,5 +1,5 @@
 {
-  "name": "test_avoid_head_threat_4cell_deadend_2",
+  "name": "test_avoid_head_threat_4_cell_deadend_2",
   "mode": "standard",
   "note": "Avoid 4-cell dead-end pocket down, choose open board escape.",
   "expect": {

@@ -1,5 +1,5 @@
 {
-  "name": "test_avoid_1cell_hunting_pocket_trap",
+  "name": "test_avoid_1_cell_hunting_pocket_trap",
   "mode": "standard",
   "note": "Up is the smaller snake's body and down is your own neck. Left steps toward its head into a one-cell pocket walled by your own body. Right takes the open board.",
   "expect": {
