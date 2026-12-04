@@ -1,0 +1,225 @@
+{
+  "name": "test_pick_least_threatened_cell",
+  "mode": "royale",
+  "note": "Left is blocked by a body, and every other step risks a head-on with a longer snake. Right is the only cell just one longer head can reach.",
+  "expect": {
+    "type": "exact",
+    "move": "right"
+  },
+  "payload": {
+    "game": {
+      "id": "test_game_86fe718f_turn_91_avoid_phantom_royale_sauce_suicide",
+      "ruleset": {
+        "name": "standard",
+        "settings": {
+          "hazardDamagePerTurn": 15,
+          "royale": {
+            "shrinkEveryNTurns": 0
+          }
+        }
+      }
+    },
+    "board": {
+      "width": 11,
+      "height": 11,
+      "food": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 9,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 4
+        }
+      ],
+      "hazards": [],
+      "snakes": [
+        {
+          "id": "player_id",
+          "name": "Player Snake",
+          "health": 13,
+          "body": [
+            {
+              "x": 7,
+              "y": 6
+            },
+            {
+              "x": 6,
+              "y": 6
+            },
+            {
+              "x": 5,
+              "y": 6
+            },
+            {
+              "x": 4,
+              "y": 6
+            }
+          ],
+          "head": {
+            "x": 7,
+            "y": 6
+          },
+          "length": 4
+        },
+        {
+          "id": "opp_0",
+          "name": "Opponent 0",
+          "health": 85,
+          "body": [
+            {
+              "x": 8,
+              "y": 5
+            },
+            {
+              "x": 9,
+              "y": 5
+            },
+            {
+              "x": 10,
+              "y": 5
+            },
+            {
+              "x": 10,
+              "y": 4
+            },
+            {
+              "x": 9,
+              "y": 4
+            },
+            {
+              "x": 8,
+              "y": 4
+            }
+          ],
+          "head": {
+            "x": 8,
+            "y": 5
+          },
+          "length": 6
+        },
+        {
+          "id": "opp_1",
+          "name": "Opponent 1",
+          "health": 61,
+          "body": [
+            {
+              "x": 6,
+              "y": 5
+            },
+            {
+              "x": 5,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 4
+            },
+            {
+              "x": 3,
+              "y": 4
+            }
+          ],
+          "head": {
+            "x": 6,
+            "y": 5
+          },
+          "length": 5
+        },
+        {
+          "id": "opp_2",
+          "name": "Opponent 2",
+          "health": 91,
+          "body": [
+            {
+              "x": 6,
+              "y": 7
+            },
+            {
+              "x": 5,
+              "y": 7
+            },
+            {
+              "x": 5,
+              "y": 8
+            },
+            {
+              "x": 4,
+              "y": 8
+            },
+            {
+              "x": 3,
+              "y": 8
+            },
+            {
+              "x": 2,
+              "y": 8
+            },
+            {
+              "x": 1,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 9
+            },
+            {
+              "x": 0,
+              "y": 10
+            },
+            {
+              "x": 1,
+              "y": 10
+            }
+          ],
+          "head": {
+            "x": 6,
+            "y": 7
+          },
+          "length": 11
+        }
+      ]
+    },
+    "you": {
+      "id": "player_id",
+      "name": "Player Snake",
+      "health": 13,
+      "body": [
+        {
+          "x": 7,
+          "y": 6
+        },
+        {
+          "x": 6,
+          "y": 6
+        },
+        {
+          "x": 5,
+          "y": 6
+        },
+        {
+          "x": 4,
+          "y": 6
+        }
+      ],
+      "head": {
+        "x": 7,
+        "y": 6
+      },
+      "length": 4
+    },
+    "turn": 0
+  }
+}

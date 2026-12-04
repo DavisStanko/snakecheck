@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_non_receding_tail_collision",
   "mode": "standard",
-  "note": "Head at (2, 4), the opponent at (5, 5) with health=100 has stacked non-receding tail at (2, 5), up is fatal, must choose right or left.",
+  "note": "Head at (2, 4), the opponent at (5, 5) with health=100 has stacked non-receding tail at (2, 5), because it just ate and its tail will not recede. Up is fatal; must choose right or left.",
   "expect": {
     "type": "one_of",
     "moves": [

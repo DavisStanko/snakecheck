@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_risky_head_kill_chase",
   "mode": "standard",
-  "note": "Avoid chasing a risky head-kill when open space is left. You are length 11 with 100 health at (8, 4); the opponent (length 9) has its head at (9, 3). Going right toward the opponent risks a failed head-kill chase. Going left leads to open space. Up is your body and down is opponent body, so only left and right are valid, and left is the only correct answer.",
+  "note": "Do not chase the head-kill right: the opponent can avoid the head-on and corner you. Take the open space left.",
   "expect": {
     "type": "exact",
     "move": "left"
