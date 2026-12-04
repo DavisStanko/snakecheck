@@ -1,14 +1,14 @@
 {
   "name": "test_duel_avoid_corner_trap_wall_collision",
   "mode": "duel",
-  "note": "Head at (9, 10), up hits top wall (9, 11), must choose left towards open board.",
+  "note": "Up hits top wall, must choose left towards open board.",
   "expect": {
     "type": "exact",
     "move": "left"
   },
   "payload": {
     "game": {
-      "id": "test_duel_turn_79_avoid_corner_trap_wall_collision",
+      "id": "735bea72-1827-4816-8df0-823583a96c68",
       "ruleset": {
         "name": "standard",
         "settings": {

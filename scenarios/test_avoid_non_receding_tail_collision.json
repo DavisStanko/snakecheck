@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_non_receding_tail_collision",
   "mode": "standard",
-  "note": "Head at (2, 4), the opponent at (5, 5) with health=100 has stacked non-receding tail at (2, 5), because it just ate and its tail will not recede. Up is fatal; must choose right or left.",
+  "note": "The opponent's tail is stacked on the cell above your head: it just ate at full health, so the tail will not recede. Up is fatal; must choose right or left.",
   "expect": {
     "type": "one_of",
     "moves": [
@@ -11,7 +11,7 @@
   },
   "payload": {
     "game": {
-      "id": "test_multiplayer_turn_10_avoid_non_receding_tail_collision",
+      "id": "a8523977-12fb-4e07-ab4f-fa507a59e252",
       "ruleset": {
         "name": "standard",
         "settings": {

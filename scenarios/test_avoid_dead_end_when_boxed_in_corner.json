@@ -1,14 +1,14 @@
 {
   "name": "test_avoid_dead_end_when_boxed_in_corner",
   "mode": "standard",
-  "note": "Snake (len 13, HP 94) at (10,3) has right=wall, left=own body[1]. Only up=(10,4) and down=(10,2) are open. Up leads to a 1-tile pocket enclosed by own body on 3 sides; down leads to open bottom-right space. Must choose down.",
+  "note": "Snake (len 13, HP 94) has right=wall, left=own body[1]. Only up and down are open. Up leads to a 1-tile pocket enclosed by own body on 3 sides; down leads to open bottom-right space. Must choose down.",
   "expect": {
     "type": "exact",
     "move": "down"
   },
   "payload": {
     "game": {
-      "id": "test_avoid_dead_end_when_boxed_in_corner",
+      "id": "c105f492-aa66-453d-a254-ed1995c61155",
       "ruleset": {
         "name": "standard",
         "settings": {

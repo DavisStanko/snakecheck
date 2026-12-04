@@ -1,14 +1,14 @@
 {
   "name": "test_constrictor_avoid_corridor_trap_suicide",
   "mode": "constrictor",
-  "note": "Head at (5, 10), moving right enters trapped corridor capped by the opponent at (9, 4), must choose left into 31 open cells.",
+  "note": "Moving right enters trapped corridor capped by the opponent at the far end, must choose left into 31 open cells.",
   "expect": {
     "type": "exact",
     "move": "left"
   },
   "payload": {
     "game": {
-      "id": "test_constrictor_turn_11_avoid_corridor_trap_suicide",
+      "id": "5f286587-7c22-431d-bbbb-632e2ed73260",
       "ruleset": {
         "name": "constrictor",
         "settings": {
@@ -263,10 +263,6 @@
             },
             {
               "x": 7,
-              "y": 7
-            },
-            {
-              "x": 7,
               "y": 8
             },
             {
@@ -275,6 +271,10 @@
             },
             {
               "x": 8,
+              "y": 9
+            },
+            {
+              "x": 9,
               "y": 9
             },
             {

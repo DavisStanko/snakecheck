@@ -1,14 +1,14 @@
 {
   "name": "test_standard_avoid_1_cell_dead_end_corner",
   "mode": "standard",
-  "note": "Avoid fatal 1-cell corner dead end (10, 10), escape left.",
+  "note": "Avoid fatal 1-cell corner dead end, escape left.",
   "expect": {
     "type": "exact",
     "move": "left"
   },
   "payload": {
     "game": {
-      "id": "test_standard_turn_43_avoid_1cell_dead_end_corner_4abe7eae",
+      "id": "9a7c18fe-8fb9-47cd-8660-0947d37c3764",
       "ruleset": {
         "name": "standard",
         "version": "v1.0.0",

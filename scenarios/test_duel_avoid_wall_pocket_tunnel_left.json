@@ -1,14 +1,14 @@
 {
   "name": "test_duel_avoid_wall_pocket_tunnel_left",
   "mode": "duel",
-  "note": "Head at (1, 1), left enters 1-wide wall corridor (0, 1) capped at north, must choose right towards center.",
+  "note": "Left enters 1-wide wall corridor capped at the north end, must choose right towards center.",
   "expect": {
     "type": "exact",
     "move": "right"
   },
   "payload": {
     "game": {
-      "id": "test_duel_turn_172_avoid_wall_pocket_tunnel_left",
+      "id": "7f8a360e-4ba1-4fae-ba29-e7d607c91f1a",
       "ruleset": {
         "name": "standard",
         "settings": {

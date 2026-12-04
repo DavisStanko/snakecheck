@@ -1,14 +1,14 @@
 {
   "name": "test_dont_run_into_tail_if_constrictor",
   "mode": "constrictor",
-  "note": "Your tail sits directly below your head at (5, 4), and in constrictor it never recedes: down runs into it and dies. Right is the clean exit from the coil.",
+  "note": "Your tail sits directly below your head, and in constrictor it never recedes: down runs into it and dies. Right is the clean exit from the coil.",
   "expect": {
     "type": "exact",
     "move": "right"
   },
   "payload": {
     "game": {
-      "id": "test_dont_run_into_tail_if_constrictor",
+      "id": "261e5b10-add9-4bcd-b2af-c8d922583ffa",
       "ruleset": {
         "name": "constrictor",
         "settings": {

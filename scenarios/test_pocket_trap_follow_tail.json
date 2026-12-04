@@ -1,14 +1,14 @@
 {
   "name": "test_pocket_trap_follow_tail",
   "mode": "standard",
-  "note": "Head at (6, 6), up enters enclosed 2-cell dead end, must move down following receding tail at (6, 5).",
+  "note": "Up enters enclosed 2-cell dead end, must move down following receding tail.",
   "expect": {
     "type": "exact",
     "move": "down"
   },
   "payload": {
     "game": {
-      "id": "test_multiplayer_turn_194_pocket_trap_follow_tail",
+      "id": "8ad81825-9884-4f80-b164-58282cf482d8",
       "ruleset": {
         "name": "standard",
         "settings": {

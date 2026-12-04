@@ -1,14 +1,14 @@
 {
   "name": "test_constrictor_head_on_risk_beats_pocket",
   "mode": "constrictor",
-  "note": "Left enters a pocket of about ten cells sealed by your own body, and at length 14 and growing that is certain death within ten turns. Right risks a 50/50 head-on with the equal-length snake at (6, 10), which beats certain death.",
+  "note": "Left enters a pocket of about ten cells sealed by your own body, and at length 14 and growing that is certain death within ten turns. Right risks a 50/50 head-on with the equal-length snake on your right, which beats certain death.",
   "expect": {
     "type": "exact",
     "move": "right"
   },
   "payload": {
     "game": {
-      "id": "test_constrictor_turn_12_avoid_equal_length_head_threat_swap",
+      "id": "7ca01bf6-ebf0-430f-b496-ae29ffc4f17a",
       "ruleset": {
         "name": "constrictor",
         "settings": {

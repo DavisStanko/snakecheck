@@ -1,14 +1,14 @@
 {
   "name": "test_avoid_head_threat_pocket_trap",
   "mode": "standard",
-  "note": "Avoid fatal 2-cell pocket dead end up into (6, 9), choose open board escape down into (6, 7), despite the head-on risk from the longer snake beside it.",
+  "note": "Avoid fatal 2-cell pocket dead end up, choose open board escape down, despite the head-on risk from the longer snake beside it.",
   "expect": {
     "type": "exact",
     "move": "down"
   },
   "payload": {
     "game": {
-      "id": "test_multiplayer_turn_154_avoid_head_threat_pocket_trap_ae5ec00a",
+      "id": "86de7e3a-708b-4522-b4dc-916087aa5f03",
       "ruleset": {
         "name": "standard",
         "version": "v1.0.0",

@@ -1,14 +1,14 @@
 {
   "name": "test_constrictor_avoid_11_cell_pocket_trap",
   "mode": "constrictor",
-  "note": "Snake (len 12) at (0, 2) must move up into open board space (58 cells) instead of down into an enclosed 11-cell pocket.",
+  "note": "Snake (len 12) must move up into open board space (58 cells) instead of down into an enclosed 11-cell pocket.",
   "expect": {
     "type": "exact",
     "move": "up"
   },
   "payload": {
     "game": {
-      "id": "test_constrictor_turn_10_avoid_11cell_pocket_trap",
+      "id": "842563f5-393d-47ba-a8d5-8a15c916ec63",
       "ruleset": {
         "name": "constrictor",
         "version": "v1.0.0",
