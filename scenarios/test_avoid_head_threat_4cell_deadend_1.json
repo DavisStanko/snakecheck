@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_head_threat_4_cell_deadend_1",
   "mode": "standard",
-  "note": "Avoid 4-cell dead-end pocket left, choose open board escape right, even though it risks a head-on collision with the longer snake along the bottom.",
+  "note": "Left is a dead-end pocket. Down enters the bottom strip, where the longer snakes can seal the exits while your tail unwinds. Right risks the same head-on as down, but reaches open board if the head-on is declined.",
   "expect": {
     "type": "exact",
     "move": "right"
