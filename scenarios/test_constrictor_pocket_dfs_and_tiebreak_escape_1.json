@@ -105,7 +105,7 @@
         },
         {
           "id": "29ac769a-5448-4ae8-8d73-18ca3e7ee24c",
-          "name": "NMC\u00b2",
+          "name": "Opponent 1",
           "health": 100,
           "body": [
             {
@@ -162,14 +162,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#0066cc",
-            "head": "gamer",
-            "tail": "mlh-gene"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "450c0e53-c0bd-4f8e-88b7-2bbc41010812",
-          "name": "Slytherin",
+          "name": "Opponent 2",
           "health": 100,
           "body": [
             {
@@ -226,14 +226,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#186414",
-            "head": "scarf",
-            "tail": "rbc-necktie"
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "57964cd7-ff80-4d60-844c-00bc21da9dc9",
-          "name": "go-st",
+          "name": "Opponent 3",
           "health": 100,
           "body": [
             {
@@ -290,9 +290,9 @@
           "shout": "achievedDepth=3 elapsed=327ms prev_latency=357",
           "squad": "",
           "customizations": {
-            "color": "#554a78",
-            "head": "ghost",
-            "tail": "cosmic-horror"
+            "color": "#06b6d4",
+            "head": "default",
+            "tail": "default"
           }
         }
       ],

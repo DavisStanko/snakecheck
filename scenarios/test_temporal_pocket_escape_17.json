@@ -46,7 +46,7 @@
       "snakes": [
         {
           "id": "08096341-aafc-4e57-8d74-f36e4133e00f",
-          "name": "RootCode",
+          "name": "Opponent 1",
           "health": 100,
           "body": [
             {
@@ -167,9 +167,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#19d3a2",
-            "head": "evil",
-            "tail": "bolt"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {

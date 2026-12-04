@@ -54,7 +54,7 @@
       "snakes": [
         {
           "id": "40015eb7-c8e7-489d-a30a-89c90115fffc",
-          "name": "tonfabot",
+          "name": "Opponent 1",
           "health": 96,
           "body": [
             {
@@ -119,9 +119,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#9d72ff",
-            "head": "all-seeing",
-            "tail": "mystic-moon"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {

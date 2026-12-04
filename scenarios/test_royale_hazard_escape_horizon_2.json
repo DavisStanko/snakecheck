@@ -46,7 +46,7 @@
       "snakes": [
         {
           "id": "1290d75b-2c6d-4e93-b960-25c0bb85525b",
-          "name": "Tensor Terror",
+          "name": "Opponent 1",
           "health": 79,
           "body": [
             {
@@ -107,14 +107,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#ff6600",
-            "head": "all-seeing",
-            "tail": "comet"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "4a920253-3b82-493c-b6ef-8b5e608a005a",
-          "name": "elizabeth3",
+          "name": "Opponent 2",
           "health": 5,
           "body": [
             {
@@ -147,14 +147,14 @@
           "shout": "elizabeth3",
           "squad": "",
           "customizations": {
-            "color": "#ff9a63",
+            "color": "#f59e0b",
             "head": "default",
             "tail": "default"
           }
         },
         {
           "id": "6dfa8019-36c3-49d5-b2ff-749f2ae2a3de",
-          "name": "Shai-Hulud v5",
+          "name": "Opponent 3",
           "health": 82,
           "body": [
             {
@@ -199,9 +199,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#2e8b57",
-            "head": "evil",
-            "tail": "bolt"
+            "color": "#06b6d4",
+            "head": "default",
+            "tail": "default"
           }
         },
         {

@@ -54,7 +54,7 @@
       "snakes": [
         {
           "id": "62c0a1a7-3f65-4f5c-b375-94d71d017485",
-          "name": "Forkfang",
+          "name": "Opponent 1",
           "health": 99,
           "body": [
             {
@@ -207,7 +207,7 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#227c69",
+            "color": "#ef4444",
             "head": "default",
             "tail": "default"
           }

@@ -74,7 +74,7 @@
       "snakes": [
         {
           "id": "102629ee-b42b-4707-9c7b-160204e179aa",
-          "name": "Slytherin",
+          "name": "Opponent 1",
           "health": 85,
           "body": [
             {
@@ -191,9 +191,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#186414",
-            "head": "scarf",
-            "tail": "rbc-necktie"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {

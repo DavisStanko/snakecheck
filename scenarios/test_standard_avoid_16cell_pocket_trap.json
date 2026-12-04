@@ -186,7 +186,7 @@
         },
         {
           "id": "5ea79d23-5383-4f11-b29a-08c2d151007c",
-          "name": "Slytherin",
+          "name": "Opponent 1",
           "health": 80,
           "body": [
             {
@@ -255,9 +255,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#186414",
-            "head": "scarf",
-            "tail": "rbc-necktie"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         }
       ],

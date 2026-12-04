@@ -46,7 +46,7 @@
       "snakes": [
         {
           "id": "0e18a3ef-4407-4309-9d91-fbd7b3374eda",
-          "name": "Pr\u00fczze v2.3.0",
+          "name": "Opponent 1",
           "health": 95,
           "body": [
             {
@@ -95,9 +95,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#c91f37",
-            "head": "pruzze-special",
-            "tail": "pruzze-special"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
@@ -138,7 +138,7 @@
         },
         {
           "id": "3c176a6c-0080-4834-9143-02660b3dc8eb",
-          "name": "Geriatric Jagwire",
+          "name": "Opponent 2",
           "health": 88,
           "body": [
             {
@@ -179,14 +179,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#ffe58f",
-            "head": "glasses",
-            "tail": "freckled"
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "440c82c4-4d83-421c-9d34-0059522d729e",
-          "name": "elizabeth4",
+          "name": "Opponent 3",
           "health": 78,
           "body": [
             {
@@ -223,7 +223,7 @@
           "shout": "elizabeth4",
           "squad": "",
           "customizations": {
-            "color": "#82dbc5",
+            "color": "#06b6d4",
             "head": "default",
             "tail": "default"
           }

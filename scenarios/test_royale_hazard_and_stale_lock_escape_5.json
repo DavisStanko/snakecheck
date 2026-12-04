@@ -98,7 +98,7 @@
         },
         {
           "id": "4890efc0-c2c1-4e5b-acf1-aef29ecb26bd",
-          "name": "elizabeth2",
+          "name": "Opponent 1",
           "health": 92,
           "body": [
             {
@@ -151,14 +151,14 @@
           "shout": "elizabeth2",
           "squad": "",
           "customizations": {
-            "color": "#b579ff",
+            "color": "#ef4444",
             "head": "default",
             "tail": "default"
           }
         },
         {
           "id": "5bba8b31-0bb3-4a50-a1a3-d15a8d79a5dd",
-          "name": "elizabeth4",
+          "name": "Opponent 2",
           "health": 100,
           "body": [
             {
@@ -211,14 +211,14 @@
           "shout": "elizabeth4",
           "squad": "",
           "customizations": {
-            "color": "#82dbc5",
+            "color": "#f59e0b",
             "head": "default",
             "tail": "default"
           }
         },
         {
           "id": "afa490ff-e96e-42d9-a961-43df6000842a",
-          "name": "hive-royale",
+          "name": "Opponent 3",
           "health": 56,
           "body": [
             {
@@ -259,9 +259,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#3366ff",
-            "head": "smart-caterpillar",
-            "tail": "curled"
+            "color": "#06b6d4",
+            "head": "default",
+            "tail": "default"
           }
         }
       ],

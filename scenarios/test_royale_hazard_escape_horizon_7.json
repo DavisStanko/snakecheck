@@ -54,7 +54,7 @@
       "snakes": [
         {
           "id": "7cdc6049-a0e4-4ebf-b801-c8e192da34db",
-          "name": "hive-royale",
+          "name": "Opponent 1",
           "health": 74,
           "body": [
             {
@@ -99,14 +99,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#3366ff",
-            "head": "smart-caterpillar",
-            "tail": "curled"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "a1dd5d32-d662-49a3-8cac-39236e7c7cbb",
-          "name": "Sea Reign",
+          "name": "Opponent 2",
           "health": 46,
           "body": [
             {
@@ -155,14 +155,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#bf5af2",
-            "head": "tiger-king",
-            "tail": "tiger-tail"
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "a3248cdc-3029-4a74-b309-26320387a3b9",
-          "name": "go-st",
+          "name": "Opponent 3",
           "health": 79,
           "body": [
             {
@@ -207,9 +207,9 @@
           "shout": "achievedDepth=2 elapsed=333ms prev_latency=319",
           "squad": "",
           "customizations": {
-            "color": "#554a78",
-            "head": "ghost",
-            "tail": "cosmic-horror"
+            "color": "#06b6d4",
+            "head": "default",
+            "tail": "default"
           }
         },
         {

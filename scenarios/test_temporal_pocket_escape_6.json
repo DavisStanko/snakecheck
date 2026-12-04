@@ -50,7 +50,7 @@
       "snakes": [
         {
           "id": "1c585420-f40a-49a0-a08d-0406dee3f8d4",
-          "name": "Cache Me Outside",
+          "name": "Opponent 1",
           "health": 86,
           "body": [
             {
@@ -111,14 +111,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#e8590c",
+            "color": "#ef4444",
             "head": "default",
             "tail": "default"
           }
         },
         {
           "id": "4ea97bc7-aa38-487e-a20f-efd512100cd2",
-          "name": "rift",
+          "name": "Opponent 2",
           "health": 96,
           "body": [
             {
@@ -175,14 +175,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#58c4b8",
+            "color": "#f59e0b",
             "head": "default",
             "tail": "default"
           }
         },
         {
           "id": "5f43f106-1dd7-4cd2-863b-004cc0663ae3",
-          "name": "\ud83d\udc41\ufe0f Kwisatz Haderach",
+          "name": "Opponent 3",
           "health": 39,
           "body": [
             {
@@ -219,9 +219,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#0f9fd4",
-            "head": "all-seeing",
-            "tail": "wave"
+            "color": "#06b6d4",
+            "head": "default",
+            "tail": "default"
           }
         },
         {

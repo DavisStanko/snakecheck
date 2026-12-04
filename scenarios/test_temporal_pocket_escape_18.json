@@ -86,7 +86,7 @@
       "snakes": [
         {
           "id": "48ed1f61-559f-4dba-bcb9-f4179b2f28c6",
-          "name": "elizabeth2",
+          "name": "Opponent 1",
           "health": 95,
           "body": [
             {
@@ -227,7 +227,7 @@
           "shout": "elizabeth2",
           "squad": "",
           "customizations": {
-            "color": "#b579ff",
+            "color": "#ef4444",
             "head": "default",
             "tail": "default"
           }

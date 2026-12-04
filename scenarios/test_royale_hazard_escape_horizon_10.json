@@ -46,7 +46,7 @@
       "snakes": [
         {
           "id": "03f5656a-6fb6-4533-995d-babd1c90ba68",
-          "name": "elizabeth3",
+          "name": "Opponent 1",
           "health": 97,
           "body": [
             {
@@ -99,7 +99,7 @@
           "shout": "elizabeth3",
           "squad": "",
           "customizations": {
-            "color": "#ff9a63",
+            "color": "#ef4444",
             "head": "default",
             "tail": "default"
           }
@@ -154,7 +154,7 @@
         },
         {
           "id": "6129603a-43d4-4606-9be3-25e3743858aa",
-          "name": "Viper",
+          "name": "Opponent 2",
           "health": 94,
           "body": [
             {
@@ -203,14 +203,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#36d6a0",
+            "color": "#f59e0b",
             "head": "default",
             "tail": "default"
           }
         },
         {
           "id": "e5193cf1-7186-480f-9c37-0b4642c5d6f4",
-          "name": "elizabeth2",
+          "name": "Opponent 3",
           "health": 93,
           "body": [
             {
@@ -255,7 +255,7 @@
           "shout": "elizabeth2",
           "squad": "",
           "customizations": {
-            "color": "#b579ff",
+            "color": "#06b6d4",
             "head": "default",
             "tail": "default"
           }

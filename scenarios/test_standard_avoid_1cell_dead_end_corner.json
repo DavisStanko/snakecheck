@@ -46,7 +46,7 @@
       "snakes": [
         {
           "id": "b9bcc616-f8fc-426f-aa53-86fd85495096",
-          "name": "Rusty the Hungry Sneke",
+          "name": "Opponent 1",
           "health": 90,
           "body": [
             {
@@ -91,9 +91,9 @@
           "shout": "down",
           "squad": "",
           "customizations": {
-            "color": "#00aa33",
+            "color": "#ef4444",
             "head": "default",
-            "tail": "round-bum"
+            "tail": "default"
           }
         },
         {
@@ -138,7 +138,7 @@
         },
         {
           "id": "3a47bd79-82f1-4875-8783-2673ec75bb64",
-          "name": "Kakemonsteret-v2",
+          "name": "Opponent 2",
           "health": 94,
           "body": [
             {
@@ -175,14 +175,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#9400d3",
+            "color": "#f59e0b",
             "head": "default",
             "tail": "default"
           }
         },
         {
           "id": "7e7a76fb-38b0-416d-ac88-734bcef6f88b",
-          "name": "Judicious Jev",
+          "name": "Opponent 3",
           "health": 74,
           "body": [
             {
@@ -219,8 +219,8 @@
           "shout": "A considered choice.",
           "squad": "",
           "customizations": {
-            "color": "#14b8a6",
-            "head": "trans-rights-scarf",
+            "color": "#06b6d4",
+            "head": "default",
             "tail": "default"
           }
         }

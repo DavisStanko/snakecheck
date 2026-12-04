@@ -46,7 +46,7 @@
       "snakes": [
         {
           "id": "081e4ca4-f530-4787-95f5-070590d8dbec",
-          "name": "Vorago",
+          "name": "Opponent 1",
           "health": 76,
           "body": [
             {
@@ -75,14 +75,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#e0457b",
+            "color": "#ef4444",
             "head": "default",
             "tail": "default"
           }
         },
         {
           "id": "0da03d17-39e8-4ea1-8d7e-b0f0f3242724",
-          "name": "Kakemonsteret-v2",
+          "name": "Opponent 2",
           "health": 93,
           "body": [
             {
@@ -119,14 +119,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#9400d3",
+            "color": "#f59e0b",
             "head": "default",
             "tail": "default"
           }
         },
         {
           "id": "294f51d7-906c-4d72-bf25-c9705cf81a79",
-          "name": "go-st",
+          "name": "Opponent 3",
           "health": 100,
           "body": [
             {
@@ -159,9 +159,9 @@
           "shout": "achievedDepth=2 elapsed=300ms prev_latency=364",
           "squad": "",
           "customizations": {
-            "color": "#554a78",
-            "head": "ghost",
-            "tail": "cosmic-horror"
+            "color": "#06b6d4",
+            "head": "default",
+            "tail": "default"
           }
         },
         {

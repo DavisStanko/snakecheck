@@ -74,7 +74,7 @@
       "snakes": [
         {
           "id": "73ebf465-c6d3-40b4-b89c-179acbc07844",
-          "name": "hive-duels",
+          "name": "Opponent 1",
           "health": 87,
           "body": [
             {
@@ -187,9 +187,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#dd4050",
-            "head": "smart-caterpillar",
-            "tail": "curled"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {

@@ -46,7 +46,7 @@
       "snakes": [
         {
           "id": "3003809a-98b1-4a24-9ec4-03b6f39d0b2d",
-          "name": "hive-royale",
+          "name": "Opponent 1",
           "health": 76,
           "body": [
             {
@@ -103,14 +103,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#3366ff",
-            "head": "smart-caterpillar",
-            "tail": "curled"
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "749dc43b-c619-40db-944c-3c876606756d",
-          "name": "ActionHero",
+          "name": "Opponent 2",
           "health": 99,
           "body": [
             {
@@ -183,9 +183,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#03fcf4",
-            "head": "pixel",
-            "tail": "pixel"
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
@@ -242,7 +242,7 @@
         },
         {
           "id": "fc75761d-c58a-472a-8ef4-155b2a513d20",
-          "name": "SmartyRat",
+          "name": "Opponent 3",
           "health": 82,
           "body": [
             {
@@ -287,9 +287,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#3d2c00",
-            "head": "ferret",
-            "tail": "flytrap"
+            "color": "#06b6d4",
+            "head": "default",
+            "tail": "default"
           }
         }
       ],

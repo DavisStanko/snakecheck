@@ -50,7 +50,7 @@
       "snakes": [
         {
           "id": "9cc707a2-d6f7-49ed-902b-8aafc74e8bb2",
-          "name": "Judicious Jev",
+          "name": "Opponent 1",
           "health": 98,
           "body": [
             {
@@ -107,14 +107,14 @@
           "shout": "A considered choice.",
           "squad": "",
           "customizations": {
-            "color": "#14b8a6",
-            "head": "trans-rights-scarf",
+            "color": "#ef4444",
+            "head": "default",
             "tail": "default"
           }
         },
         {
           "id": "a3550882-9f5c-4f1b-b6a0-433e116ff06d",
-          "name": "BoozleBot",
+          "name": "Opponent 2",
           "health": 88,
           "body": [
             {
@@ -151,14 +151,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#38b3b3",
-            "head": "caffeine",
-            "tail": "bolt"
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "a7ad29e1-351a-4690-bb22-f01ae8c92f45",
-          "name": "Fairy Rust",
+          "name": "Opponent 3",
           "health": 54,
           "body": [
             {
@@ -195,9 +195,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#bb77cc",
-            "head": "fang",
-            "tail": "hook"
+            "color": "#06b6d4",
+            "head": "default",
+            "tail": "default"
           }
         },
         {

@@ -54,7 +54,7 @@
       "snakes": [
         {
           "id": "3371beff-9e4f-4a55-89d2-db883a8688dd",
-          "name": "rift",
+          "name": "Opponent 1",
           "health": 91,
           "body": [
             {
@@ -115,7 +115,7 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#58c4b8",
+            "color": "#ef4444",
             "head": "default",
             "tail": "default"
           }
@@ -194,7 +194,7 @@
         },
         {
           "id": "d667274a-a53c-46d3-9708-44f8f4b0107d",
-          "name": "ActionHero",
+          "name": "Opponent 2",
           "health": 86,
           "body": [
             {
@@ -267,14 +267,14 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#03fcf4",
-            "head": "pixel",
-            "tail": "pixel"
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
           "id": "f7435ce4-3885-41e8-8c8c-41226f45f602",
-          "name": "go-st",
+          "name": "Opponent 3",
           "health": 36,
           "body": [
             {
@@ -307,9 +307,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#554a78",
-            "head": "ghost",
-            "tail": "cosmic-horror"
+            "color": "#06b6d4",
+            "head": "default",
+            "tail": "default"
           }
         }
       ],
