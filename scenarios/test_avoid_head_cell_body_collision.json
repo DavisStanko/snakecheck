@@ -1,10 +1,13 @@
 {
   "name": "test_avoid_head_cell_body_collision",
   "mode": "standard",
-  "note": "The smaller snake's head is directly above, but stepping onto its cell is a body collision once it moves, not a head-on kill. Right is the safe move into open board.",
+  "note": "The smaller snake's head is directly above, but stepping onto its cell is a body collision once it moves, not a head-on kill. Right and down are the safe moves into open board.",
   "expect": {
-    "type": "exact",
-    "move": "right"
+    "type": "one_of",
+    "moves": [
+      "down",
+      "right"
+    ]
   },
   "payload": {
     "game": {
