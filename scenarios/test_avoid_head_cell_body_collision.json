@@ -1,0 +1,113 @@
+{
+  "name": "test_avoid_head_cell_body_collision",
+  "mode": "standard",
+  "note": "The smaller snake's head is directly above, but stepping onto its cell is a body collision once it moves, not a head-on kill. Right is the safe move into open board.",
+  "expect": {
+    "type": "exact",
+    "move": "right"
+  },
+  "payload": {
+    "game": {
+      "id": "test_avoid_head_cell_body_collision",
+      "ruleset": {
+        "name": "standard",
+        "settings": {
+          "hazardDamagePerTurn": 14
+        }
+      }
+    },
+    "board": {
+      "width": 11,
+      "height": 11,
+      "food": [],
+      "hazards": [],
+      "snakes": [
+        {
+          "id": "player_id",
+          "name": "Player Snake",
+          "health": 100,
+          "body": [
+            {
+              "x": 5,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 5
+            },
+            {
+              "x": 2,
+              "y": 5
+            },
+            {
+              "x": 1,
+              "y": 5
+            }
+          ],
+          "head": {
+            "x": 5,
+            "y": 5
+          },
+          "length": 5
+        },
+        {
+          "id": "opp_0",
+          "name": "Opponent 0",
+          "health": 100,
+          "body": [
+            {
+              "x": 5,
+              "y": 6
+            },
+            {
+              "x": 6,
+              "y": 6
+            }
+          ],
+          "head": {
+            "x": 5,
+            "y": 6
+          },
+          "length": 2
+        }
+      ]
+    },
+    "you": {
+      "id": "player_id",
+      "name": "Player Snake",
+      "health": 100,
+      "body": [
+        {
+          "x": 5,
+          "y": 5
+        },
+        {
+          "x": 4,
+          "y": 5
+        },
+        {
+          "x": 3,
+          "y": 5
+        },
+        {
+          "x": 2,
+          "y": 5
+        },
+        {
+          "x": 1,
+          "y": 5
+        }
+      ],
+      "head": {
+        "x": 5,
+        "y": 5
+      },
+      "length": 5
+    },
+    "turn": 0
+  }
+}
