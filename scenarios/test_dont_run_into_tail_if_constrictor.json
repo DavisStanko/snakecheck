@@ -57,6 +57,38 @@
             "y": 5
           },
           "length": 6
+        },
+        {
+          "id": "ac6a1f0a-a68c-4d46-8638-ef8ce99b38d5",
+          "name": "Opponent 1",
+          "health": 99,
+          "body": [
+            {
+              "x": 10,
+              "y": 9
+            },
+            {
+              "x": 10,
+              "y": 10
+            },
+            {
+              "x": 9,
+              "y": 10
+            }
+          ],
+          "head": {
+            "x": 10,
+            "y": 9
+          },
+          "length": 3,
+          "latency": "50",
+          "shout": "",
+          "squad": "",
+          "customizations": {
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
+          }
         }
       ]
     },
