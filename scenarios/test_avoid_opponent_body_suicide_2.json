@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_opponent_body_suicide_2",
   "mode": "standard",
-  "note": "The opponent bodies close the vertical routes. Move left or right to survive.",
+  "note": "Up is your own body and down is opponent body. Move left or right to survive.",
   "expect": {
     "type": "one_of",
     "moves": [
