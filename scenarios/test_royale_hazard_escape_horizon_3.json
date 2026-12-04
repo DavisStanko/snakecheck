@@ -1,7 +1,7 @@
 {
   "name": "test_royale_hazard_escape_horizon_3",
   "mode": "royale",
-  "note": "Avoid multi-turn guaranteed hazard starvation when a survivable exit or food exists.",
+  "note": "Up is certain death: it steps onto hazard at 24 health, and every cell beyond it is hazard or your own body. Down might be a dead end, since the right column threads between a body and the wall, but a possible dead end beats a certain one.",
   "expect": {
     "type": "exact",
     "move": "down"
