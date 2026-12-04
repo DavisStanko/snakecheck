@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_head_threat_4_cell_deadend_3",
   "mode": "standard",
-  "note": "Avoid 4-cell dead-end pocket left, choose open board escape right.",
+  "note": "Avoid 4-cell dead-end pocket left, choose open board escape right, even though it risks a head-on collision with the longer snake along the bottom.",
   "expect": {
     "type": "exact",
     "move": "right"
