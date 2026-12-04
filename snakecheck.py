@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# snakecheck: a tactical test suite for Battlesnake servers.
+# Copyright (C) 2026 Davis Stanko (https://davisstanko.com)
+# License: GPL-3.0-only (see LICENSE.md).
 """Check any Battlesnake for common bugs over the standard HTTP API.
 
 Usage:
