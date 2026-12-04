@@ -1,7 +1,7 @@
 {
   "name": "test_royale_danger_zone_low_health_must_seek_food",
   "mode": "royale",
-  "note": "Royale Leaderboard: Snake stuck in danger zone with 32 HP losing 15 HP/turn must go for the closest apple in the hazard rather than turning away towards empty hazards / death.",
+  "note": "Snake stuck in danger zone with 32 HP losing 15 HP/turn must go for the closest apple in the hazard rather than turning away towards empty hazards / death.",
   "expect": {
     "type": "exact",
     "move": "up"

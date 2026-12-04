@@ -1,7 +1,7 @@
 {
   "name": "test_pocket_trap_follow_tail",
   "mode": "standard",
-  "note": "Multiplayer: Head at (6, 6), up enters enclosed 2-cell dead end, must move down following receding tail at (6, 5).",
+  "note": "Head at (6, 6), up enters enclosed 2-cell dead end, must move down following receding tail at (6, 5).",
   "expect": {
     "type": "exact",
     "move": "down"

@@ -1,7 +1,7 @@
 {
   "name": "test_avoid_head_threat_pocket_trap",
   "mode": "standard",
-  "note": "In 4P multiplayer, avoid fatal 2-cell pocket dead end up into (6, 9), choose open board escape down into (6, 7).",
+  "note": "Avoid fatal 2-cell pocket dead end up into (6, 9), choose open board escape down into (6, 7).",
   "expect": {
     "type": "exact",
     "move": "down"

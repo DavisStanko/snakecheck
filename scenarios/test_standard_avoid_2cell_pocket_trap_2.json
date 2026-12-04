@@ -1,7 +1,7 @@
 {
   "name": "test_standard_avoid_2cell_pocket_trap_2",
   "mode": "standard",
-  "note": "In 1v1 endgame, avoid fatal 2-cell pocket trap on right, take open board down.",
+  "note": "In the endgame, avoid fatal 2-cell pocket trap on right, take open board down.",
   "expect": {
     "type": "exact",
     "move": "down"
