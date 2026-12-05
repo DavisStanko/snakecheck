@@ -315,7 +315,7 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#e74c3c",
+            "color": "#AA66CC",
             "head": "dragon",
             "tail": "dragon"
           }
@@ -378,7 +378,7 @@
       "shout": "",
       "squad": "",
       "customizations": {
-        "color": "#e74c3c",
+        "color": "#AA66CC",
         "head": "dragon",
         "tail": "dragon"
       }

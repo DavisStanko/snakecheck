@@ -130,7 +130,7 @@
           },
           "length": 24,
           "customizations": {
-            "color": "#ff0000",
+            "color": "#AA66CC",
             "head": "dragon",
             "tail": "dragon"
           }
@@ -358,7 +358,7 @@
       },
       "length": 24,
       "customizations": {
-        "color": "#ff0000",
+        "color": "#AA66CC",
         "head": "dragon",
         "tail": "dragon"
       }

@@ -60,7 +60,12 @@
             "x": 5,
             "y": 5
           },
-          "length": 7
+          "length": 7,
+          "customizations": {
+            "color": "#AA66CC",
+            "head": "dragon",
+            "tail": "dragon"
+          }
         },
         {
           "id": "ff024270-bec9-418d-a4aa-3e0eec39ffdb",
@@ -134,7 +139,12 @@
         "x": 5,
         "y": 5
       },
-      "length": 7
+      "length": 7,
+      "customizations": {
+        "color": "#AA66CC",
+        "head": "dragon",
+        "tail": "dragon"
+      }
     },
     "turn": 0
   }

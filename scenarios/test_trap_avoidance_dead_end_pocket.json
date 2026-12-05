@@ -52,7 +52,12 @@
             "x": 1,
             "y": 1
           },
-          "length": 5
+          "length": 5,
+          "customizations": {
+            "color": "#AA66CC",
+            "head": "dragon",
+            "tail": "dragon"
+          }
         },
         {
           "id": "opp_0",
@@ -119,7 +124,12 @@
         "x": 1,
         "y": 1
       },
-      "length": 5
+      "length": 5,
+      "customizations": {
+        "color": "#AA66CC",
+        "head": "dragon",
+        "tail": "dragon"
+      }
     },
     "turn": 0
   }
