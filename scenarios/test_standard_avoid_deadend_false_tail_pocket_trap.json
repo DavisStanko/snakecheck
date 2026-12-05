@@ -296,8 +296,8 @@
           "squad": "",
           "customizations": {
             "color": "#AA66CC",
-            "head": "dragon",
-            "tail": "dragon"
+            "head": "default",
+            "tail": "default"
           }
         }
       ],
@@ -371,8 +371,8 @@
       "squad": "",
       "customizations": {
         "color": "#AA66CC",
-        "head": "dragon",
-        "tail": "dragon"
+        "head": "default",
+        "tail": "default"
       }
     }
   }

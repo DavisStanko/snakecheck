@@ -120,7 +120,7 @@ class TestScenarios(unittest.TestCase):
         self.assertEqual(bad, [], "boards need at least two snakes")
 
     def test_customizations_are_standard(self):
-        you_standard = {"color": "#AA66CC", "head": "dragon", "tail": "dragon"}
+        you_standard = {"color": "#AA66CC", "head": "default", "tail": "default"}
         opponent_standards = [
             {"color": "#ef4444", "head": "default", "tail": "default"},
             {"color": "#f59e0b", "head": "default", "tail": "default"},

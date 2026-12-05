@@ -83,8 +83,8 @@
           "length": 8,
           "customizations": {
             "color": "#AA66CC",
-            "head": "dragon",
-            "tail": "dragon"
+            "head": "default",
+            "tail": "default"
           }
         },
         {
@@ -232,8 +232,8 @@
       "length": 8,
       "customizations": {
         "color": "#AA66CC",
-        "head": "dragon",
-        "tail": "dragon"
+        "head": "default",
+        "tail": "default"
       }
     },
     "turn": 0
