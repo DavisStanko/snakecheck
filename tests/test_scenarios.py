@@ -119,6 +119,44 @@ class TestScenarios(unittest.TestCase):
         ]
         self.assertEqual(bad, [], "boards need at least two snakes")
 
+    def test_customizations_are_standard(self):
+        you_standard = {"color": "#AA66CC", "head": "default", "tail": "default"}
+        opponent_standards = [
+            {"color": "#ef4444", "head": "default", "tail": "default"},
+            {"color": "#f59e0b", "head": "default", "tail": "default"},
+            {"color": "#06b6d4", "head": "default", "tail": "default"},
+        ]
+        bad = []
+        for _, scenario in SCENARIOS:
+            payload = scenario["payload"]
+            you_id = payload["you"]["id"]
+            opponents = [
+                snake
+                for snake in payload["board"]["snakes"]
+                if snake["id"] != you_id
+            ]
+            colours = [
+                (snake.get("customizations") or {}).get("color")
+                for snake in payload["board"]["snakes"]
+            ]
+            for label, snake in all_snakes(scenario):
+                if snake["id"] == you_id:
+                    standard = you_standard
+                    role = "you"
+                else:
+                    standard = opponent_standards[opponents.index(snake)]
+                    role = snake["name"]
+                if snake.get("customizations") != standard:
+                    bad.append(
+                        f"{scenario['name']}: {role} ({label}) has "
+                        f"{snake.get('customizations')}, want {standard}"
+                    )
+            if len(set(colours)) != len(colours):
+                bad.append(f"{scenario['name']}: snake colours are not distinct")
+        self.assertEqual(
+            bad, [], "snake customizations must match the standard set"
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

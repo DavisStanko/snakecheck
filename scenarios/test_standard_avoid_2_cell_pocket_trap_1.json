@@ -159,9 +159,9 @@
           "shout": "",
           "squad": "",
           "customizations": {
-            "color": "#e74c3c",
-            "head": "dragon",
-            "tail": "dragon"
+            "color": "#AA66CC",
+            "head": "default",
+            "tail": "default"
           }
         },
         {
@@ -386,9 +386,9 @@
       "shout": "",
       "squad": "",
       "customizations": {
-        "color": "#e74c3c",
-        "head": "dragon",
-        "tail": "dragon"
+        "color": "#AA66CC",
+        "head": "default",
+        "tail": "default"
       }
     }
   }

@@ -48,7 +48,12 @@
             "x": 0,
             "y": 0
           },
-          "length": 4
+          "length": 4,
+          "customizations": {
+            "color": "#AA66CC",
+            "head": "default",
+            "tail": "default"
+          }
         },
         {
           "id": "261b95f1-e0e2-4f87-9fc0-8eef7fa6e944",
@@ -110,7 +115,12 @@
         "x": 0,
         "y": 0
       },
-      "length": 4
+      "length": 4,
+      "customizations": {
+        "color": "#AA66CC",
+        "head": "default",
+        "tail": "default"
+      }
     },
     "turn": 0
   }

@@ -84,7 +84,12 @@
             "x": 5,
             "y": 10
           },
-          "length": 13
+          "length": 13,
+          "customizations": {
+            "color": "#AA66CC",
+            "head": "default",
+            "tail": "default"
+          }
         },
         {
           "id": "opp_0",
@@ -357,7 +362,12 @@
         "x": 5,
         "y": 10
       },
-      "length": 13
+      "length": 13,
+      "customizations": {
+        "color": "#AA66CC",
+        "head": "default",
+        "tail": "default"
+      }
     },
     "turn": 0
   }
