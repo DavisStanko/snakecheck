@@ -1,10 +1,13 @@
 {
   "name": "test_prefer_opponent_over_wall_or_self",
   "mode": "standard",
-  "note": "Up steps onto the opponent's head tile. It is a body segment by the time you arrive, so both snakes die: a draw, which beats dying alone to the wall or your own body on every other move.",
+  "note": "Up steps onto the opponent's head tile, a body segment by the time you arrive, so both snakes die. Right is into your own body, but the opponent has no move that survives the turn either, so both die on that line too. Either draw beats dying alone to the wall.",
   "expect": {
-    "type": "exact",
-    "move": "up"
+    "type": "one_of",
+    "moves": [
+      "up",
+      "right"
+    ]
   },
   "payload": {
     "game": {
