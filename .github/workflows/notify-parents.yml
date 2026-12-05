@@ -1,0 +1,26 @@
+name: Notify parents of submodule update
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        parent: [battlesnake, snakecheck-web]
+    steps:
+      - name: Dispatch to ${{ matrix.parent }}
+        env:
+          GH_TOKEN: ${{ secrets.SUBMODULE_BUMP_PAT }}
+        run: |
+          gh api "repos/DavisStanko/${{ matrix.parent }}/dispatches" \
+            -f event_type=submodule-updated \
+            -f "client_payload[submodule]=snakecheck" \
+            -f "client_payload[sha]=${{ github.sha }}"
