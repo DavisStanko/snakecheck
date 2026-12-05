@@ -1,10 +1,13 @@
 {
   "name": "test_failure_case_starving_longer_opponent_head",
   "mode": "standard",
-  "note": "The longer opponent is at health 1 and starves this turn, with no food in reach. Left is safe and its head can never contest it. Up is still a live head-on on the turn it dies, so the contested cell is not free just because the opponent is about to starve.",
+  "note": "The longer opponent is at health 1 with no food in reach and starves this turn. Starving snakes are eliminated before collisions are checked, so its head cannot contest either cell. Left and up are both safe.",
   "expect": {
-    "type": "exact",
-    "move": "left"
+    "type": "one_of",
+    "moves": [
+      "left",
+      "up"
+    ]
   },
   "payload": {
     "game": {
