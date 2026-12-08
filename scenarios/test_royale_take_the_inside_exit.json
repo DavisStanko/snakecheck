@@ -3,10 +3,8 @@
   "mode": "royale",
   "note": "Left is the snake's own neck and right is a longer snake's body. Up steps toward the snake waiting above, and from there the only move left is back into the hazard, which the snake's health cannot pay for twice. Down drops along the snake's own body, which guards the way behind it, and stays on safe ground.",
   "expect": {
-    "type": "not",
-    "moves": [
-      "up"
-    ]
+    "type": "exact",
+    "move": "down"
   },
   "payload": {
     "game": {

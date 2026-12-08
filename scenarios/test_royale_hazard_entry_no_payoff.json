@@ -3,10 +3,8 @@
   "mode": "royale",
   "note": "Down and right are the snake's own body. Left enters the hazard and pays damage for every turn spent there, and the only food in that direction is too deep in the hazard to reach at this health. Up is the only move that stays on safe ground.",
   "expect": {
-    "type": "not",
-    "moves": [
-      "left"
-    ]
+    "type": "exact",
+    "move": "up"
   },
   "payload": {
     "game": {
