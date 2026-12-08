@@ -3,10 +3,8 @@
   "mode": "royale",
   "note": "Right is the snake's own neck and left is off the board, so the only moves left are both in the hazard. Down goes deeper, and the way back inside from below is shut by the snake's own coil and the body advancing underneath it, so the damage runs the health out before the food in the corner can be reached. Up turns back the way the snake came, and safe ground is two moves away.",
   "expect": {
-    "type": "not",
-    "moves": [
-      "down"
-    ]
+    "type": "exact",
+    "move": "up"
   },
   "payload": {
     "game": {
