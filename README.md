@@ -22,7 +22,7 @@ The scenarios cover common mistakes: avoid walls, self and opponent bodies, non-
 - **one_of**: any of a set of moves is accepted.
 - **not**: any move except the listed one(s) is accepted.
 
-A reply is a **timeout** if it takes longer than 500 ms, and an **invalid response** if it is not valid JSON or does not contain one of `up`, `down`, `left`, `right`. Both are reported separately from wrong moves.
+A reply is a **timeout** if it takes longer than 500 ms, and is an **invalid response** if it is not valid JSON or does not contain one of `up`, `down`, `left`, `right`. Both are reported separately from wrong moves.
 
 ## Output
 
