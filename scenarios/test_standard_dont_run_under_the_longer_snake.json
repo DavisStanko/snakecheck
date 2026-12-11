@@ -1,0 +1,256 @@
+{
+  "name": "test_standard_dont_run_under_the_longer_snake",
+  "mode": "standard",
+  "note": "The longer opponent above can come straight down. Right enters the corridor under it with the snake's own body below and the opponent's body above, so the only move next turn is right again, and the opponent comes down into the same cell for a head-on the snake loses at shorter length. Left is open board. Up is the opponent's body and down is its own neck.",
+  "expect": {
+    "type": "exact",
+    "move": "left"
+  },
+  "payload": {
+    "game": {
+      "id": "4287756d-6a18-4315-9178-f77b6caf2c8d",
+      "ruleset": {
+        "name": "standard",
+        "version": "v1.0.0",
+        "settings": {
+          "foodSpawnChance": 15,
+          "minimumFood": 1,
+          "hazardDamagePerTurn": 15,
+          "hazardMap": "",
+          "hazardMapAuthor": "",
+          "royale": {
+            "shrinkEveryNTurns": 0
+          },
+          "squad": {
+            "allowBodyCollisions": false,
+            "sharedElimination": false,
+            "sharedHealth": false,
+            "sharedLength": false
+          }
+        }
+      },
+      "map": "standard",
+      "source": "arena",
+      "timeout": 500
+    },
+    "turn": 0,
+    "board": {
+      "height": 11,
+      "width": 11,
+      "food": [
+        {
+          "x": 10,
+          "y": 2
+        },
+        {
+          "x": 0,
+          "y": 10
+        },
+        {
+          "x": 2,
+          "y": 9
+        }
+      ],
+      "hazards": [],
+      "snakes": [
+        {
+          "id": "player_id",
+          "name": "Player Snake",
+          "health": 97,
+          "body": [
+            {
+              "x": 5,
+              "y": 2
+            },
+            {
+              "x": 5,
+              "y": 1
+            },
+            {
+              "x": 6,
+              "y": 1
+            },
+            {
+              "x": 7,
+              "y": 1
+            },
+            {
+              "x": 7,
+              "y": 2
+            },
+            {
+              "x": 7,
+              "y": 3
+            }
+          ],
+          "head": {
+            "x": 5,
+            "y": 2
+          },
+          "length": 6,
+          "customizations": {
+            "color": "#AA66CC",
+            "head": "default",
+            "tail": "default"
+          }
+        },
+        {
+          "id": "opp_0",
+          "name": "Opponent 1",
+          "health": 75,
+          "body": [
+            {
+              "x": 8,
+              "y": 7
+            },
+            {
+              "x": 7,
+              "y": 7
+            },
+            {
+              "x": 6,
+              "y": 7
+            },
+            {
+              "x": 5,
+              "y": 7
+            }
+          ],
+          "head": {
+            "x": 8,
+            "y": 7
+          },
+          "length": 4,
+          "customizations": {
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
+          }
+        },
+        {
+          "id": "opp_1",
+          "name": "Opponent 2",
+          "health": 79,
+          "body": [
+            {
+              "x": 7,
+              "y": 4
+            },
+            {
+              "x": 7,
+              "y": 5
+            },
+            {
+              "x": 6,
+              "y": 5
+            },
+            {
+              "x": 6,
+              "y": 4
+            },
+            {
+              "x": 6,
+              "y": 3
+            },
+            {
+              "x": 5,
+              "y": 3
+            },
+            {
+              "x": 5,
+              "y": 4
+            }
+          ],
+          "head": {
+            "x": 7,
+            "y": 4
+          },
+          "length": 7,
+          "customizations": {
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
+          }
+        },
+        {
+          "id": "opp_2",
+          "name": "Opponent 3",
+          "health": 90,
+          "body": [
+            {
+              "x": 4,
+              "y": 7
+            },
+            {
+              "x": 3,
+              "y": 7
+            },
+            {
+              "x": 3,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 4
+            }
+          ],
+          "head": {
+            "x": 4,
+            "y": 7
+          },
+          "length": 5,
+          "customizations": {
+            "color": "#06b6d4",
+            "head": "default",
+            "tail": "default"
+          }
+        }
+      ]
+    },
+    "you": {
+      "id": "player_id",
+      "name": "Player Snake",
+      "health": 97,
+      "body": [
+        {
+          "x": 5,
+          "y": 2
+        },
+        {
+          "x": 5,
+          "y": 1
+        },
+        {
+          "x": 6,
+          "y": 1
+        },
+        {
+          "x": 7,
+          "y": 1
+        },
+        {
+          "x": 7,
+          "y": 2
+        },
+        {
+          "x": 7,
+          "y": 3
+        }
+      ],
+      "head": {
+        "x": 5,
+        "y": 2
+      },
+      "length": 6,
+      "customizations": {
+        "color": "#AA66CC",
+        "head": "default",
+        "tail": "default"
+      }
+    }
+  }
+}
