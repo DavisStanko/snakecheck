@@ -1,0 +1,571 @@
+{
+  "name": "test_constrictor_dont_trade_into_the_three_way_tie",
+  "mode": "constrictor",
+  "note": "Opponent 1 has no move that lives and dies next turn whatever happens. Opponent 3 is forced toward the cell above the player. Going up trades head-on with Opponent 3 at equal length on the same turn Opponent 1 dies, so three snakes tie for second. Right steps aside, Opponent 1 dies alone, and the player trades with Opponent 3 a turn later at worst, tied second two ways instead of three. Left is an opponent body and down is its own neck.",
+  "expect": {
+    "type": "exact",
+    "move": "right"
+  },
+  "payload": {
+    "game": {
+      "id": "e0f36345-176d-4235-bf0a-7b75364bc494",
+      "ruleset": {
+        "name": "constrictor",
+        "version": "v1.0.0",
+        "settings": {
+          "foodSpawnChance": 15,
+          "minimumFood": 1,
+          "hazardDamagePerTurn": 14,
+          "hazardMap": "",
+          "hazardMapAuthor": "",
+          "royale": {
+            "shrinkEveryNTurns": 0
+          },
+          "squad": {
+            "allowBodyCollisions": false,
+            "sharedElimination": false,
+            "sharedHealth": false,
+            "sharedLength": false
+          }
+        }
+      },
+      "map": "standard",
+      "source": "arena",
+      "timeout": 500
+    },
+    "turn": 0,
+    "board": {
+      "height": 11,
+      "width": 11,
+      "food": [],
+      "hazards": [],
+      "snakes": [
+        {
+          "id": "player_id",
+          "name": "Player Snake",
+          "health": 100,
+          "body": [
+            {
+              "x": 5,
+              "y": 1
+            },
+            {
+              "x": 5,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 7,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 1
+            },
+            {
+              "x": 10,
+              "y": 2
+            },
+            {
+              "x": 10,
+              "y": 3
+            },
+            {
+              "x": 10,
+              "y": 4
+            },
+            {
+              "x": 9,
+              "y": 4
+            },
+            {
+              "x": 8,
+              "y": 4
+            },
+            {
+              "x": 7,
+              "y": 4
+            },
+            {
+              "x": 6,
+              "y": 4
+            },
+            {
+              "x": 6,
+              "y": 3
+            },
+            {
+              "x": 7,
+              "y": 3
+            },
+            {
+              "x": 8,
+              "y": 3
+            },
+            {
+              "x": 9,
+              "y": 3
+            },
+            {
+              "x": 9,
+              "y": 2
+            },
+            {
+              "x": 9,
+              "y": 1
+            },
+            {
+              "x": 9,
+              "y": 1
+            }
+          ],
+          "head": {
+            "x": 5,
+            "y": 1
+          },
+          "length": 22,
+          "customizations": {
+            "color": "#AA66CC",
+            "head": "default",
+            "tail": "default"
+          }
+        },
+        {
+          "id": "opp_0",
+          "name": "Opponent 1",
+          "health": 100,
+          "body": [
+            {
+              "x": 4,
+              "y": 10
+            },
+            {
+              "x": 5,
+              "y": 10
+            },
+            {
+              "x": 6,
+              "y": 10
+            },
+            {
+              "x": 7,
+              "y": 10
+            },
+            {
+              "x": 8,
+              "y": 10
+            },
+            {
+              "x": 9,
+              "y": 10
+            },
+            {
+              "x": 10,
+              "y": 10
+            },
+            {
+              "x": 10,
+              "y": 9
+            },
+            {
+              "x": 10,
+              "y": 8
+            },
+            {
+              "x": 10,
+              "y": 7
+            },
+            {
+              "x": 10,
+              "y": 6
+            },
+            {
+              "x": 9,
+              "y": 6
+            },
+            {
+              "x": 9,
+              "y": 7
+            },
+            {
+              "x": 9,
+              "y": 8
+            },
+            {
+              "x": 8,
+              "y": 8
+            },
+            {
+              "x": 7,
+              "y": 8
+            },
+            {
+              "x": 6,
+              "y": 8
+            },
+            {
+              "x": 6,
+              "y": 9
+            },
+            {
+              "x": 7,
+              "y": 9
+            },
+            {
+              "x": 8,
+              "y": 9
+            },
+            {
+              "x": 9,
+              "y": 9
+            },
+            {
+              "x": 9,
+              "y": 9
+            }
+          ],
+          "head": {
+            "x": 4,
+            "y": 10
+          },
+          "length": 22,
+          "customizations": {
+            "color": "#ef4444",
+            "head": "default",
+            "tail": "default"
+          }
+        },
+        {
+          "id": "opp_1",
+          "name": "Opponent 2",
+          "health": 100,
+          "body": [
+            {
+              "x": 2,
+              "y": 8
+            },
+            {
+              "x": 2,
+              "y": 9
+            },
+            {
+              "x": 2,
+              "y": 10
+            },
+            {
+              "x": 3,
+              "y": 10
+            },
+            {
+              "x": 3,
+              "y": 9
+            },
+            {
+              "x": 3,
+              "y": 8
+            },
+            {
+              "x": 4,
+              "y": 8
+            },
+            {
+              "x": 4,
+              "y": 9
+            },
+            {
+              "x": 5,
+              "y": 9
+            },
+            {
+              "x": 5,
+              "y": 8
+            },
+            {
+              "x": 5,
+              "y": 7
+            },
+            {
+              "x": 5,
+              "y": 6
+            },
+            {
+              "x": 5,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 4
+            },
+            {
+              "x": 4,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 2
+            },
+            {
+              "x": 2,
+              "y": 2
+            },
+            {
+              "x": 1,
+              "y": 2
+            },
+            {
+              "x": 1,
+              "y": 1
+            },
+            {
+              "x": 1,
+              "y": 1
+            }
+          ],
+          "head": {
+            "x": 2,
+            "y": 8
+          },
+          "length": 22,
+          "customizations": {
+            "color": "#f59e0b",
+            "head": "default",
+            "tail": "default"
+          }
+        },
+        {
+          "id": "opp_2",
+          "name": "Opponent 3",
+          "health": 100,
+          "body": [
+            {
+              "x": 4,
+              "y": 2
+            },
+            {
+              "x": 4,
+              "y": 1
+            },
+            {
+              "x": 4,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 1
+            },
+            {
+              "x": 2,
+              "y": 1
+            },
+            {
+              "x": 2,
+              "y": 0
+            },
+            {
+              "x": 1,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": 0,
+              "y": 2
+            },
+            {
+              "x": 0,
+              "y": 3
+            },
+            {
+              "x": 0,
+              "y": 4
+            },
+            {
+              "x": 0,
+              "y": 5
+            },
+            {
+              "x": 0,
+              "y": 6
+            },
+            {
+              "x": 0,
+              "y": 7
+            },
+            {
+              "x": 0,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 9
+            },
+            {
+              "x": 0,
+              "y": 10
+            },
+            {
+              "x": 1,
+              "y": 10
+            },
+            {
+              "x": 1,
+              "y": 9
+            },
+            {
+              "x": 1,
+              "y": 9
+            }
+          ],
+          "head": {
+            "x": 4,
+            "y": 2
+          },
+          "length": 22,
+          "customizations": {
+            "color": "#06b6d4",
+            "head": "default",
+            "tail": "default"
+          }
+        }
+      ]
+    },
+    "you": {
+      "id": "player_id",
+      "name": "Player Snake",
+      "health": 100,
+      "body": [
+        {
+          "x": 5,
+          "y": 1
+        },
+        {
+          "x": 5,
+          "y": 0
+        },
+        {
+          "x": 6,
+          "y": 0
+        },
+        {
+          "x": 7,
+          "y": 0
+        },
+        {
+          "x": 8,
+          "y": 0
+        },
+        {
+          "x": 9,
+          "y": 0
+        },
+        {
+          "x": 10,
+          "y": 0
+        },
+        {
+          "x": 10,
+          "y": 1
+        },
+        {
+          "x": 10,
+          "y": 2
+        },
+        {
+          "x": 10,
+          "y": 3
+        },
+        {
+          "x": 10,
+          "y": 4
+        },
+        {
+          "x": 9,
+          "y": 4
+        },
+        {
+          "x": 8,
+          "y": 4
+        },
+        {
+          "x": 7,
+          "y": 4
+        },
+        {
+          "x": 6,
+          "y": 4
+        },
+        {
+          "x": 6,
+          "y": 3
+        },
+        {
+          "x": 7,
+          "y": 3
+        },
+        {
+          "x": 8,
+          "y": 3
+        },
+        {
+          "x": 9,
+          "y": 3
+        },
+        {
+          "x": 9,
+          "y": 2
+        },
+        {
+          "x": 9,
+          "y": 1
+        },
+        {
+          "x": 9,
+          "y": 1
+        }
+      ],
+      "head": {
+        "x": 5,
+        "y": 1
+      },
+      "length": 22,
+      "customizations": {
+        "color": "#AA66CC",
+        "head": "default",
+        "tail": "default"
+      }
+    }
+  }
+}
