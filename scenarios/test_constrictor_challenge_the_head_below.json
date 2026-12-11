@@ -1,10 +1,13 @@
 {
   "name": "test_constrictor_challenge_the_head_below",
   "mode": "constrictor",
-  "note": "Up enters the pocket in the corner walled by the snake's own body, and right enters the same pocket from the side. Either way the opponent below seals the bottom and the growing snake runs out of cells, dying alone in last place. Down steps toward that opponent's head: if it comes up, the equal-length head-on trades instead of dying alone, and if it yields sideways the snake takes the open middle and keeps playing. Left is its own body.",
+  "note": "Up enters the pocket in the corner walled by the snake's own body. The opponent below seals the bottom of that pocket and the growing snake runs out of cells, dying alone in last place. Right goes around that opponent instead, using the free tiles by its tail: if the opponent turns back it is an equal-length head-on trade, and if it keeps going it reaches the end of the corridor first. Down steps toward the opponent's head, with the same trade if it comes up and the open middle if it yields sideways. Either way the snake finishes no worse than tied for third. Left is its own body.",
   "expect": {
-    "type": "exact",
-    "move": "down"
+    "type": "one_of",
+    "moves": [
+      "right",
+      "down"
+    ]
   },
   "payload": {
     "game": {
