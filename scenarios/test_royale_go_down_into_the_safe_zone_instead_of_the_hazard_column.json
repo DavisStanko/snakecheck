@@ -12,7 +12,7 @@
     "game": {
       "id": "7e69ed2d-36cf-4396-852d-40f3ef60a488",
       "ruleset": {
-        "name": "royale",
+        "name": "standard",
         "version": "v1.0.0",
         "settings": {
           "foodSpawnChance": 15,
