@@ -4,9 +4,7 @@
   "note": "Left stays on the safe row and can drop down a turn later, saving 14 health. Down enters hazard immediately and the route back west stays in hazard for six turns, dropping from 98 health to 8. Up is its own body and right is its own neck.",
   "expect": {
     "type": "exact",
-    "moves": [
-      "left"
-    ]
+    "move": "left"
   },
   "payload": {
     "game": {

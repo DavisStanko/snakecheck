@@ -4,9 +4,7 @@
   "note": "At 25 health, left steps into the safe zone and costs 1 health, with the top row still open on the turn after. Up stays in hazard and costs 15 health to reach the same safe zone a turn later at 9 health, which starves. Down is also hazard and right is its own neck.",
   "expect": {
     "type": "exact",
-    "moves": [
-      "left"
-    ]
+    "move": "left"
   },
   "payload": {
     "game": {

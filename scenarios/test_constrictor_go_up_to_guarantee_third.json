@@ -4,9 +4,7 @@
   "note": "Up contests the squares in the top-left. Either the opponent above comes in for an equal-length head-on and both die tied for third, or up takes enough squares from the purple opponent that it runs out of room on the same turn. Left gives those squares away and dies alone in fourth. Down is its own neck.",
   "expect": {
     "type": "exact",
-    "moves": [
-      "up"
-    ]
+    "move": "up"
   },
   "payload": {
     "game": {

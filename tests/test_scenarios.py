@@ -47,6 +47,26 @@ class TestScenarios(unittest.TestCase):
         ]
         self.assertEqual(bad, [], "filename does not match the name field")
 
+    def test_expect_schema(self):
+        moves = {"up", "down", "left", "right"}
+        bad = []
+        for _, scenario in SCENARIOS:
+            expect = scenario["expect"]
+            kind = expect.get("type")
+            if kind == "exact":
+                if set(expect) != {"type", "move"} or expect["move"] not in moves:
+                    bad.append(f"{scenario['name']}: exact needs one move")
+            elif kind in ("one_of", "not"):
+                if (
+                    set(expect) != {"type", "moves"}
+                    or not expect["moves"]
+                    or not set(expect["moves"]) <= moves
+                ):
+                    bad.append(f"{scenario['name']}: {kind} needs moves")
+            else:
+                bad.append(f"{scenario['name']}: unknown expect type {kind}")
+        self.assertEqual(bad, [], "expect must match the grader schema")
+
     def test_body_shape(self):
         bad = []
         for _, scenario in SCENARIOS:

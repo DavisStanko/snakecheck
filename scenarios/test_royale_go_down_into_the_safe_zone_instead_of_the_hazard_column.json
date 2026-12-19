@@ -4,9 +4,7 @@
   "note": "Down steps into the safe zone and costs 1 health. Left enters the hazard column, and the only way back is down that column for three turns, dropping from 64 health to 19 before reaching safety and starving. Up is opponent body and right is its own neck.",
   "expect": {
     "type": "exact",
-    "moves": [
-      "down"
-    ]
+    "move": "down"
   },
   "payload": {
     "game": {

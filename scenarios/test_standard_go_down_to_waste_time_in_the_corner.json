@@ -4,9 +4,7 @@
   "note": "Down keeps the two cells to the left in reserve and wastes a turn in the corner, so the longer opponent chasing along the bottom row runs out of room first and second place is secured. Left spends the escape route a turn early, gives the chasing opponent more space and the snake less, and dies sooner. Up is its own neck.",
   "expect": {
     "type": "exact",
-    "moves": [
-      "down"
-    ]
+    "move": "down"
   },
   "payload": {
     "game": {

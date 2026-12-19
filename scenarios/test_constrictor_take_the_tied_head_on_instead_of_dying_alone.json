@@ -4,9 +4,7 @@
   "note": "Down meets the equal-length opponent head coming up the same column. The head-on ties and both die in third instead of fourth. Right runs into that opponent body and dies alone in fourth. Left is the wall and up is its own neck.",
   "expect": {
     "type": "exact",
-    "moves": [
-      "down"
-    ]
+    "move": "down"
   },
   "payload": {
     "game": {
