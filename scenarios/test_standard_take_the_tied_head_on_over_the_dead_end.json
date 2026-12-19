@@ -4,9 +4,7 @@
   "note": "Up follows the vacating tail into the cell the equal-length opponent on the left is facing. If that opponent moves right, the head-on ties and both die in third instead of fourth. If it moves elsewhere, up escapes over the top. Down enters the corridor between the two lower opponents, which closes behind the snake and leaves it to die alone in fourth. Right is its own neck.",
   "expect": {
     "type": "exact",
-    "moves": [
-      "up"
-    ]
+    "move": "up"
   },
   "payload": {
     "game": {

@@ -4,9 +4,7 @@
   "note": "The snake is much longer than the opponent and does not need the food to its right. Right eats, but the cell below the food is opponent body, so the snake is forced along the top row while the opponent head races underneath and seals the only way down, cornering it at the far wall. Left follows its own vacating tail along the top row and stays safe. Up is the wall and down is its own neck.",
   "expect": {
     "type": "exact",
-    "moves": [
-      "left"
-    ]
+    "move": "left"
   },
   "payload": {
     "game": {

@@ -4,9 +4,7 @@
   "note": "Right heads toward the shorter opponent forced up the right side. Continuing right meets its head in three turns at length 23 against 17, a free head-on kill. Left follows the purple opponent tail instead; purple eats, its tail stays still, and the snake runs out of room and dies. Down is purple body and up is its own neck.",
   "expect": {
     "type": "exact",
-    "moves": [
-      "right"
-    ]
+    "move": "right"
   },
   "payload": {
     "game": {

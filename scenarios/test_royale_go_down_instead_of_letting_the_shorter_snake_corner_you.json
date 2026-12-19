@@ -4,9 +4,7 @@
   "note": "Down steps beside the shorter opponent head below. If it moves right, the head-on kills it because the snake is longer; if it moves left, down still escapes underneath. Left runs parallel above that opponent, which just moves left, left, left and corners the snake against its own body. Up is its own neck and right is hazard.",
   "expect": {
     "type": "exact",
-    "moves": [
-      "down"
-    ]
+    "move": "down"
   },
   "payload": {
     "game": {
