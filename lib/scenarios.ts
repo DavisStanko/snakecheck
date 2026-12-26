@@ -7,7 +7,7 @@ import path from "node:path";
 import { scenarioTitle } from "./scenarioTitle";
 import type { Scenario } from "./types";
 
-const scenarioDir = path.join(process.cwd(), "..", "scenarios");
+const scenarioDir = path.join(process.cwd(), "cli", "scenarios");
 const scenarioTitleCollator = new Intl.Collator("en", {
   numeric: true,
   sensitivity: "base",

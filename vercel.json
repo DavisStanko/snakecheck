@@ -3,8 +3,8 @@
   "functions": {
     "api/*.py": {
       "maxDuration": 30,
-      "includeFiles": "{../snakecheck.py,../scenarios/**}",
-      "excludeFiles": "../**/__pycache__/**"
+      "includeFiles": "{cli/snakecheck.py,cli/scenarios/**}",
+      "excludeFiles": "**/__pycache__/**"
     }
   }
 }

@@ -5,7 +5,7 @@
 
 Only the standard library is used.  The API routes take a snake base URL and
 a scenario name, make every outbound request server-side, and import the
-grader and scenarios from the repository root.
+grader and scenarios from the repository's `cli/` directory.
 """
 
 from __future__ import annotations
@@ -24,10 +24,9 @@ import time
 import urllib.parse
 from dataclasses import dataclass
 
-WEB_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-REPO_ROOT = os.path.dirname(WEB_ROOT)
-SNAKECHECK_FILE = os.path.join(REPO_ROOT, "snakecheck.py")
-SCENARIO_DIR = os.path.join(REPO_ROOT, "scenarios")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SNAKECHECK_FILE = os.path.join(ROOT, "cli", "snakecheck.py")
+SCENARIO_DIR = os.path.join(ROOT, "cli", "scenarios")
 
 INFO_TIMEOUT_SEC = 5.0
 CHECK_TIMEOUT_SEC = 0.5
@@ -58,7 +57,7 @@ def _load_snakecheck():
             if _snakecheck is None:
                 if not os.path.isfile(SNAKECHECK_FILE):
                     raise RuntimeError(
-                        "snakecheck.py is missing from the repository root"
+                        "snakecheck.py is missing from the cli directory"
                     )
                 spec = importlib.util.spec_from_file_location(
                     "snakecheck_core", SNAKECHECK_FILE

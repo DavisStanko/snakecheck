@@ -25,16 +25,16 @@ jobs:
           node-version: "22"
 
       - name: Sync customization SVGs
-        run: node web/scripts/sync-customizations.mjs
+        run: node scripts/sync-customizations.mjs
 
       - name: Commit and push updates
         run: |
-          if git diff --quiet -- web/public/customizations; then
+          if git diff --quiet -- public/customizations; then
             echo "customizations are already up to date"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add web/public/customizations
+          git add public/customizations
           git commit -m "chore: sync Battlesnake customizations"
           git push origin HEAD:main
