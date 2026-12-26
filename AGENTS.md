@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Rules for working in this repo. snakecheck is a tactical test suite for Battlesnake servers: each scenario in `scenarios/` is one board position, the expected reply, and a note explaining the tactic. The suite is consumed downstream by the Battlesnake pre-flight and A/B pipeline as a vendored checkout, and by the web checker in `web/`, so a malformed scenario breaks checks outside this repo.
+Rules for working in this repo. snakecheck is a tactical test suite for Battlesnake servers: each scenario in `cli/scenarios/` is one board position, the expected reply, and a note explaining the tactic. The suite is consumed downstream by the Battlesnake pre-flight and A/B pipeline as a vendored checkout, and by the web checker at the repository root, so a malformed scenario breaks checks outside this repo.
 
 ## Adding or changing a scenario
 

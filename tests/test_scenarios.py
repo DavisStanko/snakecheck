@@ -1,7 +1,7 @@
 # snakecheck: scenario format checks.
 # Copyright (C) 2026 Davis Stanko (https://davisstanko.com)
 # License: GPL-3.0-only (see LICENSE.md).
-"""Format invariants for the scenario files in scenarios/.
+"""Format invariants for the scenario files in cli/scenarios/.
 
 Each test checks one rule over every fixture, so a failure names the rule
 and the fixtures that break it. Run from the repo root:
@@ -16,7 +16,7 @@ import re
 import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SCENARIO_DIR = os.path.join(ROOT, "scenarios")
+SCENARIO_DIR = os.path.join(ROOT, "cli", "scenarios")
 COORDINATE = re.compile(r"\(\s*\d+\s*,\s*\d+\s*\)")
 
 

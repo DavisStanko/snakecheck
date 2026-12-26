@@ -4,19 +4,19 @@
 
 `snakecheck` sends pre-made board states to your Battlesnake's HTTP API and checks the moves it returns. The repository contains three parts of one project:
 
-- `snakecheck.py` — the command-line checker and grading code.
-- `scenarios/` — the shared tactical positions used by both the CLI and the web demo.
-- `web/` — the Next.js frontend and Python API behind the live demo at [snakecheck.davisstanko.com](https://snakecheck.davisstanko.com).
+- `cli/snakecheck.py` — the command-line checker and grading code.
+- `cli/scenarios/` — the shared tactical positions used by both the CLI and the web demo.
+- `app/`, `api/`, and the Next.js config at the repository root — the web frontend and Python API behind the live demo at [snakecheck.davisstanko.com](https://snakecheck.davisstanko.com).
 
 <p align="center">
-  <img src="web/screenshot.jpg" alt="Snakecheck web demo screenshot" />
+  <img src="screenshot.jpg" alt="Snakecheck web demo screenshot" />
 </p>
 
 ## Live web demo
 
 Open [snakecheck.davisstanko.com](https://snakecheck.davisstanko.com), enter a snake URL, and the page runs the full suite in scenario order, one check at a time, showing each board, the played move, latency, and the verdict as results arrive.
 
-The web app reads the same `scenarios/` JSON as the CLI and uses the same grading helpers from `snakecheck.py`. Run results live in page state only: there is no database or account system.
+The web app reads the same `cli/scenarios/` JSON as the CLI and uses the same grading helpers from `cli/snakecheck.py`. Run results live in page state only: there is no database or account system.
 
 The web version cannot reach a visitor's local or private snake. For that, use the CLI below; it runs the same scenarios and grading locally in under a minute.
 
@@ -27,7 +27,7 @@ Start your snake locally on port 8000, then run:
 ```bash
 git clone https://github.com/DavisStanko/snakecheck.git
 cd snakecheck
-python3 snakecheck.py http://localhost:8000
+python3 cli/snakecheck.py http://localhost:8000
 ```
 
 Your snake must already be running and answer `GET /` and `POST /move`.
@@ -77,7 +77,7 @@ Uppercase letters are heads, lowercase are bodies. `Y` is you; `A`, `B`, `C` are
 
 ## Adding a scenario
 
-Add a JSON file to `scenarios/`:
+Add a JSON file to `cli/scenarios/`:
 
 ```json
 {
@@ -98,18 +98,17 @@ Add a JSON file to `scenarios/`:
 
 ## Web app
 
-The Next.js app lives in `web/`. The page is rendered by the Next.js app; the API routes are Python serverless functions in `web/api/`.
+The Next.js app lives at the repository root so Vercel can build it with the default root directory. The API routes are Python serverless functions in `api/`.
 
 - `POST /api/snake-info` validates the snake URL, calls `GET` on the snake, and returns its display info.
-- `POST /api/check` validates the URL, loads one scenario from the repository's `scenarios/` directory, POSTs the completed scenario payload to `<snakeUrl>/move`, measures latency, and returns the board, expectation, played move, latency, and verdict.
+- `POST /api/check` validates the URL, loads one scenario from `cli/scenarios/`, POSTs the completed scenario payload to `<snakeUrl>/move`, measures latency, and returns the board, expectation, played move, latency, and verdict.
 - URL validation resolves every address and rejects private, loopback, link-local, reserved, and cloud metadata ranges before any outbound request. Redirects are not followed. Snake-info requests time out after 5 seconds; checks are given up on at 500 ms. Response bodies are capped at 64 KB.
 - Checks run sequentially in scenario order: each request goes out only after the previous result has rendered.
-- Head and tail SVGs are vendored under `web/public/customizations`. A scheduled workflow refreshes them, and names it has not mirrored yet render as the default asset.
+- Head and tail SVGs are vendored under `public/customizations`. A scheduled workflow refreshes them, and names it has not mirrored yet render as the default asset.
 
 To work on the web app locally:
 
 ```bash
-cd web
 npm ci
 npm run dev
 ```

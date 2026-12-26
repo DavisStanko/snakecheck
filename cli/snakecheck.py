@@ -5,7 +5,7 @@
 """Check any Battlesnake for common bugs over the standard HTTP API.
 
 Usage:
-    python3 snakecheck.py [BASE_URL] [-v]
+    python3 cli/snakecheck.py [BASE_URL] [-v]
 
 The checker sends every bundled scenario to ``POST /move`` and grades the
 reply against the scenario's expectation.  It uses only the Python standard
@@ -294,7 +294,7 @@ def main(argv=None):
     parser.add_argument("-v", "--verbose", action="store_true",
                         help="print a board block for every failure")
     parser.add_argument("--scenarios", default=DEFAULT_SCENARIOS,
-                        help="scenario directory (default: bundled scenarios/)")
+                        help="scenario directory (default: bundled cli/scenarios/)")
     args = parser.parse_args(argv)
 
     color = _supports_color()
