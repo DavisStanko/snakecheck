@@ -109,6 +109,18 @@ class TestScenarios(unittest.TestCase):
                 bad.append(f"{scenario['name']}: ruleset is not standard")
         self.assertEqual(bad, [], "fixtures with hazards are royale")
 
+    def test_constrictor_health_is_full(self):
+        bad = []
+        for _, scenario in SCENARIOS:
+            if scenario.get("mode") != "constrictor":
+                continue
+            for label, snake in all_snakes(scenario):
+                if snake.get("health") != 100:
+                    bad.append(
+                        f"{scenario['name']}: {label} health {snake.get('health')}"
+                    )
+        self.assertEqual(bad, [], "constrictor snakes must have 100 health")
+
     def test_game_id_length(self):
         bad = [
             f"{scenario['name']}: {len(scenario['payload']['game']['id'])} chars"

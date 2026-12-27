@@ -66,7 +66,7 @@
         {
           "id": "ac6a1f0a-a68c-4d46-8638-ef8ce99b38d5",
           "name": "Opponent 1",
-          "health": 99,
+          "health": 100,
           "body": [
             {
               "x": 10,
