@@ -8,7 +8,7 @@
   },
   "payload": {
     "game": {
-      "id": "test_dont_run_into_tail_if_just_ate",
+      "id": "e2e81ab1-6386-5135-852b-3ab34ead22cd",
       "ruleset": {
         "name": "standard",
         "settings": {
@@ -68,7 +68,7 @@
           }
         },
         {
-          "id": "ff024270-bec9-418d-a4aa-3e0eec39ffdb",
+          "id": "opp_0",
           "name": "Opponent 1",
           "health": 99,
           "body": [

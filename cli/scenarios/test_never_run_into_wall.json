@@ -8,7 +8,7 @@
   },
   "payload": {
     "game": {
-      "id": "test_never_run_into_wall",
+      "id": "f727d109-1933-5412-ac43-59c11a8a90d1",
       "ruleset": {
         "name": "standard",
         "settings": {
@@ -56,7 +56,7 @@
           }
         },
         {
-          "id": "261b95f1-e0e2-4f87-9fc0-8eef7fa6e944",
+          "id": "opp_0",
           "name": "Opponent 1",
           "health": 99,
           "body": [

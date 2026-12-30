@@ -18,6 +18,16 @@ import unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCENARIO_DIR = os.path.join(ROOT, "cli", "scenarios")
 COORDINATE = re.compile(r"\(\s*\d+\s*,\s*\d+\s*\)")
+ABSOLUTE_TURN = re.compile(
+    r"\bturn\s+\d+\b"
+    r"|\b\d+(?:st|nd|rd|th)\s+turn\b"
+    r"|\bturn\s+(?:one|two|three|four|five|six|seven|eight|nine|ten)\b",
+    re.IGNORECASE,
+)
+MODE_WORD = re.compile(r"\b(?:constrictor|royale|standard|duel|wrapped)\b", re.IGNORECASE)
+ENGINE_OR_SELF = re.compile(
+    r"\b(?:engine|minimax|voronoi|baseline|we|our|us|ours)\b", re.IGNORECASE
+)
 
 
 def load_scenarios():
@@ -188,6 +198,81 @@ class TestScenarios(unittest.TestCase):
         self.assertEqual(
             bad, [], "snake customizations must match the standard set"
         )
+
+
+    def test_fixtures_are_turn_zero(self):
+        bad = [
+            scenario["name"]
+            for _, scenario in SCENARIOS
+            if scenario["payload"].get("turn") != 0
+        ]
+        self.assertEqual(bad, [], "fixtures must be turn 0")
+
+    def test_snakes_are_anonymized(self):
+        bad = []
+        for _, scenario in SCENARIOS:
+            payload = scenario["payload"]
+            you = payload["you"]
+            board_you = next(
+                s for s in payload["board"]["snakes"] if s["id"] == you["id"]
+            )
+            if you.get("id") != "player_id" or you.get("name") != "Player Snake":
+                bad.append(f"{scenario['name']}: you identity is not anonymized")
+            if board_you.get("id") != "player_id" or board_you.get("name") != "Player Snake":
+                bad.append(f"{scenario['name']}: board copy of you is not anonymized")
+            opponents = [
+                snake
+                for snake in payload["board"]["snakes"]
+                if snake["id"] != you["id"]
+            ]
+            for index, snake in enumerate(opponents):
+                if snake.get("name") != f"Opponent {index + 1}":
+                    bad.append(
+                        f"{scenario['name']}: opponent {index + 1} name {snake.get('name')!r}"
+                    )
+                if snake.get("id") != f"opp_{index}":
+                    bad.append(
+                        f"{scenario['name']}: opponent {index + 1} id {snake.get('id')!r}"
+                    )
+        self.assertEqual(bad, [], "snake names and ids must be anonymized")
+
+    def test_snakes_have_no_shout(self):
+        bad = []
+        for _, scenario in SCENARIOS:
+            payload = scenario["payload"]
+            for label, snake in all_snakes(scenario):
+                if snake.get("shout") not in (None, ""):
+                    bad.append(f"{scenario['name']}: {label} has shout")
+        self.assertEqual(bad, [], "fixture snakes must not carry shout text")
+
+    def test_notes_use_relative_language(self):
+        bad = [
+            scenario["name"]
+            for _, scenario in SCENARIOS
+            if ABSOLUTE_TURN.search(scenario.get("note", ""))
+        ]
+        self.assertEqual(bad, [], "notes must use relative turn phrasing")
+
+    def test_notes_do_not_restate_mode(self):
+        bad = [
+            scenario["name"]
+            for _, scenario in SCENARIOS
+            if MODE_WORD.search(scenario.get("note", ""))
+        ]
+        self.assertEqual(bad, [], "notes must not restate the mode")
+
+    def test_notes_do_not_reference_engine_or_self(self):
+        bad = [
+            scenario["name"]
+            for _, scenario in SCENARIOS
+            if ENGINE_OR_SELF.search(scenario.get("note", ""))
+            or "Arena game" in scenario.get("note", "")
+        ]
+        self.assertEqual(bad, [], "notes must not reference a specific engine or author")
+
+    def test_game_ids_are_unique(self):
+        ids = [scenario["payload"]["game"]["id"] for _, scenario in SCENARIOS]
+        self.assertEqual(len(ids), len(set(ids)), "game ids must be unique")
 
 
 if __name__ == "__main__":

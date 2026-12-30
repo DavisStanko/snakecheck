@@ -8,7 +8,7 @@
   },
   "payload": {
     "game": {
-      "id": "a7c1e5f2-9b3d-4c6e-8f10-2d4b6c8e0a12",
+      "id": "b201714d-d7c4-5059-aa85-12bdd4e6c5ce",
       "ruleset": {
         "name": "standard",
         "settings": {
@@ -141,7 +141,7 @@
           }
         },
         {
-          "id": "b0b0a0e0-1111-4222-8333-444455556666",
+          "id": "opp_0",
           "name": "Opponent 1",
           "health": 85,
           "body": [

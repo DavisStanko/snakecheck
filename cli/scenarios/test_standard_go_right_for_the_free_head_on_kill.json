@@ -1,14 +1,14 @@
 {
   "name": "test_standard_go_right_for_the_free_head_on_kill",
   "mode": "standard",
-  "note": "Right heads toward the shorter opponent forced up the right side. Continuing right meets its head in three turns at length 23 against 17, a free head-on kill. Left follows the purple opponent tail instead; purple eats, its tail stays still, and the snake runs out of room and dies. Down is purple body and up is its own neck.",
+  "note": "Right heads toward the shorter opponent forced up the right side. Continuing right meets its head in three turns at length 23 against 17, a free head-on kill. Left follows the other opponent's tail instead; it eats, its tail stays still, and the snake runs out of room and dies. Down is its body and up is its own neck.",
   "expect": {
     "type": "exact",
     "move": "right"
   },
   "payload": {
     "game": {
-      "id": "8a349a7f-abdb-4de1-85b4-51a9fe34b2a3",
+      "id": "a12b74ce-55bf-5e6c-b039-a84c8eaaed38",
       "ruleset": {
         "name": "standard",
         "version": "v1.0.0",

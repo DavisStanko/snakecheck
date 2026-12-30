@@ -8,7 +8,7 @@
   },
   "payload": {
     "game": {
-      "id": "1ee05906-b775-41d6-a37f-5ca4f98d77dd",
+      "id": "3516c88c-bf46-5f74-ae7b-b8648560b35b",
       "ruleset": {
         "name": "standard",
         "version": "v1.0.0",
@@ -77,7 +77,7 @@
       ],
       "snakes": [
         {
-          "id": "79d63687-a34b-4388-87e0-f9cb8c46e015",
+          "id": "opp_0",
           "name": "Opponent 1",
           "health": 93,
           "body": [
@@ -145,8 +145,8 @@
           }
         },
         {
-          "id": "c570db19-10a7-41f2-be00-c2679dc78b08",
-          "name": "Python Python",
+          "id": "player_id",
+          "name": "Player Snake",
           "health": 100,
           "body": [
             {
@@ -316,8 +316,8 @@
       "hazards": []
     },
     "you": {
-      "id": "c570db19-10a7-41f2-be00-c2679dc78b08",
-      "name": "Python Python",
+      "id": "player_id",
+      "name": "Player Snake",
       "health": 100,
       "body": [
         {
