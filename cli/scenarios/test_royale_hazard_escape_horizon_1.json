@@ -8,7 +8,7 @@
   },
   "payload": {
     "game": {
-      "id": "fd095385-a063-46ac-85a3-e6cc62989f25",
+      "id": "dbc83d43-e6a6-57f7-b107-da5666de3569",
       "ruleset": {
         "name": "standard",
         "version": "v1.0.0",
@@ -45,7 +45,7 @@
       ],
       "snakes": [
         {
-          "id": "1a10be0b-7f8a-4937-a7b1-0dc58be65103",
+          "id": "opp_0",
           "name": "Opponent 1",
           "health": 100,
           "body": [
@@ -100,7 +100,7 @@
           },
           "length": 11,
           "latency": "105",
-          "shout": "Senate Serpent",
+          "shout": "",
           "squad": "",
           "customizations": {
             "color": "#ef4444",
@@ -109,7 +109,7 @@
           }
         },
         {
-          "id": "6822a1fa-5bd2-4d00-b789-0614701d27c4",
+          "id": "opp_1",
           "name": "Opponent 2",
           "health": 47,
           "body": [
@@ -161,8 +161,8 @@
           }
         },
         {
-          "id": "db26468e-6d54-4cc5-81c8-8fcdb1b42499",
-          "name": "Python Python",
+          "id": "player_id",
+          "name": "Player Snake",
           "health": 18,
           "body": [
             {
@@ -213,7 +213,7 @@
           }
         },
         {
-          "id": "eb6e7080-873a-490d-928c-6f85978fc3f8",
+          "id": "opp_2",
           "name": "Opponent 3",
           "health": 59,
           "body": [
@@ -433,8 +433,8 @@
       ]
     },
     "you": {
-      "id": "db26468e-6d54-4cc5-81c8-8fcdb1b42499",
-      "name": "Python Python",
+      "id": "player_id",
+      "name": "Player Snake",
       "health": 18,
       "body": [
         {

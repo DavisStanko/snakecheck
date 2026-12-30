@@ -8,7 +8,7 @@
   },
   "payload": {
     "game": {
-      "id": "68eadb0d-3f26-4e75-9cf3-4d7badce94ed",
+      "id": "ce238a61-6729-5c65-9cc3-cc366436c8cf",
       "ruleset": {
         "name": "constrictor",
         "version": "v1.0.0",
@@ -40,8 +40,8 @@
       "food": [],
       "snakes": [
         {
-          "id": "0c3c7182-520b-4f57-ab76-9d9ae30f1229",
-          "name": "Python Python",
+          "id": "player_id",
+          "name": "Player Snake",
           "health": 100,
           "body": [
             {
@@ -104,7 +104,7 @@
           }
         },
         {
-          "id": "29ac769a-5448-4ae8-8d73-18ca3e7ee24c",
+          "id": "opp_0",
           "name": "Opponent 1",
           "health": 100,
           "body": [
@@ -168,7 +168,7 @@
           }
         },
         {
-          "id": "450c0e53-c0bd-4f8e-88b7-2bbc41010812",
+          "id": "opp_1",
           "name": "Opponent 2",
           "health": 100,
           "body": [
@@ -232,7 +232,7 @@
           }
         },
         {
-          "id": "57964cd7-ff80-4d60-844c-00bc21da9dc9",
+          "id": "opp_2",
           "name": "Opponent 3",
           "health": 100,
           "body": [
@@ -287,7 +287,7 @@
           },
           "length": 11,
           "latency": "351",
-          "shout": "achievedDepth=3 elapsed=327ms prev_latency=357",
+          "shout": "",
           "squad": "",
           "customizations": {
             "color": "#06b6d4",
@@ -299,8 +299,8 @@
       "hazards": []
     },
     "you": {
-      "id": "0c3c7182-520b-4f57-ab76-9d9ae30f1229",
-      "name": "Python Python",
+      "id": "player_id",
+      "name": "Player Snake",
       "health": 100,
       "body": [
         {

@@ -8,7 +8,7 @@
   },
   "payload": {
     "game": {
-      "id": "e0f36345-176d-4235-bf0a-7b75364bc494",
+      "id": "2f2801e0-8865-5eb4-9bda-65932c47d174",
       "ruleset": {
         "name": "constrictor",
         "version": "v1.0.0",
@@ -41,7 +41,7 @@
       "hazards": [],
       "snakes": [
         {
-          "id": "opponent-1",
+          "id": "opp_0",
           "name": "Opponent 1",
           "health": 100,
           "body": [
@@ -110,7 +110,7 @@
           }
         },
         {
-          "id": "opponent-2",
+          "id": "opp_1",
           "name": "Opponent 2",
           "health": 100,
           "body": [
@@ -179,7 +179,7 @@
           }
         },
         {
-          "id": "opponent-3",
+          "id": "opp_2",
           "name": "Opponent 3",
           "health": 100,
           "body": [
@@ -248,8 +248,8 @@
           }
         },
         {
-          "id": "you",
-          "name": "Python Python",
+          "id": "player_id",
+          "name": "Player Snake",
           "health": 100,
           "body": [
             {
@@ -319,8 +319,8 @@
       ]
     },
     "you": {
-      "id": "you",
-      "name": "Python Python",
+      "id": "player_id",
+      "name": "Player Snake",
       "health": 100,
       "body": [
         {

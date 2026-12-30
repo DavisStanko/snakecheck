@@ -1,14 +1,14 @@
 {
   "name": "test_constrictor_go_up_to_guarantee_third",
   "mode": "constrictor",
-  "note": "Up contests the squares in the top-left. Either the opponent above comes in for an equal-length head-on and both die tied for third, or up takes enough squares from the purple opponent that it runs out of room on the same turn. Left gives those squares away and dies alone in fourth. Down is its own neck.",
+  "note": "Up contests the squares in the top-left. Either the opponent above comes in for an equal-length head-on and both die tied for third, or up takes enough squares from another opponent that it runs out of room on the same turn. Left gives those squares away and dies alone in fourth. Down is its own neck.",
   "expect": {
     "type": "exact",
     "move": "up"
   },
   "payload": {
     "game": {
-      "id": "c14eeaf0-b37d-453f-af4e-f80b4a94bf94",
+      "id": "fd779742-0f9d-545c-8218-c37e1ac6bebe",
       "ruleset": {
         "name": "constrictor",
         "version": "v1.0.0",

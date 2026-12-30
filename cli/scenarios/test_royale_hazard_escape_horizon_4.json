@@ -8,7 +8,7 @@
   },
   "payload": {
     "game": {
-      "id": "00a05636-e0f9-47cc-b99c-a97832806e77",
+      "id": "86acb04f-084f-5e58-b8c9-df310accb946",
       "ruleset": {
         "name": "standard",
         "version": "v1.0.0",
@@ -57,7 +57,7 @@
       ],
       "snakes": [
         {
-          "id": "142e01f0-fc62-40dd-b27e-1cbd81486f66",
+          "id": "opp_0",
           "name": "Opponent 1",
           "health": 85,
           "body": [
@@ -104,7 +104,7 @@
           },
           "length": 9,
           "latency": "364",
-          "shout": "achievedDepth=2 elapsed=304ms prev_latency=325",
+          "shout": "",
           "squad": "",
           "customizations": {
             "color": "#ef4444",
@@ -113,7 +113,7 @@
           }
         },
         {
-          "id": "6a693eec-e2fb-41e5-b4b0-6af97e7bb842",
+          "id": "opp_1",
           "name": "Opponent 2",
           "health": 39,
           "body": [
@@ -169,7 +169,7 @@
           }
         },
         {
-          "id": "c3c5c2f8-a0c1-44d5-beaf-401c58c694b5",
+          "id": "opp_2",
           "name": "Opponent 3",
           "health": 50,
           "body": [
@@ -213,8 +213,8 @@
           }
         },
         {
-          "id": "cbe2c02c-aa7d-4f57-8c6b-e6aca40f43d8",
-          "name": "Python Python",
+          "id": "player_id",
+          "name": "Player Snake",
           "health": 20,
           "body": [
             {
@@ -481,8 +481,8 @@
       ]
     },
     "you": {
-      "id": "cbe2c02c-aa7d-4f57-8c6b-e6aca40f43d8",
-      "name": "Python Python",
+      "id": "player_id",
+      "name": "Player Snake",
       "health": 20,
       "body": [
         {

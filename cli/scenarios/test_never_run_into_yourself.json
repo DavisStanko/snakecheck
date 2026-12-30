@@ -8,7 +8,7 @@
   },
   "payload": {
     "game": {
-      "id": "test_never_run_into_yourself",
+      "id": "a3fb85a7-7ea0-5aa0-ab99-25a9b8efa368",
       "ruleset": {
         "name": "standard",
         "settings": {
@@ -68,7 +68,7 @@
           }
         },
         {
-          "id": "35f54fb7-38e6-490a-9f70-ab87f5b85fe8",
+          "id": "opp_0",
           "name": "Opponent 1",
           "health": 99,
           "body": [
