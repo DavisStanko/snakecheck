@@ -1,14 +1,14 @@
 {
   "name": "test_royale_take_adjacent_safe_rim_food_under_length_deficit",
   "mode": "royale",
-  "note": "Python Python is length 7 against 11-13 length leaders with full health. Safe food sits directly above on the safe rim, one cell from the hazard band. Right steps farther from hazard and keeps the food in Voronoi ownership, but leaves the apple; up eats the uncontested food, restores health, and closes one point of the length deficit. Left and down are own body (Arena game 0e6e2ea0-daca-4f5c-9201-c311b84179c0, turn 116).",
+  "note": "Safe food sits directly above on the rim while the snake is several lengths behind the leaders. Right stays farther from the hazard edge but leaves the apple, keeping the length gap; up eats the uncontested food, restores health, and closes one point of the deficit. Left and down are its own body.",
   "expect": {
     "type": "exact",
     "move": "up"
   },
   "payload": {
     "game": {
-      "id": "0e6e2ea0-daca-4f5c-9201-c311b84179c0",
+      "id": "18a58add-ada2-520d-8bf1-d7e14c749f56",
       "ruleset": {
         "name": "standard",
         "version": "v1.0.0",
@@ -33,7 +33,7 @@
       "map": "royale",
       "source": "arena"
     },
-    "turn": 116,
+    "turn": 0,
     "board": {
       "height": 11,
       "width": 11,
@@ -49,8 +49,8 @@
       ],
       "snakes": [
         {
-          "id": "4c36aa85-bca8-4055-a965-bb2ebaca2a42",
-          "name": "MIPT Hill Serpent",
+          "id": "opp_0",
+          "name": "Opponent 1",
           "health": 35,
           "body": [
             {
@@ -113,8 +113,8 @@
           }
         },
         {
-          "id": "bbc70045-7f25-488b-837f-12f8cf3f3217",
-          "name": "rift",
+          "id": "opp_1",
+          "name": "Opponent 2",
           "health": 74,
           "body": [
             {
@@ -181,8 +181,8 @@
           }
         },
         {
-          "id": "cbca7fc2-f9cb-44a9-a26b-cbcb44f29377",
-          "name": "elizabeth1",
+          "id": "opp_2",
+          "name": "Opponent 3",
           "health": 94,
           "body": [
             {
@@ -237,8 +237,8 @@
           }
         },
         {
-          "id": "e095d974-4d03-4cb4-8f6b-345885355a54",
-          "name": "Python Python",
+          "id": "player_id",
+          "name": "Player Snake",
           "health": 99,
           "body": [
             {
@@ -465,8 +465,8 @@
       ]
     },
     "you": {
-      "id": "e095d974-4d03-4cb4-8f6b-345885355a54",
-      "name": "Python Python",
+      "id": "player_id",
+      "name": "Player Snake",
       "health": 99,
       "body": [
         {
